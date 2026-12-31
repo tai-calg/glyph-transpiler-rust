@@ -1,4 +1,5 @@
 """固定の純粋な Glyph 遷移を検証する実験。外部入力なし。失敗時は例外で停止する。"""
+from experiments.machine_budget import table_budget
 from glyph.compilation import CompilationPipeline
 from glyph.transition_analysis.oracle import compare_bounded_ast_and_teir
 
@@ -37,6 +38,9 @@ def repeat(layers, state, count):
 def main():
     """全状態・全入力で二つの評価器を比較し、反復結果を独立な数式で確認する。"""
     model = CompilationPipeline().compile_text(SOURCE, source_name="counter.glyph").model
+    budget = table_budget(model, "step")
+    if budget is None:
+        raise ValueError("表生成の対象外")
     report = compare_bounded_ast_and_teir(model, "step")
     if not report.exact or len(report.cases) != 10:
         raise ValueError("ASTとTEIRの不一致、または列挙不足")
@@ -64,7 +68,7 @@ def main():
                 if final.field("mode").name != f"P{expected}" or reads != n.bit_count():
                     raise ValueError((state, reset, n))
                 total += 1
-    print(f"one_step={len(report.cases)} repeated={total} entries=200 reads_at_1M={(1_000_000).bit_count()}")
+    print(f"one_step={len(report.cases)} repeated={total} entries={budget[2] // 2} reads_at_1M={(1_000_000).bit_count()}")
 
 
 if __name__ == "__main__":
