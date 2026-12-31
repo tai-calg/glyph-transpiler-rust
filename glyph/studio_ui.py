@@ -74,7 +74,7 @@ button,input,textarea{font:inherit}button{border:1px solid var(--line);backgroun
 <script>
 const VIEW_GROUPS=[
  {label:'Design',views:[
-  {id:'Overview',glyph:'◎',description:'Design summary, build state, and Glyph 0.4 coverage.'},{id:'Capability',glyph:'◇',description:'Ownership, sharing, links, borrows, and capability boundaries.'},{id:'Resource',glyph:'ρ',description:'Symbolic resource identities and state transitions.'},{id:'World/Region',glyph:'@',description:'Execution loci, regions, and contract applications.'},{id:'Protocol',glyph:'⇄',description:'Typed communication with structured protocol paths.'},{id:'Handler',glyph:'!',description:'Failure exits, recovery steps, and Host obligations.'},{id:'Law/Monitor',glyph:'□',description:'Temporal laws and monitor delivery.'},{id:'Verification',glyph:'✓',description:'Static, model, runtime, and trusted guarantees.'}
+  {id:'Overview',glyph:'◎',description:'Design summary, build state, and Glyph 0.4 coverage.'},{id:'Capability',glyph:'◇',description:'Ownership, sharing, links, borrows, and capability boundaries.'},{id:'Resource',glyph:'ρ',description:'Symbolic resource identities and state transitions.'},{id:'Law/Monitor',glyph:'□',description:'Temporal laws and monitor delivery.'},{id:'Verification',glyph:'✓',description:'Static, model, runtime, and trusted guarantees.'}
  ]},{label:'Program',views:[
   {id:'Architecture',glyph:'⌘',description:'System components and connections.'},{id:'State',glyph:'S',description:'State machines and transitions.'},{id:'Logic',glyph:'λ',description:'Algorithm blocks, branches, and pipelines.'},{id:'Flow',glyph:'→',description:'Lowered execution flow.'},{id:'Time',glyph:'T',description:'Temporal and safety constraints.'}
  ]},{label:'Generated',views:[

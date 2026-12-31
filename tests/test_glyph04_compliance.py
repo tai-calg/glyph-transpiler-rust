@@ -17,7 +17,7 @@ class Glyph04ComplianceTests(unittest.TestCase):
         report = build_compliance_report(ROOT)
 
         self.assertTrue(report.passed, "\n".join(report.errors))
-        self.assertGreaterEqual(len(report.requirements), 18)
+        self.assertEqual(len(report.requirements), 11)
 
     def test_every_static_rule_has_negative_evidence(self) -> None:
         missing = [

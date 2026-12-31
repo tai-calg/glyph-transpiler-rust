@@ -29,8 +29,6 @@ STABILIZATION_REPORT_SCHEMA = "glyph.stabilization-report"
 GLYPH04_PUBLIC_SCHEMAS: dict[str, tuple[str, int]] = {
     "capability-ir.json": (CAPABILITY_IR_SCHEMA, IR_SCHEMA_VERSION),
     "resource-flow-ir.json": (RESOURCE_FLOW_IR_SCHEMA, IR_SCHEMA_VERSION),
-    "contracts-ir.json": (CONTRACTS_IR_SCHEMA, IR_SCHEMA_VERSION),
-    "runtime-contract-ir.json": (RUNTIME_CONTRACT_IR_SCHEMA, IR_SCHEMA_VERSION),
     "verification-report.json": (VERIFICATION_REPORT_SCHEMA, IR_SCHEMA_VERSION),
     "host-requirements-ir.json": (HOST_REQUIREMENTS_IR_SCHEMA, IR_SCHEMA_VERSION),
 }
@@ -40,21 +38,6 @@ GLYPH04_PUBLIC_SCHEMA_KEYS: dict[str, frozenset[str]] = {
         {"schema", "version", "resources", "functions", "aggregates", "operations"}
     ),
     "resource-flow-ir.json": frozenset({"schema", "version", "transitions"}),
-    "contracts-ir.json": frozenset(
-        {"schema", "version", "declarations", "applications"}
-    ),
-    "runtime-contract-ir.json": frozenset(
-        {
-            "schema",
-            "version",
-            "worlds",
-            "protocols",
-            "handlers",
-            "laws",
-            "rows",
-            "applications",
-        }
-    ),
     "verification-report.json": frozenset(
         {"schema", "version", "summary", "items"}
     ),

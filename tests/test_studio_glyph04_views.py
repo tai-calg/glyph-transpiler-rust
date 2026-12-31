@@ -53,34 +53,15 @@ class Glyph04StudioViewTests(unittest.TestCase):
                 },
             )
             self.assertEqual(view_model["summary"]["resources"], 1)
-            self.assertEqual(view_model["summary"]["worlds"], 3)
-            self.assertEqual(view_model["summary"]["protocols"], 1)
-            self.assertEqual(view_model["summary"]["handlers"], 2)
-            self.assertEqual(view_model["summary"]["laws"], 1)
+            self.assertEqual(view_model["summary"]["worlds"], 0)
+            self.assertEqual(view_model["summary"]["protocols"], 0)
+            self.assertEqual(view_model["summary"]["handlers"], 0)
+            self.assertEqual(view_model["summary"]["laws"], 0)
 
             identities = views["resource"]["identities"]
             self.assertEqual(len(identities), 1)
             self.assertEqual(identities[0]["resource"], "Buffer")
             self.assertEqual(set(identities[0]["states"]), {"Ready", "Done"})
-
-            protocol = views["protocol"]["protocols"][0]
-            self.assertEqual(
-                [event["direction"] for event in protocol["events"]],
-                ["send", "receive"],
-            )
-            self.assertEqual(
-                [event["type"] for event in protocol["events"]],
-                ["Input", "Output"],
-            )
-
-            handlers = {item["name"]: item for item in views["handler"]["handlers"]}
-            self.assertIn("Deadline", handlers)
-            self.assertIn("RetryPolicy", handlers)
-            self.assertEqual(handlers["Deadline"]["edges"][0]["source"], "target")
-
-            law = views["law"]["laws"][0]
-            self.assertEqual(law["name"], "ObservationSafe")
-            self.assertTrue(law["applications"])
 
             verification = views["verification_strength"]
             self.assertEqual(

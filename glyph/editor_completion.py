@@ -200,7 +200,6 @@ function update({force=false,allowEmpty=false}={}){
   const queryOptions={
     limit:QUERY_POOL,
     exclude:context.current,
-    allowContract:classification.id==="contract",
     exactText:classification.exactText||null,
     preferredKinds:Array.isArray(classification.preferredKinds)?classification.preferredKinds:null,
     scopeStart:Number(classification.scopeStart??-1),

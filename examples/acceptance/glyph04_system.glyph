@@ -1,39 +1,3 @@
-'@MainRequest = Main * App/Request
-'@WorkerRequest = Worker * App/Request
-'@AppWorld = Main * App
-
-'>NormalizeExchange =
-  -> Input >> <- Output
-
-'!Deadline =
-  'std.timeout(2s)
-
-'!RetryPolicy =
-  'std.retry(2,'std.exponential,'std.idempotent)
-  >> 'std.return_error
-
-'?ObservationSafe =
-  @A(!fault >> stopped)
-
-'NormalizeCall = {
-  'WorkerRequest,
-  'NormalizeExchange,
-  'Deadline
-}
-
-'RetryWorker = {
-  'WorkerRequest,
-  'RetryPolicy
-}
-
-'MainOnly = {
-  'MainRequest
-}
-
-'Observed = {
-  'ObservationSafe
-}
-
 resource Buffer[
   Ready
  |Done
@@ -49,10 +13,12 @@ resource Buffer[
 *Observation(
   fault:B,
   stopped:B
-) @{'Observed}
+)
+
+?observation_safe(*Observation)=@A(!fault>>stopped)
 
 *Cache(
-  observer:link Context @{'AppWorld}
+  observer:link Context
 )
 
 *ProcessError(
@@ -60,18 +26,16 @@ resource Buffer[
   cause:E
 )
 
->normalize(input:Input):Output=Output(input.value) @{'NormalizeCall}
+>normalize(input:Input):Output=Output(input.value)
 
->run(input:Input):Output=normalize(input) @{'MainOnly}
+>run(input:Input):Output=normalize(input)
 
->publish(owner:own Service):share Service
-  shared := owner as share
-  shared
+>keep(owner:own Service):own Service=owner
 
->remember(observer:link Context):Cache=Cache(observer) @{'WorkerRequest}
+>remember(observer:link Context):Cache=Cache(observer)
 
->fetch(id:own I):I|E=Ok(id) @{'RetryWorker}
+>fetch(id:own I):I|E=Ok(id)
 
 !process(
   buffer:own Buffer[Ready]
-):own Buffer[Done]|ProcessError @{'WorkerRequest}
+):own Buffer[Done]|ProcessError

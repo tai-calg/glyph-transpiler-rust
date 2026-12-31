@@ -45,10 +45,6 @@ class GlyphStudioSemanticNavigationTests(unittest.TestCase):
             "function:process",
             "resource:Buffer",
             "identity:rho:process:buffer",
-            "world:WorkerRequest",
-            "protocol:NormalizeExchange",
-            "handler:RetryPolicy",
-            "law:ObservationSafe",
         ):
             self.assertIn(entity_id, entity_id_set)
 
@@ -71,18 +67,6 @@ class GlyphStudioSemanticNavigationTests(unittest.TestCase):
                 "transitions",
                 "identity:rho:process:buffer",
             ),
-            relation_triples,
-        )
-        self.assertIn(
-            ("function:process", "executes-in", "world:WorkerRequest"),
-            relation_triples,
-        )
-        self.assertIn(
-            ("function:normalize", "uses-protocol", "protocol:NormalizeExchange"),
-            relation_triples,
-        )
-        self.assertIn(
-            ("function:fetch", "handled-by", "handler:RetryPolicy"),
             relation_triples,
         )
         self.assertIn(

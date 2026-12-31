@@ -1,5 +1,7 @@
 # Glyph 0.4 Implementation Status
 
+> **Historical specification:** Contract and explicit Capability conversion have been removed. For current behavior see [migration guide](REMOVED_SYNTAX.md). Legacy serialized IR readers may still display historical fields.
+
 ## Implemented
 
 - backward-compatible opt-in parsing

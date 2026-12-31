@@ -24,11 +24,6 @@ from .capability_places import extract_capabilities_with_places
 from .capability_surface_validate import validate_capability_surface
 from .capability_type_normalize import normalize_capability_types
 from .compiler import ExternDecl, FunctionDecl, GlyphError, Program, parse_program
-from .contract_application_binding import bind_field_applications_for_semantics
-from .contract_law_bridge import build_contract_law_specs
-from .contract_semantics import ContractSemanticModel, build_contract_semantics
-from .contract_type_normalize import normalize_contract_types
-from .contracts import ContractModel, extract_contracts, remap_contract_lines
 from .function_blocks import (
     FunctionBlockLowering,
     lower_function_blocks,
@@ -55,8 +50,8 @@ from .pipeline import (
     restore_lambda_source_lines,
 )
 from .preprocessor import PreprocessResult, preprocess_source, remap_source_lines
-from .runtime_contract_validate import validate_and_refine_runtime_contracts
 from .semantic import SemanticModel, build_semantic_model
+from .removed_syntax import reject_removed_syntax
 from .syntax import expand_compact_syntax
 from .temporal import SpecDecl, extract_specs
 from .temporal_codegen import append_temporal_rust
@@ -95,10 +90,6 @@ class ExpandedCompilation:
     lambdas: tuple[LambdaLowering, ...]
     opaques: tuple[OpaqueDecl, ...]
     capabilities: CapabilityModel = field(default_factory=CapabilityModel.empty)
-    contracts: ContractModel = field(default_factory=ContractModel.empty)
-    runtime_contracts: ContractSemanticModel = field(
-        default_factory=ContractSemanticModel.empty
-    )
 
 
 @dataclass(frozen=True)
@@ -117,10 +108,6 @@ class CompilationModel:
     preprocess: PreprocessResult
     expanded: ExpandedCompilation
     capabilities: CapabilityModel = field(default_factory=CapabilityModel.empty)
-    contracts: ContractModel = field(default_factory=ContractModel.empty)
-    runtime_contracts: ContractSemanticModel = field(
-        default_factory=ContractSemanticModel.empty
-    )
 
 
 @dataclass(frozen=True)
@@ -245,11 +232,9 @@ def _uses_glyph04_syntax(source: str) -> bool:
         stripped = code.strip()
         if not stripped:
             continue
-        if stripped.startswith("'") or stripped.startswith("resource "):
+        if stripped.startswith("resource "):
             return True
-        if "@{" in code or "&mut " in code:
-            return True
-        if " as share" in code or " as link" in code:
+        if "&mut " in code:
             return True
         if _CAPABILITY_TYPE_USE.search(code):
             return True
@@ -308,8 +293,6 @@ def _finalize_model(
     preprocess: PreprocessResult,
     core: _ParsedCore,
     capabilities: CapabilityModel = CapabilityModel(),
-    contracts: ContractModel = ContractModel(),
-    runtime_contracts: ContractSemanticModel = ContractSemanticModel(),
 ) -> CompilationModel:
     expanded = ExpandedCompilation(
         core.program,
@@ -322,8 +305,6 @@ def _finalize_model(
         core.lambdas,
         core.opaques,
         capabilities,
-        contracts,
-        runtime_contracts,
     )
 
     program = remap_source_lines(core.program, preprocess)
@@ -335,7 +316,6 @@ def _finalize_model(
     blocks = remap_source_lines(core.blocks, preprocess)
     lambdas = remap_source_lines(core.lambdas, preprocess)
     opaques = remap_source_lines(core.opaques, preprocess)
-    public_contracts = remap_contract_lines(contracts, preprocess.source_line)
 
     semantic = relabel_semantic_model(
         build_semantic_model(program, machines, ast_macros, specs),
@@ -360,8 +340,6 @@ def _finalize_model(
         preprocess,
         expanded,
         capabilities,
-        public_contracts,
-        runtime_contracts,
     )
 
 
@@ -385,10 +363,7 @@ def _parse_glyph04_compilation_model(
 ) -> CompilationModel:
     try:
         expanded_source = normalize_temporal_sigils(preprocess.source)
-        contract_result = extract_contracts(expanded_source)
-        canonical_contracts = normalize_contract_types(contract_result.model)
-
-        layout = normalize_multiline_declarations(contract_result.source)
+        layout = normalize_multiline_declarations(expanded_source)
         validate_capability_surface(layout.source)
         capability_result = extract_capabilities_with_places(layout.source)
         canonical_capabilities = normalize_capability_types(capability_result.model)
@@ -399,29 +374,7 @@ def _parse_glyph04_compilation_model(
             capability_result.source,
         )
         core = _parse_core(codegen_source)
-        _validate_core(core, temporal=False)
-
-        semantic_source = bind_field_applications_for_semantics(expanded_source)
-        runtime_contracts = build_contract_semantics(
-            semantic_source,
-            canonical_contracts,
-            canonical_capabilities,
-            core.program,
-        )
-        runtime_contracts = validate_and_refine_runtime_contracts(
-            expanded_source,
-            runtime_contracts,
-            canonical_contracts,
-            canonical_capabilities,
-            core.program,
-        )
-        contract_specs = build_contract_law_specs(
-            contract_result.model,
-            runtime_contracts,
-            core.program,
-        )
-        core = core.with_specs((*core.specs, *contract_specs))
-        validate_temporal_specs(core.program, core.specs)
+        _validate_core(core, temporal=True)
     except GlyphError as exc:
         raise preprocess.remap_error(exc) from exc
 
@@ -430,8 +383,6 @@ def _parse_glyph04_compilation_model(
         preprocess,
         core,
         capability_result.model,
-        contract_result.model,
-        runtime_contracts,
     )
 
 
@@ -443,6 +394,10 @@ def _legacy_parse_compilation_model(
 
     reject_reserved_temporal_macro_names(source)
     preprocess = preprocess_source(source)
+    try:
+        reject_removed_syntax(preprocess.source)
+    except GlyphError as exc:
+        raise preprocess.remap_error(exc) from exc
     if _uses_glyph04_syntax(preprocess.source):
         return _parse_glyph04_compilation_model(source_name, preprocess)
     return _parse_legacy_compilation_model(source_name, preprocess)

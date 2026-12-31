@@ -1,5 +1,7 @@
 # Glyph Host Binding Contract
 
+> **Historical specification:** Contract and explicit Capability conversion have been removed. For current behavior see [migration guide](REMOVED_SYNTAX.md). Legacy serialized IR readers may still display historical fields.
+
 ## 1. Purpose
 
 Glyph defines semantic obligations. It must not select a concrete ownership container, scheduler, transport, timer, transaction engine, monitor, or device runtime.

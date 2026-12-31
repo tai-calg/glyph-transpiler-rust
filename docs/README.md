@@ -40,9 +40,10 @@ Glyphの文書を目的別に整理しています。初めて使う場合は、
 - [Glyph v0.1 Acceptance Campaign](ACCEPTANCE.md)
 - [検証記録](VERIFICATION.md)
 
-## Capability、Resource、Contract
+## Capability、Resource
 
-- [Glyph 0.4 — Capability, Resource and Kinded Contract Space](CONTRACTS.md)
+- [削除構文の移行ガイド](REMOVED_SYNTAX.md)
+- [旧仕様（履歴資料）](CONTRACTS.md)
 - [Glyph 0.4 Implementation Status](IMPLEMENTATION_STATUS.md)
 
 ## Studioと開発環境

@@ -75,7 +75,7 @@ class OwnershipSemanticsTests(unittest.TestCase):
         self.assertEqual(len(summary.footprint.moves), 1)
         self.assertEqual(len(summary.footprint.writes), 1)
 
-    def test_move_followed_by_capability_cast_preserves_target_capability(self) -> None:
+    def test_removed_capability_cast_is_not_accepted_as_valid_ir(self) -> None:
         function = CapabilityFunction(
             "publish",
             ">",
@@ -105,10 +105,8 @@ class OwnershipSemanticsTests(unittest.TestCase):
             ),
         )
         summary = build_ownership_summaries(model)["publish"]
-        self.assertTrue(summary.approximation.is_exact, summary.violations)
-        final = {item.name: item for item in summary.final}
-        self.assertEqual(final["owner"].availability, OwnershipAvailability.MOVED)
-        self.assertEqual(final["shared"].capability, CapabilityKind.SHARE)
+        self.assertEqual(summary.approximation.kind, ApproximationKind.UNKNOWN)
+        self.assertEqual(summary.violations[0].code, "unknown-capability-operation")
 
     def test_use_after_move_in_capability_ir_is_not_silently_accepted(self) -> None:
         function = CapabilityFunction(

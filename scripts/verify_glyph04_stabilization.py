@@ -125,8 +125,7 @@ def _compile_acceptance(root: Path) -> tuple[dict[str, object], list[str]]:
     design = json.loads(first.design_json)
     for key in (
         "capabilities",
-        "contracts",
-        "runtime_contracts",
+        "resource_flow",
         "verification",
         "host_requirements",
     ):
