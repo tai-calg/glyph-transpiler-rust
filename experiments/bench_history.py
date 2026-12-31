@@ -1,4 +1,4 @@
-"""直近3標本と飽和カウンタを評価する。合成データでRustの3実装を比較する。"""
+"""直近3標本と飽和カウンタを評価する。合成データでRustの各実装を比較する。"""
 from pathlib import Path
 import subprocess
 import tempfile
@@ -44,7 +44,7 @@ fn batch(f: Kernel, data: &[(bool,u64)], reps: usize) -> u64 {
     black_box(sum)
 }
 fn main() {
-    let kernels: [Kernel;3] = [sequential, glyph_repeat_final, direct];
+    let kernels: &[Kernel] = &[sequential, glyph_repeat_final, direct];
     for (length, reps) in [(1u64,256usize),(16,128),(1023,32),(1024,32),(65536,4),(0,8)] {
         // 0 は固定シードの不均一な区間長を示す。入力値は区間ごとに反転する。
         let mut seed = 17u64;
@@ -54,10 +54,10 @@ fn main() {
             (i%2==0,n)
         }).collect();
         let expected = batch(direct,&data,reps);
-        let mut samples = [Vec::new(),Vec::new(),Vec::new()];
+        let mut samples = vec![Vec::new(); kernels.len()];
         for round in 0..22 {
-            for k in 0..3 {
-                let i = (round+k)%3;
+            for k in 0..kernels.len() {
+                let i = (round+k)%kernels.len();
                 let start = Instant::now();
                 let result = batch(black_box(kernels[i]),black_box(&data),reps);
                 let elapsed = start.elapsed().as_nanos();
@@ -100,7 +100,7 @@ fn direct(s: Filter, e: bool, n: u64) -> Filter {
     return source, harness
 
 
-def benchmark(glyph, harness):
+def benchmark(glyph, harness, *, compare_table=False):
     """入力はGlyphソースとRust測定コード。Rustの準備時間と区間あたり中央値/p95を標準出力へ記録する。"""
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "history.rs"
@@ -110,17 +110,25 @@ def benchmark(glyph, harness):
         if not enabled:
             raise RuntimeError("特殊化に失敗")
         generated = time.perf_counter()
+        labels = "sequential generated direct"
+        if compare_table:
+            # 同じバイナリに従来版を追加し、同一の入力列で比較する。
+            baseline, _ = emit(glyph, project=False)
+            signature = "pub fn glyph_repeat_final"
+            source += "\npub fn table_repeat" + baseline.split(signature, 1)[1]
+            harness = harness.replace("glyph_repeat_final, direct]", "glyph_repeat_final, direct, table_repeat]")
+            labels += " table"
         path.write_text(source + harness, encoding="utf-8")
         compile_start = time.perf_counter()
         subprocess.run(["rustc", "--edition=2021", "-C", "opt-level=3", path, "-o", exe], check=True)
         print(f"emit_ms={(generated-start)*1000:.2f} rustc_ms={(time.perf_counter()-compile_start)*1000:.2f}")
-        print("ns/run median/p95: sequential generated direct", flush=True)
+        print("ns/run median/p95:", labels, flush=True)
         subprocess.run([exe], check=True, timeout=120)
 
 
 if __name__ == "__main__":
     subprocess.run(["rustc", "--version"], check=True)
     print("history")
-    benchmark(SOURCE, HARNESS)
+    benchmark(SOURCE, HARNESS, compare_table=True)
     print("saturation")
     benchmark(*saturation())
