@@ -95,7 +95,7 @@ console.log(JSON.stringify({{
         self.assertIn("Macro", data["normalize"]["kinds"])
         self.assertIn("Macro", data["ast"]["kinds"])
         self.assertIn("System", data["control"]["kinds"])
-        self.assertIn("Contract", data["check"]["kinds"])
+        self.assertNotIn("Contract", data["check"]["kinds"])
         self.assertIn("Binding", data["local"]["kinds"])
         self.assertEqual(data["commentOnly"]["codeCount"], 0)
         self.assertEqual(data["machines"][0]["name"], "ControllerMachine")

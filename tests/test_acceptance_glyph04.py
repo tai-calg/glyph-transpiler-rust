@@ -23,17 +23,17 @@ class Glyph04AcceptanceTests(unittest.TestCase):
         self.assertEqual(first.artifacts, second.artifacts)
         self.assertEqual(first.design_json, second.design_json)
         self.assertIn("capability-ir.json", first.diagrams.files)
-        self.assertIn("contracts-ir.json", first.diagrams.files)
-        self.assertIn("runtime-contract-ir.json", first.diagrams.files)
+        self.assertNotIn("contracts-ir.json", first.diagrams.files)
+        self.assertNotIn("runtime-contract-ir.json", first.diagrams.files)
         self.assertIn("verification-report.json", first.diagrams.files)
-        self.assertIn("ContractObservationSafeObservationStreamingMonitor", first.artifacts.logic)
+        self.assertIn("ObservationSafeStreamingMonitor", first.artifacts.logic)
 
         capability = json.loads(first.diagrams.files["capability-ir.json"])
-        runtime = json.loads(first.diagrams.files["runtime-contract-ir.json"])
         verification = json.loads(first.diagrams.files["verification-report.json"])
 
         self.assertEqual(capability["resources"][0]["name"], "Buffer")
-        self.assertTrue(any(item["target"] == "normalize" for item in runtime["applications"]))
+        self.assertNotIn("runtime_contracts", json.loads(first.design_json))
+        self.assertIn("resource-flow-ir.json", first.diagrams.files)
         self.assertGreater(verification["summary"]["static"], 0)
         self.assertGreater(verification["summary"]["trusted"], 0)
 

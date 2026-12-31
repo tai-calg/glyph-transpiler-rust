@@ -6,7 +6,7 @@ _MARKER = "glyph-editor-lexical-index-v2"
 LEXICAL_WORKER_JS = r"""(()=>{
 const isStart=code=>(code>=65&&code<=90)||(code>=97&&code<=122)||code===95;
 const isPart=code=>isStart(code)||(code>=48&&code<=57);
-const KIND_PRIORITY=["Resource","Type","StateField","State","Field","Function","EntryFunction","Source","Sink","Temporal","Machine","System","Macro","Binding","Parameter","Contract","Identifier"];
+const KIND_PRIORITY=["Resource","Type","StateField","State","Field","Function","EntryFunction","Source","Sink","Temporal","Machine","System","Macro","Binding","Parameter","Identifier"];
 
 function stripComments(source){
   return source.split("\n").map(line=>{
@@ -223,8 +223,6 @@ self.onmessage=event=>{
   const systemRe=/^system[ \t]+([A-Za-z_][A-Za-z0-9_]*)\b/gm;
   while((match=systemRe.exec(codeSource))!==null)mark(match[1],"System");
 
-  const contractRe=/^'[@>!?]?[ \t]*([A-Za-z_][A-Za-z0-9_]*)\b/gm;
-  while((match=contractRe.exec(codeSource))!==null)mark(match[1],"Contract");
 
   const machineRe=/^machine[ \t]+([A-Za-z_][A-Za-z0-9_]*)[ \t]*\(/gm;
   while((match=machineRe.exec(codeSource))!==null){
@@ -338,7 +336,7 @@ function machineInfo(name){
 }
 function allPositions(row){return row&&snapshot?snapshot.positions.subarray(row.allOffset,row.allOffset+row.allCount):new Int32Array()}
 function codePositionsFor(row){return row&&snapshot?snapshot.codePositions.subarray(row.codeOffset,row.codeOffset+row.codeCount):new Int32Array()}
-function query(prefix,caret,{limit=8,exclude="",kinds=null,owner=null,allowContract=false}={}){
+function query(prefix,caret,{limit=8,exclude="",kinds=null,owner=null}={}){
   if(!snapshot)return[];
   const text=String(prefix??"");
   const records=snapshot.records;
@@ -353,7 +351,6 @@ function query(prefix,caret,{limit=8,exclude="",kinds=null,owner=null,allowContr
     if(owner&&!ownedKinds.length)continue;
     const candidateKinds=owner?ownedKinds:row.kinds;
     if(kindSet&&!candidateKinds.some(kind=>kindSet.has(kind)))continue;
-    if(!allowContract&&row.kinds.length===1&&row.kinds[0]==="Contract")continue;
     const positions=codePositionsFor(row);
     rows.push({
       text:row.text,kind:row.kind,kinds:[...row.kinds],owners:[...row.owners],origin:"document",

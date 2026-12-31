@@ -26,7 +26,6 @@ CANONICAL_RESERVED_WORDS = frozenset(
         "share",
         "link",
         "mut",
-        "as",
         "true",
         "false",
         "A",
@@ -54,9 +53,8 @@ const TOP_LEVEL_KEYWORDS=["system","machine","assembly","resource","ext"];
 const SYSTEM_KEYWORDS=["entry","source","sink"];
 const MACHINE_KEYWORDS=["select","action","init","next","success","failure"];
 const CAPABILITY_KEYWORDS=["own","share","link"];
-const EXPRESSION_KEYWORDS=["as","true","false"];
+const EXPRESSION_KEYWORDS=["true","false"];
 const BORROW_KEYWORDS=["mut"];
-const AS_TARGETS=["share","link"];
 const TEMPORAL_WORD_OPERATORS=["U","W"];
 const TEMPORAL_SIGILS=["A","E"];
 const PREPROCESSOR_DIRECTIVES=["end"];
@@ -168,9 +166,6 @@ function classify(context){
   const afterAt=context.left>lineStart&&source[context.left-1]==="@";
   const temporalFormula=isTemporalFormula(trimmed);
 
-  if(context.left>0&&source[context.left-1]==="'"){
-    return withDefaults({id:"contract",strict:true,kinds:["Contract"]},scope);
-  }
 
   if(afterAt&&temporalFormula){
     return withDefaults({id:"temporal-sigil",strict:true,kinds:[],static:staticRows(TEMPORAL_SIGILS,"Temporal"),staticMinPrefix:0,allowEmptyStatic:true},scope);
@@ -231,9 +226,6 @@ function classify(context){
     }
   }
 
-  if(/\bas\s+[A-Za-z0-9_]*$/.test(trimmed)){
-    return withDefaults({id:"capability-target",strict:true,kinds:[],static:staticRows(AS_TARGETS,"Capability"),staticMinPrefix:1},scope);
-  }
 
   const typeMode=typeContext(lineBefore);
   if(typeMode){

@@ -25,7 +25,7 @@ Glyphはアプリケーションの細部をすべて実装する言語ではあ
 13. [時間制約](#13-時間制約)
 14. [マクロ](#14-マクロ)
 15. [CapabilityとResource](#15-capabilityとresource)
-16. [Contract](#16-contract)
+16. [旧構文からの移行](#16-旧構文からの移行)
 17. [理論的基盤と保証範囲](#17-理論的基盤と保証範囲)
 18. [生成物](#18-生成物)
 19. [Glyph Studioの操作](#19-glyph-studioの操作)
@@ -183,7 +183,7 @@ Glyphの文法は、設計対象を次の順序で記述するように構成さ
 2. **関数と分岐**で、入力から出力を得る判断や変換を定義する
 3. **外部境界**で、システム外からの入力と外部への作用を分離する
 4. **SystemとMachine**で、処理全体と状態遷移の境界を定義し、必要なら**Assembly**でMachine同士を接続する
-5. 必要に応じて、**時間制約、Resource、Contract**を追加する
+5. 必要に応じて、**時間制約、Resource**を追加する
 
 最初にすべての記号を暗記する必要はありません。通常は`*`、`+`、`>`、`>>`、`:=`、`ext`、`!`、`system`、`machine`、`assembly`まで理解すれば、基本的な設計を記述できます。
 
@@ -202,7 +202,6 @@ Glyphの文法は、設計対象を次の順序で記述するように構成さ
 | 11 | `assembly Name` | Machine Assembly | Machine instanceを名前付きで配置し、既存の`!`作用を別Machineの入力へ接続する | 独立した状態機械を明示的な型付き経路で合成するため |
 | 12 | `?name(...)=...` | 時間制約 | 実行履歴に対する安全条件や期限を表す | 単一関数では表せない時間的要求を設計へ含めるため |
 | 13 | `resource Name[...]` | 状態付き資源 | 資源の所有形態と状態を表す | 二重使用や不正な状態遷移を静的に検査するため |
-| 14 | `'...` | Contract | 実行場所、通信手順、失敗処理、法則を付加する | 本体とは別の横断的要求を機械処理可能にするため |
 | 15 | `@NAME=...` / `@name(x)=...` | マクロ | 定型式や構文を再利用する | 重複を減らし、同じ設計規則を再利用するため |
 | 16 | `=Name=Type` | 型別名 | 既存型へ別名を付ける | 型表現へ設計上の名前を与えるため |
 | 17 | `~name(...)` | Rust実装関数 | 型契約だけGlyphへ置く | 既存ライブラリや複雑な処理をHost側へ残すため |
@@ -363,12 +362,9 @@ send_request >> receive_response
 | `==` | 式 | 等値比較 |
 | `!` | 行頭`!write(...)` | 外部作用宣言 |
 | `!` | 式`!condition` | 論理否定 |
-| `'!` | Contract宣言 | Handler Contract |
 | `@` | `@MAX`, `@limit(...)` | raw / ASTマクロ宣言 |
 | `@A`, `@E` | 時間制約 | always / eventually |
-| `@{'Contract}` | 宣言への付加 | Contract適用* |
 | `-> T`, `<- T` | Protocol内 | 送信方向 / 受信方向* |
-| `'Name` | Contract位置 | Contract名* |
 | `Name` | 通常位置 | 型・関数・値などのObject名 |
 
 ※ * は開発段階の追加機能のため、理解しなくても基本的なGlyphコードを記述できます。
@@ -702,15 +698,7 @@ CapabilityとResourceは、値の型だけでなく、**誰がその値を保持
 >clear(buffer:&mut Buffer):B
 ```
 
-Capability変換:
-
-```glyph
-shared := owner as share
-weak := &shared as link
-live := (&weak as share)?
-```
-
-`as`は一般のデータ変換やResource状態変更には使用できません。
+明示的なCapability変換（`as`）は削除されました。所有権の移動と借用は維持されます。
 
 ### Resource
 
@@ -729,54 +717,9 @@ resource Buffer[Allocated|Ready|InFlight|Used|Retired]
 
 ---
 
-## 16. Contract
+## 16. 旧構文からの移行
 
-Contractは、通常の関数本体だけでは表しにくい**実行場所、通信順序、timeout、retry、rollback、安全法則**などの横断的要求を、型や関数へ付加するために導入されています。
-
-これらを個別のキーワードや手書きの設計文書として増やすのではなく、World、Protocol、Handler、Lawという独立したContractとして定義し、必要な宣言へ組み合わせて適用します。これにより、処理本体を変更せず、同じ通信手順や失敗方針を複数の関数へ再利用できます。
-
-ContractはAlpha段階の上級機能です。現時点では構文、参照整合性、要求IR、monitor要求などを生成しますが、thread、executor、transport、timer、取消、retry、rollbackを自動実装するものではありません。Contractが要求する実行時挙動はHost側で実装し、その適合性を別途確認する必要があります。
-
-Contractは通常の型や関数へ、実行場所、通信手順、失敗処理、法則を付加する上級機能です。
-
-| 宣言 | 種類 | 目的 |
-|---|---|---|
-| `'@Name=...` | World | 実行場所と領域 |
-| `'>Name=...` | Protocol | 値の送受信順序 |
-| `'!Name=...` | Handler | timeout、retry、rollback |
-| `'?Name=...` | Law | 守るべき時間・安全条件 |
-| `'Name={...}` | Bundle | 複数Contractをまとめる |
-
-```glyph
-'@WorkerTask=Worker * App/Window/Task
-
-'>RequestReply=
-  -> Request
-  >> <- Response
-
-'!RequestPolicy=
-  'std.timeout(2s)
-  >> 'std.retry(3,'std.exponential,'std.idempotent)
-  >> 'std.return_error
-
-'?Deadline=@A(start >> @E 2s finish)
-```
-
-Bundleと適用:
-
-```glyph
-'WorkerCall={
-  'WorkerTask,
-  'RequestReply,
-  'RequestPolicy,
-  'Deadline
-}
-
-!process(image:own Image[Ready]):ProcessResult
-  @{'WorkerCall}
-```
-
-実際のthread、executor、transport、timer、取消、retry、rollback、compensationはHost側で実装します。
+Contract（World、Protocol、Handler、Law、Bundle）とその適用、およびCapability変換 `as` は削除されました。旧ソースはコンパイル時に明示的なエラーになります。詳細は [移行ガイド](docs/REMOVED_SYNTAX.md) を参照してください。
 
 ---
 
@@ -806,7 +749,6 @@ Glyphは複数の理論を一つの設計体験へ接続しています。ただ
 | 時間制約 | LTL系の時相論理、有限trace semantics | `@A`, `@E`, bounded eventually, `U`, `W`, 三値判定、streaming monitorの部分集合 | `X`、一般formula progression、無限trace完全検証、WCET |
 | Capability / Resource | affine・linear type、ownership、typestate | move / borrow / state / symbolic identityの静的検査 | Rust borrow checkerの完全代替、soundness theorem、deadlock検査 |
 | Protocol | session type / communicating processの考え方 | 方向、順序、choice、parallel構造の検査・IR | transport実行、distributed conformance、通信障害の完全検証 |
-| Contract / Law | design by contract、runtime verification | 要求IR、静的整合性、monitor要求、verification strength | 一般Hoare logic、SMT証明、定理証明 |
 | モノイダル構造 | tensor、独立な合成 | 積構造、複数Capability、純粋で独立と判断できるlaneのIR | thread・async・GPU並列実行の保証、圏の法則の一般証明 |
 | System境界 | typed call graph / effect boundary | entry/source/sink検査、到達可能call graph、完全な関数signature、図生成 | 外部装置・network・driverの正しさ |
 | Rust・図・IR生成 | 意味保存変換の工学的設計 | 同一validated modelからの決定的生成、回帰試験 | compiler correctnessや完全なsemantic preservationの形式証明 |
@@ -844,7 +786,7 @@ Glyphは複数の理論を一つの設計体験へ接続しています。ただ
 - 純粋計算と外部作用の境界を明示する
 - 状態遷移を構造化し、対応範囲でcoverageと到達可能性を解析する
 - 対応する時相式を有限traceまたはruntime monitor用に変換する
-- Capability、Resource、Protocol、Contract要求を機械処理可能なIRへする
+- Capability、Resource要求を機械処理可能なIRへする
 - 同じvalidated modelからRust、JSON、図を決定的に生成する
 - 生成物とwitnessを継続的な回帰試験へかける
 
@@ -883,8 +825,8 @@ source-map.json
 io-state-views.json
 capability-ir.json
 resource-flow-ir.json
-contracts-ir.json
-runtime-contract-ir.json
+
+
 verification-report.json
 type-algebra-ir.json
 type-algebra-tooling.json
@@ -1031,7 +973,7 @@ cargo test
 | 言語仕様全体 | [`docs/LANGUAGE.md`](docs/LANGUAGE.md) |
 | Machine Assembly | [`docs/machine-assembly.md`](docs/machine-assembly.md) |
 | 時間制約 | [`docs/TEMPORAL.md`](docs/TEMPORAL.md) |
-| Capability、Resource、Contract | [`docs/CONTRACTS.md`](docs/CONTRACTS.md) |
+| 削除構文の移行 | [`docs/REMOVED_SYNTAX.md`](docs/REMOVED_SYNTAX.md) |
 | I/O図と状態遷移図 | [`docs/IO_STATE_APP.md`](docs/IO_STATE_APP.md) |
 | 図の編集と出力 | [`docs/DIAGRAM_EDITOR.md`](docs/DIAGRAM_EDITOR.md) |
 | パイプラインとラムダ | [`docs/PIPELINE_DESIGN.md`](docs/PIPELINE_DESIGN.md) |

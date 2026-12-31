@@ -14,19 +14,13 @@ class VerificationReportTests(unittest.TestCase):
         self.assertNotIn("verification", design)
         self.assertNotIn("verification-report.json", outputs.diagrams.files)
 
-    def test_glyph04_reports_static_runtime_and_trusted_boundaries(self) -> None:
-        source = (
-            "'@Worker = Worker * App/Task\n"
-            "'>Exchange = -> I >> <- I\n"
-            "'!Policy = 'std.timeout(2s) >> 'std.return_error\n"
-            "'Use = {'Worker,'Exchange,'Policy}\n"
-            ">run(x:own I):I=x @{'Use}\n"
-        )
+    def test_glyph04_reports_static_and_trusted_boundaries(self) -> None:
+        source = "resource Buffer[Ready|Used]\n!use(buffer:own Buffer[Ready]):own Buffer[Used]\n"
         outputs = compile_outputs(source)
         report = json.loads(outputs.diagrams.files["verification-report.json"])
 
         self.assertGreater(report["summary"]["static"], 0)
-        self.assertGreater(report["summary"]["runtime"], 0)
+        self.assertNotIn("runtime", report["summary"])
         self.assertGreater(report["summary"]["trusted"], 0)
         self.assertIn("verification", json.loads(outputs.design_json))
 

@@ -5,7 +5,7 @@ FAST_LEXICAL_WORKER_JS = r"""(()=>{
 const isStart=code=>(code>=65&&code<=90)||(code>=97&&code<=122)||code===95;
 const isPart=code=>isStart(code)||(code>=48&&code<=57);
 const IDENT=/^[A-Za-z_][A-Za-z0-9_]*$/;
-const KIND_PRIORITY=["Resource","Type","StateField","State","Field","Function","EntryFunction","Source","Sink","Temporal","Machine","System","Macro","Binding","Parameter","Contract","Identifier"];
+const KIND_PRIORITY=["Resource","Type","StateField","State","Field","Function","EntryFunction","Source","Sink","Temporal","Machine","System","Macro","Binding","Parameter","Identifier"];
 
 function splitTopLevel(text,separator){
   const output=[];
@@ -177,12 +177,6 @@ self.onmessage=event=>{
       if(name&&name!=="A"&&name!=="E")mark(name,"Macro");
       continue;
     }
-    if(first==="'"){
-      match=line.match(/^'[@>!?]?[ \t]*([A-Za-z_][A-Za-z0-9_]*)\b/);
-      if(match)mark(match[1],"Contract");
-      continue;
-    }
-
     if(line.startsWith("resource")){
       match=line.match(/^resource[ \t]+([A-Za-z_][A-Za-z0-9_]*)(?:[ \t]*<[^>\n]*>)?[ \t]*\[/);
       if(match){

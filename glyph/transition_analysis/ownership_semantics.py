@@ -116,10 +116,6 @@ def build_ownership_summaries(
         moves: set[AbstractLocation] = set()
         violations: list[OwnershipViolation] = []
         operations = tuple(operations_by_function.get(name, ()))
-        completed_moves: dict[
-            tuple[int, str | None, str | None], OwnershipBinding
-        ] = {}
-
         for operation in operations:
             source = current.get(operation.source or "")
             location = _location(name, operation.source)
@@ -136,9 +132,6 @@ def build_ownership_summaries(
                     continue
                 moves.add(location)
                 writes.add(location)
-                completed_moves[
-                    (operation.line, operation.source, operation.target)
-                ] = source
                 current[source.name] = _replace_availability(
                     source,
                     OwnershipAvailability.MOVED,
@@ -183,38 +176,6 @@ def build_ownership_summaries(
                 else:
                     reads.add(location)
                     writes.add(location)
-                continue
-
-            if operation.kind == "capability_cast":
-                moved_source = completed_moves.get(
-                    (operation.line, operation.source, operation.target)
-                )
-                cast_source = (
-                    source
-                    if source is not None
-                    and source.availability is OwnershipAvailability.AVAILABLE
-                    else moved_source
-                )
-                if cast_source is None:
-                    violations.append(
-                        OwnershipViolation(
-                            "cast-from-unavailable",
-                            name,
-                            operation.source,
-                            operation.line,
-                        )
-                    )
-                    continue
-                reads.add(location)
-                if operation.target:
-                    target_kind = _capability_kind(operation.capability)
-                    current[operation.target] = OwnershipBinding(
-                        operation.target,
-                        target_kind or cast_source.capability,
-                        cast_source.resource,
-                        cast_source.state,
-                        OwnershipAvailability.AVAILABLE,
-                    )
                 continue
 
             violations.append(

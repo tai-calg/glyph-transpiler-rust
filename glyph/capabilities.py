@@ -31,10 +31,6 @@ _RESOURCE_RE = re.compile(
 _NAME_PATH_RE = re.compile(rf"{_IDENT}(?:\.{_IDENT})*")
 _CALL_RE = re.compile(rf"(?P<callee>{_IDENT})\s*\((?P<args>.*)\)\s*\??\s*$")
 _BIND_RE = re.compile(rf"^(?P<name>{_IDENT})\s*:=\s*(?P<value>.*)$")
-_AS_RE = re.compile(
-    rf"^(?P<borrow>&\s*)?(?P<source>{_IDENT}(?:\.{_IDENT})*)"
-    r"\s+as\s+(?P<target>share|link)\s*\??$"
-)
 _BORROW_RE = re.compile(
     rf"^&\s*(?P<mutable>mut\s+)?(?P<source>{_IDENT}(?:\.{_IDENT})*)$"
 )
@@ -540,15 +536,6 @@ def _erase_expression(text: str) -> str:
     prefix = r"(?P<prefix>^|[(,=])\s*"
     name = rf"(?P<name>{_IDENT}(?:\.{_IDENT})*)"
     output = erase_prefix(prefix + r"&\s*mut\s+" + name, output)
-    output = erase_prefix(
-        prefix + r"&\s*" + name + r"\s+as\s+(?:share|link)",
-        output,
-    )
-    output = re.sub(
-        rf"\b({_IDENT}(?:\.{_IDENT})*)\s+as\s+(?:share|link)\b",
-        r"\1",
-        output,
-    )
     output = erase_prefix(prefix + r"&\s*" + name, output)
     return output
 
@@ -706,63 +693,6 @@ class _FlowAnalyzer:
             )
         return value.type
 
-    def _as(
-        self,
-        values: dict[str, _FlowValue],
-        expression: str,
-        line: int,
-        function: str,
-        target_name: str | None,
-    ) -> CapabilityType | None:
-        match = _AS_RE.fullmatch(expression.strip().strip("()"))
-        if match is None:
-            return None
-        source = match.group("source").split(".", 1)[0]
-        self._use(values, source, line)
-        value = values.get(source)
-        if value is None:
-            return None
-        target = CapabilityKind(match.group("target"))
-        borrowed = match.group("borrow") is not None
-        allowed = (
-            (not borrowed and value.type.capability is CapabilityKind.OWN and target is CapabilityKind.SHARE)
-            or (
-                borrowed
-                and value.type.capability is CapabilityKind.SHARE
-                and target in {CapabilityKind.SHARE, CapabilityKind.LINK}
-            )
-            or (
-                borrowed
-                and value.type.capability is CapabilityKind.LINK
-                and target in {CapabilityKind.SHARE, CapabilityKind.LINK}
-            )
-        )
-        if not allowed:
-            raise GlyphError(
-                f"{line}行目: {value.type.capability.value} から"
-                f" {'&' if borrowed else ''}as {target.value} へ変換できない"
-            )
-        if not borrowed:
-            self._move(values, source, line, function, target_name)
-        converted = CapabilityType(
-            target,
-            value.type.name,
-            value.type.args,
-            value.type.state,
-            expression.strip(),
-        )
-        self.operations.append(
-            CapabilityOperation(
-                function,
-                "capability_cast",
-                source,
-                target_name,
-                target.value,
-                line,
-            )
-        )
-        return converted
-
     def _expression(
         self,
         values: dict[str, _FlowValue],
@@ -774,10 +704,6 @@ class _FlowAnalyzer:
         target_name: str | None = None,
     ) -> CapabilityType | None:
         stripped = expression.strip()
-        cast = self._as(values, stripped, line, function.name, target_name)
-        if cast is not None:
-            return cast
-
         borrow = _BORROW_RE.fullmatch(stripped.strip("()"))
         if borrow is not None:
             source = borrow.group("source").split(".", 1)[0]
@@ -984,9 +910,11 @@ class _FlowAnalyzer:
 
 
 def extract_capabilities(source: str) -> CapabilityExtraction:
+    from .removed_syntax import reject_removed_syntax
+    reject_removed_syntax(source)
     if not any(
         token in source
-        for token in ("resource ", "own ", "share ", "link ", "&mut ", " as ")
+        for token in ("resource ", "own ", "share ", "link ", "&mut ")
     ):
         return CapabilityExtraction(source, CapabilityModel.empty())
 

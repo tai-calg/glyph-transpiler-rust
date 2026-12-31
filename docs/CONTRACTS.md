@@ -1,5 +1,7 @@
 # Glyph 0.4 — Capability, Resource and Kinded Contract Space
 
+> **Historical specification:** Contract and explicit Capability conversion have been removed. For current behavior see [migration guide](REMOVED_SYNTAX.md). Legacy serialized IR readers may still display historical fields.
+
 Glyph 0.4は、既存の短いGlyphを変更せず、必要な値と処理だけへ次の契約を追加する。
 
 ```text

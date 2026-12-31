@@ -1,7 +1,7 @@
 [project]
 name = "glyph-rust"
 version = "0.4.0"
-description = "A compact systems-design DSL with capability, resource, temporal, kinded runtime contracts, and typed UI projection"
+description = "A compact systems-design DSL with capability, resource, temporal constraints, and typed UI projection"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"

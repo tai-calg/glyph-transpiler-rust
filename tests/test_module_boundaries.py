@@ -35,10 +35,9 @@ class ModuleBoundaryTests(unittest.TestCase):
 
     def test_type_normalizers_share_one_shortcut_definition(self) -> None:
         capability_imports = _imports("glyph/capability_type_normalize.py")
-        contract_imports = _imports("glyph/contract_type_normalize.py")
 
         self.assertIn("type_shortcuts", capability_imports)
-        self.assertIn("type_shortcuts", contract_imports)
+        self.assertFalse((ROOT / "glyph/contract_type_normalize.py").exists())
 
     def test_artifact_layer_owns_rust_artifact_generation(self) -> None:
         artifacts = (ROOT / "glyph/artifacts.py").read_text(encoding="utf-8")

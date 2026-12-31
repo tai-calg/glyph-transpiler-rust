@@ -1,5 +1,7 @@
 # Glyph Studio Semantic Navigation
 
+> **Historical specification:** Contract and explicit Capability conversion have been removed. For current behavior see [migration guide](REMOVED_SYNTAX.md). Legacy serialized IR readers may still display historical fields.
+
 ## 1. Purpose
 
 Glyph Studioの七つの直交ビューを、単なる独立したJSON表示ではなく、同一設計を意味単位で探索できる環境へ統合する。

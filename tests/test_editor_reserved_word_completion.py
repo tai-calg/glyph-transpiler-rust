@@ -40,7 +40,6 @@ class EditorReservedWordCompletionTests(unittest.TestCase):
             "share",
             "link",
             "mut",
-            "as",
             "true",
             "false",
             "A",
@@ -61,7 +60,7 @@ class EditorReservedWordCompletionTests(unittest.TestCase):
 
     def test_static_reserved_words_use_contextual_prefix_gates(self) -> None:
         self.assertIn('const TOP_LEVEL_KEYWORDS=["system","machine","assembly","resource","ext"]', CONTEXT_SCRIPT)
-        self.assertIn('const EXPRESSION_KEYWORDS=["as","true","false"]', CONTEXT_SCRIPT)
+        self.assertIn('const EXPRESSION_KEYWORDS=["true","false"]', CONTEXT_SCRIPT)
         self.assertIn('const BORROW_KEYWORDS=["mut"]', CONTEXT_SCRIPT)
         self.assertIn('const TEMPORAL_WORD_OPERATORS=["U","W"]', CONTEXT_SCRIPT)
         self.assertIn('const TEMPORAL_SIGILS=["A","E"]', CONTEXT_SCRIPT)
@@ -142,7 +141,7 @@ console.log(JSON.stringify({{
         self.assertIn("mut", data["valueBorrow"]["candidates"])
         self.assertEqual(data["valueBorrow"]["id"], "general")
         self.assertEqual(data["valueBorrow"]["staticMinPrefix"], 1)
-        self.assertIn("as", data["asKeyword"]["candidates"])
+        self.assertNotIn("as", data["asKeyword"]["candidates"])
         self.assertEqual(data["asKeyword"]["staticMinPrefix"], 1)
         self.assertIn("true", data["trueKeyword"]["candidates"])
         self.assertIn("false", data["falseKeyword"]["candidates"])

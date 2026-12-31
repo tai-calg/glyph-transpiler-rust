@@ -93,21 +93,6 @@ class CapabilityTests(unittest.TestCase):
                 "  state\n"
             )
 
-    def test_capability_casts_are_checked(self) -> None:
-        generated = compile_source(
-            ">publish(owner:own Service):share Service\n"
-            "  shared := owner as share\n"
-            "  shared\n"
-        )
-        self.assertIn("pub fn publish", generated)
-
-        with self.assertRaisesRegex(GlyphError, "変換できない"):
-            compile_source(
-                ">bad(shared:share Service):own Service\n"
-                "  owner := shared as own\n"
-                "  owner\n"
-            )
-
     def test_capability_ir_is_emitted_only_when_used(self) -> None:
         outputs = compile_outputs(
             "resource Buffer[Ready|Used]\n"

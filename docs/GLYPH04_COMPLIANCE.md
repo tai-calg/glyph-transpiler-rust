@@ -1,5 +1,7 @@
 # Glyph 0.4 Compliance and Stabilization Gate
 
+> **Historical specification:** Contract and explicit Capability conversion have been removed. For current behavior see [migration guide](REMOVED_SYNTAX.md). Legacy serialized IR readers may still display historical fields.
+
 この文書は、Glyph 0.4の実装完了を機能数ではなく、**要件・実装・試験・保証強度の対応**によって判定する。
 
 ## Gate

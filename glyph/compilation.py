@@ -92,8 +92,6 @@ def _source_map_with_monoidal(
 def _derive(model: CompilationModel) -> Glyph04DerivedModels:
     return derive_glyph04_models(
         model.capabilities,
-        model.contracts,
-        model.runtime_contracts,
     )
 
 
@@ -127,10 +125,6 @@ def build_design_json(
     if derived.features.capabilities:
         payload["capabilities"] = model.capabilities.to_dict()
         payload["resource_flow"] = derived.resource_flow.to_dict()
-    if derived.features.contracts:
-        payload["contracts"] = model.contracts.to_dict()
-    if derived.features.runtime_contracts:
-        payload["runtime_contracts"] = model.runtime_contracts.to_dict()
     if derived.features.enabled:
         payload["verification"] = derived.verification.to_dict()
         payload["host_requirements"] = derived.host_requirements.to_dict()
@@ -302,18 +296,6 @@ def build_diagram_bundle(
         ) + "\n"
         files["resource-flow-ir.json"] = json.dumps(
             derived.resource_flow.to_dict(),
-            ensure_ascii=False,
-            indent=2,
-        ) + "\n"
-    if derived.features.contracts:
-        files["contracts-ir.json"] = json.dumps(
-            model.contracts.to_dict(),
-            ensure_ascii=False,
-            indent=2,
-        ) + "\n"
-    if derived.features.runtime_contracts:
-        files["runtime-contract-ir.json"] = json.dumps(
-            model.runtime_contracts.to_dict(),
             ensure_ascii=False,
             indent=2,
         ) + "\n"
