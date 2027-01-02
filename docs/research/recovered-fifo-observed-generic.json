@@ -1,0 +1,115 @@
+{
+  "fabric": "generic",
+  "logic_cells": 111,
+  "stats": {
+    "num_wires": 185,
+    "num_wire_bits": 536,
+    "num_pub_wires": 134,
+    "num_pub_wire_bits": 478,
+    "num_ports": 4,
+    "num_port_bits": 23,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 113,
+    "num_cells_by_type": {
+      "$_AND_": 20,
+      "$_DFFE_PP_": 40,
+      "$_MUX_": 24,
+      "$_NOT_": 10,
+      "$_OR_": 8,
+      "$_SDFFE_PP0P_": 4,
+      "$_SDFF_PP1_": 1,
+      "$_XOR_": 4,
+      "$scopeinfo": 2
+    }
+  },
+  "mapping_ms": 334.1893439992418,
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 3185.790911999902
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 3230.8079630001885
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 3289.667007999924
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "3c483cd8638ef12529c43ca88480e4c5f3c36d6f800d20ec0ffc801918f88219",
+    "reference_sha256": "97b91dff8e530c070d78707632357abb63d5fc249e503662d7200406e2724fe1",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 1719.0084989997558
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 2080.4184010003155
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 2026.5796439998667
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "c7060c0ae89d34d4db529a0c069749c7a8410d86ae7758f348dbb055d597029a",
+    "reference_sha256": "97b91dff8e530c070d78707632357abb63d5fc249e503662d7200406e2724fe1",
+    "scope": "actual projected output equality and reconstructed full-state relation after qualified reset; no timing",
+    "relation": {
+      "mode": "actual_mapped_state_relation_v1",
+      "mapped_netlist_sha256": "3e7bfff37cbb44c51f43944d5110181e20f34e8af9ef4c0761f31f5fe6c25fd9",
+      "proof_instrumented_sha256": "c7060c0ae89d34d4db529a0c069749c7a8410d86ae7758f348dbb055d597029a",
+      "witness_wires": {
+        "u.compact_root": {
+          "width": 5,
+          "driver_checked": true
+        },
+        "u.mem_read": {
+          "width": 8,
+          "driver_checked": true
+        },
+        "u.mem_words[0]": {
+          "width": 8,
+          "driver_checked": true
+        },
+        "u.mem_words[1]": {
+          "width": 8,
+          "driver_checked": true
+        },
+        "u.mem_words[2]": {
+          "width": 8,
+          "driver_checked": true
+        },
+        "u.mem_words[3]": {
+          "width": 8,
+          "driver_checked": true
+        }
+      },
+      "source_state_bits": 48,
+      "observed_bits": 10,
+      "all_witness_bits_driven": true,
+      "single_source_clock": true,
+      "relation": "actual compact code decoded from source certificate + actual memory words and read register"
+    },
+    "primitive_library": null
+  },
+  "source_width": 48,
+  "observed_width": 10
+}

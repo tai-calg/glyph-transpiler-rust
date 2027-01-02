@@ -1,6 +1,7 @@
 # Glyph
 
 Glyphは、ソフトウェア設計のうち、**型、判断、状態、外部境界、資源、安全条件**を短いコードへまとめ、同じ意味モデルから次を生成する設計DSLです。
+設計・図・Rustコードの生成に加え、純粋な状態遷移の一部を自動解析し、計算量を削減するネイティブ実行エンジン（研究版）を備えています。
 AIがコーディングをする時代を見据えて、「実装だけが先に進み開発後期で設計が破綻する、ないしは人間がコードを把握できなくなる」という課題意識から、実装前に大まかな振る舞いや境界や型を記述して設計できる言語が欲しいという動機で開発しました。
 10分程度のコーディングで状態遷移図などのシステム設計図をレンダリング可能なコンパイラ・トランスパイラアプリケーションを目指しています。Rustのtauriフレームワークを用い、WebアプリおよびMacデスクトップアプリを構成しており、型、条件分岐、状態遷移、外部入出力のcallee/caller関数名を一つのDSLに記述し、解析結果からIRを介して、主にRustコード、状態遷移図、I/O構成図を生成可能です。
 
@@ -8,8 +9,132 @@ Glyphはアプリケーションの細部をすべて実装する言語ではあ
 
 > 現在のバージョンは`0.4.0`、開発段階はAlphaです。本番システムへ導入する場合は、生成コードとHost実装を必ずレビューしてください。
 
+## 0. Glyphが提供する二つの機能
+
+Glyphは設計記述・可視化を核とし、純粋な状態遷移については**検証付き高速実行エンジン**も提供する。前者は多様なソフトウェアの設計を対象とする。後者は形式的に扱える特定の処理領域を対象とし、任意のアプリケーションを100倍にする機能ではない。以下の高速実行は研究版V274（Linux x86-64、2027-01-02）で検証した。パッケージの製品版番号とは別の研究版識別子である。
+
+~~~text
+                同じ .glyph 設計記述
+                         │
+                   型・意味解析
+                         │
+          ┌──────────────┴─────────────────┐
+          │                                │
+    設計・実装の生成                純粋な計算の解析
+    Rust / 状態遷移図 / I/O図      状態・入力・依存関係・観測条件
+          │                                │
+    人間・AIによるHost実装      構造ごとに検証・計算変換・合成
+                                           │
+                               ┌───────────┼───────────┐
+                               │           │           │
+                          数値region     GF(2)      有限状態
+                          区間・周期     行列累乗   軌道・周期
+                               └───────────┼───────────┘
+                                  ネイティブ実行器
+                                 結果・証明・観測
+                                           │
+                                独立した元ソース検証
+~~~
+
+### 0.1 実際に書くコード
+
+次の[実行可能なサンプル](examples/readme/mixed_control.glyph)は、タイマー、小型シフトレジスタ、ラッチを一つの制御モデルに記述したものである。各コンポーネントは自身の旧状態と入力だけを読む。
+
+~~~glyph
++TimerMode=Running|Done
+*Timer(mode:TimerMode,count:u32)
+*TimerInput(enable:B,reset:B)
+>timer_step(s:Timer,x:TimerInput):Timer
+  x.reset >> Timer(Running,0)
+  s.mode==Running&s.count>=1000000 >> Timer(Done,s.count)
+  s.mode==Running&x.enable&s.count<1000000 >> Timer(Running,s.count+1)
+  _ >> s
+
+*Register(b0:B,b1:B,b2:B,b3:B)
+*RegisterInput(enable:B)
+>register_step(s:Register,x:RegisterInput):Register
+  x.enable >> Register(s.b1,s.b2,s.b3,s.b0!=s.b1)
+  _ >> s
+
++Phase=Idle|Active|Held
+*Latch(phase:Phase,latched:B)
+*LatchInput(enable:B,clear:B)
+>latch_step(s:Latch,x:LatchInput):Latch
+  x.clear >> Latch(Idle,false)
+  s.phase==Idle&x.enable >> Latch(Active,true)
+  s.phase==Active >> Latch(Held,s.latched)
+  _ >> s
+
+*State(timer:Timer,reg:Register,latch:Latch)
+*Input(timer:TimerInput,reg:RegisterInput,latch:LatchInput)
+>step(s:State,x:Input):State
+  _ >> State(timer_step(s.timer,x.timer),register_step(s.reg,x.reg),latch_step(s.latch,x.latch))
+~~~
+
+### 0.2 コンパイラが行う変換
+
+上のソースを100,000,000 logical ticks、全入力を保持して実行する。普通の逐次実行なら、毎tickに3つの関数を評価する。高速エンジンは状態と入力の型・依存関係を検査したうえで、次のように異なる計算方法を選択する。
+
+| コンポーネント | 元ソースの性質 | 導出される実行方式 | 使用用途 |
+|---|---|---|---|
+| Timer | 有限モードと境界付き整数加算 | ガードの真偽が不変な区間を抽出し、境界までまとめて計算 | ソフトウェアタイマー、状態機械の長期検証 |
+| Register | Boolean XORで表せる線形変換 | GF(2)上の行列やアフィン作用として合成・累乗 | LFSR、CRC、ビット演算の仮想試験 |
+| Latch | 小規模な有限型の組合せ | 遷移関係を列挙し、周期・固定点に達した後の反復を省略 | 制御状態、デジタル論理の反復試験 |
+
+- Timerの場合、保持入力の下で count が1,000,000に達するまでは count←count+n と等価な区間にまとめられる。その次のtickでDoneへ移行し、その後状態は変化しない。境界や入力変更を飛び越えない。
+- Registerの場合、enableがtrueのとき [b0,b1,b2,b3]ᵀ → [b1,b2,b3,b0⊕b1]ᵀ である。行列Aを構成し、保持区間の状態は A^n s になる。実際の観測に必要な最初の成立・不成立時刻も別途正確に計算する。
+- Latchの場合、Idle → Active → Held → Held ... と遷移する。周期または固定点を使い、各状態の出現回数と最初の時刻を復元する。
+
+これらは変換の概念説明であり、ネイティブ実装コードそのものではない。エンジンは観測条件、演算の型、入力変更、境界、オーバーフロー、依存関係を検証し、許容できない構造では未検証の高速化を行わない。外部作用を伴う処理はこの例の対象外である。
+
+### 0.3 実行方法と実際の結果
+
+V274配布物にはビルド済み共有ライブラリと独立検証用Pythonパッケージを含む。信頼した配布物のハッシュは SHA256SUMS で照合する。ソースを展開したディレクトリで実行する。以下はV274の配布バイナリに対するコマンドであり、別のビルドでは正当性を確認したハッシュを使用する。
+
+~~~bash
+PYTHONPATH=. python examples/readme/run_mixed.py /path/to/libglyph-direct.so \
+  d4c392bb2b07d92ba95d1014480b209125ac51e122a8335fab58da620c1cc096
+~~~
+
+[Python呼び出し例](examples/readme/run_mixed.py)では、元のソースと観測条件を渡すだけで、region・affine・finiteの構成を自動選択する。入力は型付きのスナップショットとして指定できる。最終状態、観測結果、assertion、実行成果物と選択receiptを取得し、元のソースと入力を用いて独立に再検証する。
+
+実機ではなく、この100,000,000論理tickの純粋な仮想実行で得られた[実際のJSON](examples/readme/expected.json)は以下のとおり。
+
+| 項目 | 確認値 |
+|---|---:|
+| Timer最終状態 | Done, count=1,000,000 |
+| TimerがDoneになった最初のtick | 1,000,001 |
+| Doneの状態観測回数 | 99,000,000 |
+| Register最終状態 b0,b1,b2,b3 | true,false,true,true |
+| Registerのhead条件の初成立 / 初不成立 | 0 / 1 |
+| LatchがHeldになった最初のtick | 2 |
+| Heldかつlatched=trueの観測回数 | 99,999,999 |
+| 4件のassertion / 独立検証 | 合格 / verified=true |
+
+初期状態（tick 0）を含めて観測するので、全観測点は100,000,001。charged_workはエンジン固有の計上量であり、CPU命令数や実時間を意味しない。
+
+### 0.4 どのくらい速いか
+
+別途、より大きな数値・有限状態・GF(2)の混合モデルについて、同じシナリオと観測内容で最適化済み通常C++ / Rust、および高速アルゴリズムを手書きしたC++と比較した。以下は上の小さなサンプルの速度ではなく、V274正式版の実測である。起動・入力読込・証明・実行の中央値（5回交互）。型付き入力は事前準備済み。独立第三者検証の実行時間は含まない。
+
+| 条件 | Glyph V274 | C++ -O3 | Rust -O | 手書き高速C++ |
+|---|---:|---:|---:|---:|
+| 長期混合遷移 | 16.361ms | 2746.990ms | 4549.692ms | 5.507ms |
+| 密入力・混合bank | 43.576ms | 54.866ms | 9.132ms | 39.304ms |
+
+長期混合の通常C++比約168倍 / Rust比約278倍。一方、手書き高速C++と密入力Rustには負ける。密入力での100倍高速化や実アプリ全体の100倍高速化は未達である。準備済み・直接入力生成を含む比較は[全比較表・再現条件](docs/research/runtime-benchmark-v274-ja.md)を参照。別計測で密入力bankの独立元ソース検証は約6.22秒、native実行は約27.30msであった。第三者検証までを含むライフサイクルには未解決の負担があり、上表の速度倍率に含めていない。
+
+### 0.5 保証範囲と使い所
+
+対象は純粋で型付きの状態遷移・データフローで、観測とassertionを明示した仮想実行である。制御ロジックの長期状態検証、論理回路の機能シミュレーション、繰返し演算が有力である。組込みソフトウェアへの転用は次の研究方向であり、現時点の物理デバイス実装・実時間制御の保証ではない。ハッシュは入力と成果物を拘束するために使用し、それだけで意味の等価性を証明したことにはしない。現在は元ソースの独立証明と参照観測を検査するが、一般的なx86機械語の全意味を形式証明する製品ではない。
+
+実行機能の操作・証明範囲: [高速化Quickstart](docs/research/verified-acceleration-quickstart.md) / [混合実行の仕様](docs/research/native-mixed-product.md)。
+
+---
+
 ## 目次
 
+0. [検証付き高速実行：コード例・変換・実測](#0-glyphが提供する二つの機能)
 1. [Glyph Studio](#1-glyph-studio)
 2. [Glyphで解決する問題](#2-glyphで解決する問題)
 3. [最短で試す](#3-最短で試す)
@@ -986,3 +1111,54 @@ cargo test
 ## 23. ライセンス
 
 MIT License。詳細は[`LICENSE`](LICENSE)を参照してください。
+### Experimental verified virtual simulation / verification (isolated native backend)
+
+The ordinary Glyph compiler and Studio still use their existing pathways. For pure, explicitly typed state-transition functions, the opt-in `glyph-sim` command compiles a restricted transition fragment into a verified virtual observation engine, avoiding unnecessary sequential simulation when its preconditions are established. This is a prototype, not a general-purpose runtime or physical controller.
+
+```sh
+# From this checkout (no installation required):
+python -m glyph.verified_sim_cli examples/verified_drift_work_pause.glyph \
+  examples/verified_temporal_query_scenarios.json --function step --output result.json
+# After package installation, the equivalent command is glyph-sim.
+# Repeated runs can explicitly share a private local native build cache:
+python -m glyph.verified_sim_cli examples/verified_drift_work_pause.glyph \
+  examples/verified_temporal_query_scenarios.json --function step --output result2.json \
+  --cache-dir .glyph-native-cache
+```
+
+Input scenario format selects the proof backend (numeric region, finite, affine, coupled, multi-control, or typed graph composition); an incompatible explicit backend/engine is an error. See [verified acceleration quickstart](docs/research/verified-acceleration-quickstart.md) for mixed graph, active-time compression, certificate checks, native fallback, and reproducible comparisons. The result contains exact first-occurrence and count observations, final state and pass/fail assertions, prepare/build/execute timings, and cache hit status. The finite backend admits independent or closed overlapping directed projections and typed pair predicates; the region backend admits guarded unsigned counter translations and conjunctions of mode/counter conditions. Results are sampled at every logical tick (including initial tick zero). Larger or effectful unsupported fragments are rejected rather than silently approximated. A C++20 compiler (`g++`) is required for native execution; interpreted proved-plan execution does not require it. Use `glyph-verify-compile --help` to emit/recheck the source-bound certificate and native code. The optional local cache is private and verifies content/identity, but is not an adversarial executable sandbox.
+
+See [verified temporal observations and independent measurements](docs/research/verified-temporal-observations.md) for proof conditions, actual performance, amortization, and limitations.
+
+The affine backend targets coupled linear Boolean systems: canonical ANF and a bounded control cover split nonlinear control bits from held linear data bits, then certify GF(2) state-map powers and exact parity first-hit/first-miss (not hit counts).
+
+```sh
+python -m glyph.verified_sim_cli examples/verified_affine_wide_bank.glyph \
+  examples/verified_affine_wide_scenarios.json --function step --output affine-result.json
+# Optional independently verified native representation:
+# --affine-layout augmented
+```
+
+The result identifies the automatically selected control and data fields. The example has 63 state bits and 63 external input bits but only four certified control modes. See the research report for experimental baselines and limits.
+
+For a separate restricted machine-code experiment on x86-64, inspect a certified affine mode's direct linear kernel:
+
+```sh
+python -m glyph.verified_x86_cli examples/verified_affine_wide_bank.glyph \
+  --function step --mode 2 --kernel state --assembly kernel.S --certificate kernel.json
+python -m glyph.verified_x86_cli examples/verified_affine_wide_bank.glyph \
+  --function step --verify kernel.json
+# Optional --linked <ELF executable> checks its named symbol's exact bytes.
+```
+
+The kernel uses System V AMD64 ABI, fixed shift/mask/XOR instructions only. It is an independently checked research kernel, not a full verified machine-code compiler or a replacement for the ordinary Glyph simulator. The input-offset kernel returns the linear part separately from its certificate's constant bias.
+
+### Experimental synthesizable Boolean RTL
+
+The optional `glyph-rtl` compiler emits synthesizable SystemVerilog for
+pure Boolean products and ordered next-state functions, including nested
+products and acyclic function calls. It independently derives a canonical
+source Boolean reference; Yosys can prove combinational equivalence and
+synchronous load/base and equal-prestate induction, including after generic
+gate synthesis. See [RTL quickstart and proof limits](docs/research/verified-rtl-quickstart.md).
+Normal Glyph/Rust generation is unchanged.

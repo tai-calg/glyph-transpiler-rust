@@ -1,0 +1,168 @@
+{
+  "component_map": [
+    {
+      "backend": "region",
+      "field": "timer",
+      "function": "timer_step",
+      "input_field": "timer",
+      "queries": [
+        {
+          "mode": "Done",
+          "name": "done",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "backend": "affine",
+      "field": "reg",
+      "function": "register_step",
+      "input_field": "reg",
+      "queries": [
+        {
+          "fields": [
+            "b0"
+          ],
+          "name": "head",
+          "value": true
+        }
+      ]
+    },
+    {
+      "backend": "finite",
+      "field": "latch",
+      "function": "latch_step",
+      "input_field": "latch",
+      "queries": [
+        {
+          "name": "held",
+          "terms": [
+            {
+              "field": "phase",
+              "value": "Held"
+            },
+            {
+              "field": "latched",
+              "value": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "last_state": {
+    "latch": {
+      "latched": true,
+      "phase": "Held"
+    },
+    "reg": {
+      "b0": true,
+      "b1": false,
+      "b2": true,
+      "b3": true
+    },
+    "timer": {
+      "count": 1000000,
+      "mode": "Done"
+    }
+  },
+  "observations": {
+    "latch": {
+      "counts": [
+        [
+          1,
+          1,
+          99999999
+        ],
+        [
+          1,
+          100000000
+        ]
+      ],
+      "first_tick": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "queries": {
+        "held": {
+          "count": 99999999,
+          "first_tick": 2
+        }
+      }
+    },
+    "reg": {
+      "queries": {
+        "head": {
+          "first_hit": 0,
+          "first_miss": 1
+        }
+      }
+    },
+    "timer": {
+      "counts": {
+        "Done": 99000000,
+        "Running": 1000001
+      },
+      "first_tick": {
+        "Done": 1000001,
+        "Running": 0
+      },
+      "queries": {
+        "done": {
+          "count": 99000000,
+          "first_tick": 1000001
+        }
+      }
+    }
+  },
+  "assertions": {
+    "latch": [
+      {
+        "count": 99999999,
+        "first_tick": 2,
+        "kind": "query_eventually",
+        "name": "held",
+        "passed": true,
+        "query": "held"
+      }
+    ],
+    "reg": [
+      {
+        "field": "b0",
+        "kind": "final",
+        "name": "final head",
+        "observed": true,
+        "passed": true,
+        "value": true
+      }
+    ],
+    "timer": [
+      {
+        "field": "count",
+        "kind": "final",
+        "name": "limit",
+        "observed": 1000000,
+        "passed": true,
+        "value": 1000000
+      },
+      {
+        "count": 99000000,
+        "first_tick": 1000001,
+        "kind": "eventually",
+        "mode": "Done",
+        "name": "finish",
+        "passed": true
+      }
+    ]
+  },
+  "verified": true,
+  "all_pass": true,
+  "charged_work": 531
+}

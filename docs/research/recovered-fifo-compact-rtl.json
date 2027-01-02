@@ -1,0 +1,508 @@
+{
+  "qualified": true,
+  "controller_original_bits": 8,
+  "controller_compact_bits": 5,
+  "reachable_controller_states": 20,
+  "total_register_bits": 45,
+  "synchronizing_inputs": 4,
+  "preparation_ms": 1742.6650649999829,
+  "candidates": [
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoder_cost_proxy": 74,
+      "cells": 240,
+      "cells_by_type": {
+        "$_AND_": 37,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 97,
+        "$_NOT_": 20,
+        "$_OR_": 31,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 584.0318420000585,
+      "netlist_sat_not_run": false,
+      "netlist_equivalent_qualified": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "decoder_cost_proxy": 74,
+      "cells": 245,
+      "cells_by_type": {
+        "$_AND_": 37,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 100,
+        "$_NOT_": 16,
+        "$_OR_": 35,
+        "$_XOR_": 11,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 432.24526099993454,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 282,
+      "cells_by_type": {
+        "$_AND_": 61,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 81,
+        "$_NOT_": 21,
+        "$_OR_": 64,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 403.51798599976973,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 281,
+      "cells_by_type": {
+        "$_AND_": 61,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 86,
+        "$_NOT_": 20,
+        "$_OR_": 57,
+        "$_XOR_": 11,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 399.59849199976816,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 254,
+      "cells_by_type": {
+        "$_AND_": 44,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 102,
+        "$_NOT_": 16,
+        "$_OR_": 37,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 481.2757350000538,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 248,
+      "cells_by_type": {
+        "$_AND_": 40,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 102,
+        "$_NOT_": 15,
+        "$_OR_": 36,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 443.51542899994456,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 257,
+      "cells_by_type": {
+        "$_AND_": 40,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 96,
+        "$_NOT_": 18,
+        "$_OR_": 48,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 641.2957470001857,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 287,
+      "cells_by_type": {
+        "$_AND_": 64,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 80,
+        "$_NOT_": 20,
+        "$_OR_": 68,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 466.91968799996175,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 252,
+      "cells_by_type": {
+        "$_AND_": 35,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 98,
+        "$_NOT_": 22,
+        "$_OR_": 42,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 548.4798130000854,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 243,
+      "cells_by_type": {
+        "$_AND_": 34,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 99,
+        "$_NOT_": 18,
+        "$_OR_": 37,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 404.3714290000935,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 249,
+      "cells_by_type": {
+        "$_AND_": 32,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 104,
+        "$_NOT_": 19,
+        "$_OR_": 39,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 515.167725000083,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 252,
+      "cells_by_type": {
+        "$_AND_": 37,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 100,
+        "$_NOT_": 20,
+        "$_OR_": 40,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 383.42309099971317,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 255,
+      "cells_by_type": {
+        "$_AND_": 44,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 98,
+        "$_NOT_": 19,
+        "$_OR_": 39,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 521.9691580000472,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "cells": 247,
+      "cells_by_type": {
+        "$_AND_": 39,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 98,
+        "$_NOT_": 17,
+        "$_OR_": 39,
+        "$_XOR_": 8,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 11,
+      "synthesis_ms": 370.3274740000779,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 302,
+      "cells_by_type": {
+        "$_AND_": 77,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 75,
+        "$_NOT_": 22,
+        "$_OR_": 71,
+        "$_XOR_": 11,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 386.06798299997536,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 285,
+      "cells_by_type": {
+        "$_AND_": 66,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 85,
+        "$_NOT_": 20,
+        "$_OR_": 59,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 420.42200200012303,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 263,
+      "cells_by_type": {
+        "$_AND_": 39,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 101,
+        "$_NOT_": 21,
+        "$_OR_": 47,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 372.6719530000082,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "cells": 293,
+      "cells_by_type": {
+        "$_AND_": 84,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 72,
+        "$_NOT_": 23,
+        "$_OR_": 59,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 320.615405999888,
+      "netlist_sat_not_run": true
+    }
+  ],
+  "winner": {
+    "bits": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "decoder_cost_proxy": 74,
+    "cells": 240,
+    "cells_by_type": {
+      "$_AND_": 37,
+      "$_DFFE_PP_": 45,
+      "$_MUX_": 97,
+      "$_NOT_": 20,
+      "$_OR_": 31,
+      "$_XOR_": 9,
+      "$scopeinfo": 1
+    },
+    "depth_proxy": 10,
+    "synthesis_ms": 584.0318420000585,
+    "netlist_sat_not_run": false,
+    "netlist_equivalent_qualified": true
+  },
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "load_membership",
+        "proved": true,
+        "elapsed_ms": 1786.547048999637
+      },
+      {
+        "case": "valid_load_base",
+        "proved": true,
+        "elapsed_ms": 2565.6574569998156
+      },
+      {
+        "case": "valid_code_induction",
+        "proved": true,
+        "elapsed_ms": 2892.2428410000975
+      },
+      {
+        "case": "invalid_load_hold",
+        "proved": true,
+        "elapsed_ms": 1992.3363900002187
+      }
+    ],
+    "rtl_sha256": "c505702f0d53d5fb92196f0a9953660f524d81440d6669274e4ffa253c16ddb3",
+    "reference_sha256": "54b28e694925ce1c0712b172e934bd63306a054aa9e25e2cfc4e1fdcd678bdf7",
+    "scope": "conditional valid load and valid-code induction, not arbitrary invalid state equivalence"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "load_membership",
+        "proved": true,
+        "elapsed_ms": 1576.0920300003818
+      },
+      {
+        "case": "valid_load_base",
+        "proved": true,
+        "elapsed_ms": 2008.5083179997127
+      },
+      {
+        "case": "valid_code_induction",
+        "proved": true,
+        "elapsed_ms": 2357.5063140001475
+      },
+      {
+        "case": "invalid_load_hold",
+        "proved": true,
+        "elapsed_ms": 2133.3138730001338
+      }
+    ],
+    "rtl_sha256": "396867e2a8bf4f7a31b146db9bce6c3bb368041d5e2c8cc0ffac029706395bea",
+    "reference_sha256": "54b28e694925ce1c0712b172e934bd63306a054aa9e25e2cfc4e1fdcd678bdf7",
+    "scope": "conditional valid load and valid-code induction, not arbitrary invalid state equivalence"
+  },
+  "domain": "valid initial load; equal source-visible state and valid code preserved under non-load or valid load",
+  "warning": "qualified valid-load domain only; generic cells/depth not technology area/timing"
+}

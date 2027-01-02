@@ -1,0 +1,54 @@
+{
+  "workload": "2 scenarios * 100M, exact final state and all 14 observation families",
+  "comparison": "independent packed C++ -O3 tick (not optimal closed-form algorithm)",
+  "exact": true,
+  "cpp_build_ms": 740.2843850004501,
+  "cpp_process_ms": [
+    1462.528597000528,
+    1631.7589450000014,
+    1763.833816999977,
+    1372.3695870003212,
+    1618.5847409997223
+  ],
+  "glyph_full_cli_ms": [
+    11511.109087000477,
+    506.4425230002598,
+    380.87218399959966,
+    492.9585859999861,
+    492.79395599933196
+  ],
+  "glyph_details": [
+    {
+      "prepare_ms": 72.27123800021218,
+      "build_ms": 10951.19711100051,
+      "native_execution_ms": 14.912457999344042,
+      "native_process_count": 3
+    },
+    {
+      "prepare_ms": 70.91351899998699,
+      "build_ms": 25.00613100164628,
+      "native_execution_ms": 8.543330999600585,
+      "native_process_count": 3
+    },
+    {
+      "prepare_ms": 74.21379900006286,
+      "build_ms": 14.910504000908986,
+      "native_execution_ms": 6.11120599842252,
+      "native_process_count": 3
+    },
+    {
+      "prepare_ms": 73.34613799957879,
+      "build_ms": 20.146312001088518,
+      "native_execution_ms": 9.256814999389462,
+      "native_process_count": 3
+    },
+    {
+      "prepare_ms": 76.80428300045605,
+      "build_ms": 23.016375001134293,
+      "native_execution_ms": 14.190115000928927,
+      "native_process_count": 3
+    }
+  ],
+  "warm_median_speedup": 3.2973221447720826,
+  "cold_including_cpp_build_speedup": 0.19136409579235245
+}

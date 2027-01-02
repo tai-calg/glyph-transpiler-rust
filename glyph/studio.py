@@ -13,16 +13,11 @@ from typing import Any, Mapping
 from urllib.parse import parse_qs, urlparse
 import webbrowser
 
-from . import studio_ui as _studio_ui
 from .compiler import GlyphError
 from .incremental import IncrementalCompiler
-from .studio_type_algebra import attach_type_algebra_view, extend_studio_html
-from .studio_ui import STUDIO_HTML as _AUTHORITATIVE_STUDIO_HTML
+from .studio_type_algebra import attach_type_algebra_view
+from .studio_ui import STUDIO_HTML
 from .studio_views import build_studio_views
-
-
-STUDIO_HTML = extend_studio_html(_AUTHORITATIVE_STUDIO_HTML)
-_studio_ui.STUDIO_HTML = STUDIO_HTML
 
 
 @dataclass(frozen=True)
@@ -373,3 +368,13 @@ class GlyphStudio:
 
 def run_studio(input_path: str | Path) -> int:
     return GlyphStudio(input_path).serve()
+
+# Localize the Studio snapshot in its owning module; the authoritative
+# HTML is already finalized in studio_ui.
+from .diagnostic_i18n import localize_message_payload as _localize_message_payload
+_original_studio_snapshot_to_dict = StudioSnapshot.to_dict
+def _localized_studio_snapshot_to_dict(self,source_path,output_dir,_original=_original_studio_snapshot_to_dict,_localize=_localize_message_payload):
+    return _localize(_original(self,source_path,output_dir))
+_localized_studio_snapshot_to_dict.__glyph_localized__ = True
+if not getattr(StudioSnapshot.to_dict,"__glyph_localized__",False):
+    StudioSnapshot.to_dict=_localized_studio_snapshot_to_dict

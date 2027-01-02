@@ -1,0 +1,127 @@
+*Vector(q0:B,q1:B,q2:B,q3:B,q4:B,q5:B,q6:B,q7:B,q8:B,q9:B,q10:B,q11:B,q12:B,q13:B,q14:B,q15:B,q16:B,q17:B,q18:B,q19:B,q20:B,q21:B,q22:B,q23:B,q24:B,q25:B,q26:B,q27:B,q28:B,q29:B)
+*State(word:Vector,flag:B)
+*Input(arg:Vector,sel:B,keep:B,marker:B)
+>carry(a:B,b:B,c:B):B
+  _ >> (a&b)|((a!=b)&c)
+>borrow(a:B,b:B,c:B):B
+  _ >> ((!a)&b)|((a==b)&c)
+>ac1(s:Vector,x:Vector):B
+  _ >> carry(s.q0,x.q0,false)
+>ac2(s:Vector,x:Vector):B
+  _ >> carry(s.q1,x.q1,ac1(s,x))
+>ac3(s:Vector,x:Vector):B
+  _ >> carry(s.q2,x.q2,ac2(s,x))
+>ac4(s:Vector,x:Vector):B
+  _ >> carry(s.q3,x.q3,ac3(s,x))
+>ac5(s:Vector,x:Vector):B
+  _ >> carry(s.q4,x.q4,ac4(s,x))
+>ac6(s:Vector,x:Vector):B
+  _ >> carry(s.q5,x.q5,ac5(s,x))
+>ac7(s:Vector,x:Vector):B
+  _ >> carry(s.q6,x.q6,ac6(s,x))
+>ac8(s:Vector,x:Vector):B
+  _ >> carry(s.q7,x.q7,ac7(s,x))
+>ac9(s:Vector,x:Vector):B
+  _ >> carry(s.q8,x.q8,ac8(s,x))
+>ac10(s:Vector,x:Vector):B
+  _ >> carry(s.q9,x.q9,ac9(s,x))
+>ac11(s:Vector,x:Vector):B
+  _ >> carry(s.q10,x.q10,ac10(s,x))
+>ac12(s:Vector,x:Vector):B
+  _ >> carry(s.q11,x.q11,ac11(s,x))
+>ac13(s:Vector,x:Vector):B
+  _ >> carry(s.q12,x.q12,ac12(s,x))
+>ac14(s:Vector,x:Vector):B
+  _ >> carry(s.q13,x.q13,ac13(s,x))
+>ac15(s:Vector,x:Vector):B
+  _ >> carry(s.q14,x.q14,ac14(s,x))
+>ac16(s:Vector,x:Vector):B
+  _ >> carry(s.q15,x.q15,ac15(s,x))
+>ac17(s:Vector,x:Vector):B
+  _ >> carry(s.q16,x.q16,ac16(s,x))
+>ac18(s:Vector,x:Vector):B
+  _ >> carry(s.q17,x.q17,ac17(s,x))
+>ac19(s:Vector,x:Vector):B
+  _ >> carry(s.q18,x.q18,ac18(s,x))
+>ac20(s:Vector,x:Vector):B
+  _ >> carry(s.q19,x.q19,ac19(s,x))
+>ac21(s:Vector,x:Vector):B
+  _ >> carry(s.q20,x.q20,ac20(s,x))
+>ac22(s:Vector,x:Vector):B
+  _ >> carry(s.q21,x.q21,ac21(s,x))
+>ac23(s:Vector,x:Vector):B
+  _ >> carry(s.q22,x.q22,ac22(s,x))
+>ac24(s:Vector,x:Vector):B
+  _ >> carry(s.q23,x.q23,ac23(s,x))
+>ac25(s:Vector,x:Vector):B
+  _ >> carry(s.q24,x.q24,ac24(s,x))
+>ac26(s:Vector,x:Vector):B
+  _ >> carry(s.q25,x.q25,ac25(s,x))
+>ac27(s:Vector,x:Vector):B
+  _ >> carry(s.q26,x.q26,ac26(s,x))
+>ac28(s:Vector,x:Vector):B
+  _ >> carry(s.q27,x.q27,ac27(s,x))
+>ac29(s:Vector,x:Vector):B
+  _ >> carry(s.q28,x.q28,ac28(s,x))
+>sc1(s:Vector,x:Vector):B
+  _ >> borrow(s.q0,x.q0,false)
+>sc2(s:Vector,x:Vector):B
+  _ >> borrow(s.q1,x.q1,sc1(s,x))
+>sc3(s:Vector,x:Vector):B
+  _ >> borrow(s.q2,x.q2,sc2(s,x))
+>sc4(s:Vector,x:Vector):B
+  _ >> borrow(s.q3,x.q3,sc3(s,x))
+>sc5(s:Vector,x:Vector):B
+  _ >> borrow(s.q4,x.q4,sc4(s,x))
+>sc6(s:Vector,x:Vector):B
+  _ >> borrow(s.q5,x.q5,sc5(s,x))
+>sc7(s:Vector,x:Vector):B
+  _ >> borrow(s.q6,x.q6,sc6(s,x))
+>sc8(s:Vector,x:Vector):B
+  _ >> borrow(s.q7,x.q7,sc7(s,x))
+>sc9(s:Vector,x:Vector):B
+  _ >> borrow(s.q8,x.q8,sc8(s,x))
+>sc10(s:Vector,x:Vector):B
+  _ >> borrow(s.q9,x.q9,sc9(s,x))
+>sc11(s:Vector,x:Vector):B
+  _ >> borrow(s.q10,x.q10,sc10(s,x))
+>sc12(s:Vector,x:Vector):B
+  _ >> borrow(s.q11,x.q11,sc11(s,x))
+>sc13(s:Vector,x:Vector):B
+  _ >> borrow(s.q12,x.q12,sc12(s,x))
+>sc14(s:Vector,x:Vector):B
+  _ >> borrow(s.q13,x.q13,sc13(s,x))
+>sc15(s:Vector,x:Vector):B
+  _ >> borrow(s.q14,x.q14,sc14(s,x))
+>sc16(s:Vector,x:Vector):B
+  _ >> borrow(s.q15,x.q15,sc15(s,x))
+>sc17(s:Vector,x:Vector):B
+  _ >> borrow(s.q16,x.q16,sc16(s,x))
+>sc18(s:Vector,x:Vector):B
+  _ >> borrow(s.q17,x.q17,sc17(s,x))
+>sc19(s:Vector,x:Vector):B
+  _ >> borrow(s.q18,x.q18,sc18(s,x))
+>sc20(s:Vector,x:Vector):B
+  _ >> borrow(s.q19,x.q19,sc19(s,x))
+>sc21(s:Vector,x:Vector):B
+  _ >> borrow(s.q20,x.q20,sc20(s,x))
+>sc22(s:Vector,x:Vector):B
+  _ >> borrow(s.q21,x.q21,sc21(s,x))
+>sc23(s:Vector,x:Vector):B
+  _ >> borrow(s.q22,x.q22,sc22(s,x))
+>sc24(s:Vector,x:Vector):B
+  _ >> borrow(s.q23,x.q23,sc23(s,x))
+>sc25(s:Vector,x:Vector):B
+  _ >> borrow(s.q24,x.q24,sc24(s,x))
+>sc26(s:Vector,x:Vector):B
+  _ >> borrow(s.q25,x.q25,sc25(s,x))
+>sc27(s:Vector,x:Vector):B
+  _ >> borrow(s.q26,x.q26,sc26(s,x))
+>sc28(s:Vector,x:Vector):B
+  _ >> borrow(s.q27,x.q27,sc27(s,x))
+>sc29(s:Vector,x:Vector):B
+  _ >> borrow(s.q28,x.q28,sc28(s,x))
+>step(s:State,x:Input):State
+  x.keep >> State(s.word,x.marker)
+  x.sel >> State(Vector((s.word.q0!=x.arg.q0),((s.word.q1!=x.arg.q1)!=sc1(s.word,x.arg)),((s.word.q2!=x.arg.q2)!=sc2(s.word,x.arg)),((s.word.q3!=x.arg.q3)!=sc3(s.word,x.arg)),((s.word.q4!=x.arg.q4)!=sc4(s.word,x.arg)),((s.word.q5!=x.arg.q5)!=sc5(s.word,x.arg)),((s.word.q6!=x.arg.q6)!=sc6(s.word,x.arg)),((s.word.q7!=x.arg.q7)!=sc7(s.word,x.arg)),((s.word.q8!=x.arg.q8)!=sc8(s.word,x.arg)),((s.word.q9!=x.arg.q9)!=sc9(s.word,x.arg)),((s.word.q10!=x.arg.q10)!=sc10(s.word,x.arg)),((s.word.q11!=x.arg.q11)!=sc11(s.word,x.arg)),((s.word.q12!=x.arg.q12)!=sc12(s.word,x.arg)),((s.word.q13!=x.arg.q13)!=sc13(s.word,x.arg)),((s.word.q14!=x.arg.q14)!=sc14(s.word,x.arg)),((s.word.q15!=x.arg.q15)!=sc15(s.word,x.arg)),((s.word.q16!=x.arg.q16)!=sc16(s.word,x.arg)),((s.word.q17!=x.arg.q17)!=sc17(s.word,x.arg)),((s.word.q18!=x.arg.q18)!=sc18(s.word,x.arg)),((s.word.q19!=x.arg.q19)!=sc19(s.word,x.arg)),((s.word.q20!=x.arg.q20)!=sc20(s.word,x.arg)),((s.word.q21!=x.arg.q21)!=sc21(s.word,x.arg)),((s.word.q22!=x.arg.q22)!=sc22(s.word,x.arg)),((s.word.q23!=x.arg.q23)!=sc23(s.word,x.arg)),((s.word.q24!=x.arg.q24)!=sc24(s.word,x.arg)),((s.word.q25!=x.arg.q25)!=sc25(s.word,x.arg)),((s.word.q26!=x.arg.q26)!=sc26(s.word,x.arg)),((s.word.q27!=x.arg.q27)!=sc27(s.word,x.arg)),((s.word.q28!=x.arg.q28)!=sc28(s.word,x.arg)),((s.word.q29!=x.arg.q29)!=sc29(s.word,x.arg))),x.marker)
+  _ >> State(Vector((s.word.q0!=x.arg.q0),((s.word.q1!=x.arg.q1)!=ac1(s.word,x.arg)),((s.word.q2!=x.arg.q2)!=ac2(s.word,x.arg)),((s.word.q3!=x.arg.q3)!=ac3(s.word,x.arg)),((s.word.q4!=x.arg.q4)!=ac4(s.word,x.arg)),((s.word.q5!=x.arg.q5)!=ac5(s.word,x.arg)),((s.word.q6!=x.arg.q6)!=ac6(s.word,x.arg)),((s.word.q7!=x.arg.q7)!=ac7(s.word,x.arg)),((s.word.q8!=x.arg.q8)!=ac8(s.word,x.arg)),((s.word.q9!=x.arg.q9)!=ac9(s.word,x.arg)),((s.word.q10!=x.arg.q10)!=ac10(s.word,x.arg)),((s.word.q11!=x.arg.q11)!=ac11(s.word,x.arg)),((s.word.q12!=x.arg.q12)!=ac12(s.word,x.arg)),((s.word.q13!=x.arg.q13)!=ac13(s.word,x.arg)),((s.word.q14!=x.arg.q14)!=ac14(s.word,x.arg)),((s.word.q15!=x.arg.q15)!=ac15(s.word,x.arg)),((s.word.q16!=x.arg.q16)!=ac16(s.word,x.arg)),((s.word.q17!=x.arg.q17)!=ac17(s.word,x.arg)),((s.word.q18!=x.arg.q18)!=ac18(s.word,x.arg)),((s.word.q19!=x.arg.q19)!=ac19(s.word,x.arg)),((s.word.q20!=x.arg.q20)!=ac20(s.word,x.arg)),((s.word.q21!=x.arg.q21)!=ac21(s.word,x.arg)),((s.word.q22!=x.arg.q22)!=ac22(s.word,x.arg)),((s.word.q23!=x.arg.q23)!=ac23(s.word,x.arg)),((s.word.q24!=x.arg.q24)!=ac24(s.word,x.arg)),((s.word.q25!=x.arg.q25)!=ac25(s.word,x.arg)),((s.word.q26!=x.arg.q26)!=ac26(s.word,x.arg)),((s.word.q27!=x.arg.q27)!=ac27(s.word,x.arg)),((s.word.q28!=x.arg.q28)!=ac28(s.word,x.arg)),((s.word.q29!=x.arg.q29)!=ac29(s.word,x.arg))),x.marker)

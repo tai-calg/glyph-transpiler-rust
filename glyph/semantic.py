@@ -21,6 +21,7 @@ from .compiler import (
     TryExpr,
     TypeRef,
     UnaryExpr,
+    walk_expr_preorder,
 )
 from .functional import as_function_type, function_signature_type
 from .machine import MachineDecl
@@ -140,21 +141,7 @@ class SemanticModel:
         return next((item for item in self.symbols if item.name == name), None)
 
 
-def _walk(expr: Expr) -> Iterable[Expr]:
-    yield expr
-    if isinstance(expr, UnaryExpr):
-        yield from _walk(expr.expr)
-    elif isinstance(expr, TryExpr):
-        yield from _walk(expr.expr)
-    elif isinstance(expr, BinaryExpr):
-        yield from _walk(expr.left)
-        yield from _walk(expr.right)
-    elif isinstance(expr, FieldExpr):
-        yield from _walk(expr.base)
-    elif isinstance(expr, CallExpr):
-        yield from _walk(expr.callee)
-        for arg in expr.args:
-            yield from _walk(arg)
+_walk = walk_expr_preorder
 
 
 def _function_roots(decl: FunctionDecl) -> tuple[Expr, ...]:
@@ -233,6 +220,14 @@ class _Typer:
     def __init__(self, program: Program, interner: SymbolInterner):
         self.interner = interner
         self.products = {decl.name: decl for decl in program.declarations if isinstance(decl, ProductDecl)}
+        # Maintain the old first-field semantics even for malformed
+        # duplicate fields; later validation remains unchanged.
+        self.product_fields = {}
+        for name, product in self.products.items():
+            fields = {}
+            for field in product.fields:
+                fields.setdefault(field.name, field.ty)
+            self.product_fields[name] = fields
         self.sums = {decl.name: decl for decl in program.declarations if isinstance(decl, SumDecl)}
         self.variants = {
             variant.name: (decl, variant)
@@ -280,8 +275,7 @@ class _Typer:
             return TypedExpr("binary", ty, value=expr.op, children=(left, right), line=line)
         if isinstance(expr, FieldExpr):
             base = self.expr(expr.base, locals_, line)
-            product = self.products.get(base.type_name)
-            field_ty = next((field.ty for field in product.fields if field.name == expr.field), None) if product is not None else None
+            field_ty = self.product_fields.get(base.type_name, {}).get(expr.field)
             return TypedExpr(
                 "field",
                 "unknown" if field_ty is None else render_type(field_ty),

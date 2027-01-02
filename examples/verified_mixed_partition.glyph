@@ -1,0 +1,44 @@
++A=Even|Odd
++BPhase=First|Second|Third
+*CA(phase:A,gate:B)
+*CB(phase:BPhase,gate:B)
+*Ctrl(reset:B,hold:B)
+>ctrl_a(s:CA,x:Ctrl):CA
+  x.reset >> CA(Even,false)
+  x.hold >> s
+  s.phase==Even >> CA(Odd,true)
+  _ >> CA(Even,false)
+>ctrl_b(s:CB,x:Ctrl):CB
+  x.reset >> CB(First,false)
+  x.hold >> s
+  s.phase==First >> CB(Second,true)
+  s.phase==Second >> CB(Third,false)
+  _ >> CB(First,false)
+*Data(a0:B,a1:B,a2:B,a3:B,a4:B,a5:B,a6:B,a7:B,a8:B,a9:B,a10:B,a11:B,a12:B,a13:B,a14:B,a15:B,a16:B,a17:B,a18:B,a19:B,a20:B,a21:B,a22:B,a23:B,a24:B,a25:B,a26:B,a27:B,a28:B,a29:B,a30:B,a31:B,a32:B,a33:B,a34:B,a35:B,a36:B,a37:B,a38:B,a39:B,a40:B,a41:B,a42:B,a43:B,a44:B,a45:B,a46:B,a47:B,a48:B,a49:B,a50:B,a51:B,a52:B,a53:B,a54:B,a55:B,a56:B,a57:B,a58:B,a59:B,a60:B,a61:B,a62:B)
+*Drive(enable:B,gate2:B,inject:B,mix:B)
+*Ext(inject:B,mix:B)
+>data_step(s:Data,x:Drive):Data
+  x.enable >> Data(s.a1,s.a2,s.a3,s.a4,s.a5,s.a6,s.a7,s.a8,s.a9,s.a10,s.a11,s.a12,s.a13,s.a14,s.a15,s.a16,s.a17,s.a18,s.a19,s.a20,s.a21,s.a22,s.a23,s.a24,s.a25,s.a26,s.a27,s.a28,s.a29,s.a30,s.a31,s.a32,s.a33,s.a34,s.a35,s.a36,s.a37,s.a38,s.a39,s.a40,s.a41,s.a42,s.a43,s.a44,s.a45,s.a46,s.a47,s.a48,s.a49,s.a50,s.a51,s.a52,s.a53,s.a54,s.a55,s.a56,s.a57,s.a58,s.a59,s.a60,s.a61,s.a62,((((s.a0!=s.a31)!=x.inject)!=x.mix)!=x.gate2))
+  _ >> s
++Mode=Idle|Work|Pause|Done
+*RegionState(mode:Mode,total:u32,phase:u32)
+*RegionInput(reset:B,start:B,enable:B)
+>region_step(s:RegionState,x:RegionInput):RegionState
+  x.reset >> RegionState(Idle,0,0)
+  s.mode==Idle&x.start >> RegionState(Work,0,0)
+  s.mode==Work&s.total>=50000000 >> RegionState(Done,s.total,s.phase)
+  s.mode==Work&s.phase>=5 >> RegionState(Pause,s.total,0)
+  s.mode==Work&x.enable&s.total<50000000&s.phase<5 >> RegionState(Work,s.total+1,s.phase+1)
+  s.mode==Pause&s.phase>=3 >> RegionState(Work,s.total,0)
+  s.mode==Pause&x.enable&s.phase<3 >> RegionState(Pause,s.total,s.phase+1)
+  _ >> s
+
+
+*Bit(flag:B)
+*BitInput(other:B,inject:B)
+>bit_step(s:Bit,x:BitInput):Bit
+  _ >> Bit((s.flag!=x.other)!=x.inject)
+*Top(a:CA,b:CB,data:Data,region:RegionState,left:Bit,right:Bit)
+*Input(control:Ctrl,ext:Ext,region:RegionInput)
+>step(s:Top,x:Input):Top
+  _ >> Top(ctrl_a(s.a,x.control),ctrl_b(s.b,x.control),data_step(s.data,Drive(s.a.gate,s.b.gate,x.ext.inject,x.ext.mix)),region_step(s.region,x.region),bit_step(s.left,BitInput(s.right.flag,x.ext.inject)),bit_step(s.right,BitInput(s.left.flag,x.ext.mix)))

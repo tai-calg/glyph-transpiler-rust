@@ -1,0 +1,122 @@
+{
+  "exports": {
+    "CompilationModel": [
+      "glyph.artifacts",
+      "CompilationModel"
+    ],
+    "CompilationOutputs": [
+      "glyph.compilation",
+      "CompilationOutputs"
+    ],
+    "CompilationPipeline": [
+      "glyph.compilation",
+      "CompilationPipeline"
+    ],
+    "CompilationSnapshot": [
+      "glyph.incremental",
+      "CompilationSnapshot"
+    ],
+    "DiagramBundle": [
+      "glyph.mermaid",
+      "DiagramBundle"
+    ],
+    "GlyphError": [
+      "glyph.compiler",
+      "GlyphError"
+    ],
+    "GlyphStudio": [
+      "glyph.studio",
+      "GlyphStudio"
+    ],
+    "IncrementalCompiler": [
+      "glyph.incremental",
+      "IncrementalCompiler"
+    ],
+    "IncrementalResult": [
+      "glyph.incremental",
+      "IncrementalResult"
+    ],
+    "PreprocessResult": [
+      "glyph.preprocessor",
+      "PreprocessResult"
+    ],
+    "RawMacroDef": [
+      "glyph.preprocessor",
+      "RawMacroDef"
+    ],
+    "RustArtifacts": [
+      "glyph.artifacts",
+      "RustArtifacts"
+    ],
+    "SemanticModel": [
+      "glyph.semantic",
+      "SemanticModel"
+    ],
+    "StudioSnapshot": [
+      "glyph.studio",
+      "StudioSnapshot"
+    ],
+    "SymbolId": [
+      "glyph.symbols",
+      "SymbolId"
+    ],
+    "SymbolRecord": [
+      "glyph.symbols",
+      "SymbolRecord"
+    ],
+    "compile_artifact_files": [
+      "glyph.artifacts",
+      "compile_artifact_files"
+    ],
+    "compile_artifacts": [
+      "glyph.artifacts",
+      "compile_artifacts"
+    ],
+    "compile_diagram_bundle": [
+      "glyph.compilation",
+      "compile_diagram_bundle"
+    ],
+    "compile_file": [
+      "glyph.frontend",
+      "compile_file"
+    ],
+    "compile_outputs": [
+      "glyph.compilation",
+      "compile_outputs"
+    ],
+    "compile_source": [
+      "glyph.frontend",
+      "compile_source"
+    ],
+    "parse_artifact_model": [
+      "glyph.artifacts",
+      "parse_artifact_model"
+    ],
+    "parse_compilation_model": [
+      "glyph.artifacts",
+      "parse_compilation_model"
+    ],
+    "parse_program": [
+      "glyph.frontend",
+      "parse_program"
+    ],
+    "preprocess_source": [
+      "glyph",
+      "preprocess_source"
+    ],
+    "run_studio": [
+      "glyph.studio",
+      "run_studio"
+    ],
+    "write_diagram_bundle": [
+      "glyph.compilation",
+      "write_diagram_bundle"
+    ]
+  },
+  "studio": "7fad2f97de0cb285367e014dbeb81532897d707747585b44707f2e37d1788280",
+  "studio_ui": "7fad2f97de0cb285367e014dbeb81532897d707747585b44707f2e37d1788280",
+  "lex_worker": "996b784ca164732a988106bbbe9b9dec300133259ef514e08bf822a21718df86",
+  "lex_runtime": "8398ff34c1f75ed4d65b124331b6371a5a52d95e737a51c957c2d85392912215",
+  "completion": "ae1e27af2136d8acc8f294c751be593e61f64e4ce5f4f3b062a31e30422f71ca",
+  "tooling_patch": true
+}

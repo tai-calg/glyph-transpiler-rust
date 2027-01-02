@@ -1,0 +1,671 @@
+{
+  "exact": true,
+  "independent_cases": 64,
+  "observed_bits": [
+    0,
+    7,
+    15,
+    23,
+    31,
+    32
+  ],
+  "source_proof_prepare_ms": 479.9856079989695,
+  "cpp_compile_ms": 2432.962105000115,
+  "native_kernel_build_ms": 78.60695899944403,
+  "rows": [
+    {
+      "glyph_ms": 2.7014919996872777,
+      "native_ms": 0.2688069998839637,
+      "ticks": 100000000,
+      "event": 41466700,
+      "seq_wall_ms": 895.6964659992082,
+      "seq_kernel_ms": 888.278,
+      "hand_wall_ms": 1.023807000819943,
+      "hand_kernel_ms": 0.075875
+    },
+    {
+      "glyph_ms": 4.283794000002672,
+      "native_ms": 1.3839219991496066,
+      "ticks": 100000000,
+      "event": 57533172,
+      "hand_wall_ms": 0.13974099965707865,
+      "hand_kernel_ms": 0.033551,
+      "seq_wall_ms": 1045.398775000649,
+      "seq_kernel_ms": 1045.28
+    },
+    {
+      "glyph_ms": 3.3455769989814144,
+      "native_ms": 0.21654699958162382,
+      "ticks": 100000000,
+      "event": 64229556,
+      "seq_wall_ms": 884.8122259987576,
+      "seq_kernel_ms": 884.598,
+      "hand_wall_ms": 0.06069200026104227,
+      "hand_kernel_ms": 0.024236
+    },
+    {
+      "glyph_ms": 2.33716200091294,
+      "native_ms": 0.19192000036127865,
+      "ticks": 100000000,
+      "event": 85230751,
+      "hand_wall_ms": 0.06905500049469993,
+      "hand_kernel_ms": 0.021162,
+      "seq_wall_ms": 904.5919989985123,
+      "seq_kernel_ms": 904.362
+    },
+    {
+      "glyph_ms": 2.5691430000733817,
+      "native_ms": 0.23229099861055147,
+      "ticks": 100000000,
+      "event": 55836286,
+      "seq_wall_ms": 739.0623610008333,
+      "seq_kernel_ms": 738.852,
+      "hand_wall_ms": 0.06993500028329436,
+      "hand_kernel_ms": 0.023436
+    },
+    {
+      "glyph_ms": 2.7793600002041785,
+      "native_ms": 0.23791900093783624,
+      "ticks": 100000000,
+      "event": 49885651,
+      "hand_wall_ms": 0.10520899922994431,
+      "hand_kernel_ms": 0.027441,
+      "seq_wall_ms": 792.4261190000834,
+      "seq_kernel_ms": 791.911
+    },
+    {
+      "glyph_ms": 2.295338999829255,
+      "native_ms": 0.20652199964388274,
+      "ticks": 100000000,
+      "event": 56731069,
+      "seq_wall_ms": 809.6751480006787,
+      "seq_kernel_ms": 809.518,
+      "hand_wall_ms": 0.06754199966962915,
+      "hand_kernel_ms": 0.023416
+    },
+    {
+      "glyph_ms": 2.9739140009041876,
+      "native_ms": 0.2172579988837242,
+      "ticks": 100000000,
+      "event": 30568282,
+      "hand_wall_ms": 0.10029099939856678,
+      "hand_kernel_ms": 0.020521,
+      "seq_wall_ms": 1007.6154580001457,
+      "seq_kernel_ms": 1007.5
+    },
+    {
+      "glyph_ms": 3.8439599993580487,
+      "native_ms": 0.22490999981528148,
+      "ticks": 100000000,
+      "event": 51231042,
+      "seq_wall_ms": 1181.7946459996165,
+      "seq_kernel_ms": 1181.64,
+      "hand_wall_ms": 0.07613500019942876,
+      "hand_kernel_ms": 0.029865
+    },
+    {
+      "glyph_ms": 4.3355520010663895,
+      "native_ms": 0.25178000032610726,
+      "ticks": 100000000,
+      "event": 51494147,
+      "hand_wall_ms": 0.1946540014614584,
+      "hand_kernel_ms": 0.029204,
+      "seq_wall_ms": 1081.2543160009227,
+      "seq_kernel_ms": 1079.46
+    },
+    {
+      "glyph_ms": 3.7410539989650715,
+      "native_ms": 0.7903350015112665,
+      "ticks": 100000000,
+      "event": 31509841,
+      "seq_wall_ms": 923.7197109996487,
+      "seq_kernel_ms": 923.071,
+      "hand_wall_ms": 0.0799509998614667,
+      "hand_kernel_ms": 0.031878
+    },
+    {
+      "glyph_ms": 2.9578600006061606,
+      "native_ms": 0.24149499949999154,
+      "ticks": 100000000,
+      "event": 29688402,
+      "hand_wall_ms": 0.14313700012280606,
+      "hand_kernel_ms": 0.031127,
+      "seq_wall_ms": 851.6033500000049,
+      "seq_kernel_ms": 851.495
+    },
+    {
+      "glyph_ms": 2.498496000043815,
+      "native_ms": 0.19457400048850104,
+      "ticks": 100000000,
+      "event": 89383808,
+      "seq_wall_ms": 747.4411429993779,
+      "seq_kernel_ms": 746.68,
+      "hand_wall_ms": 0.11737800014088862,
+      "hand_kernel_ms": 0.045299
+    },
+    {
+      "glyph_ms": 2.5263579991587903,
+      "native_ms": 0.24247600049420726,
+      "ticks": 100000000,
+      "event": 29371578,
+      "hand_wall_ms": 0.10139299956790637,
+      "hand_kernel_ms": 0.024467,
+      "seq_wall_ms": 734.905486999196,
+      "seq_kernel_ms": 734.79
+    },
+    {
+      "glyph_ms": 2.7147420005348977,
+      "native_ms": 0.19995200091216248,
+      "ticks": 100000000,
+      "event": 79091629,
+      "seq_wall_ms": 833.7211500002013,
+      "seq_kernel_ms": 833.554,
+      "hand_wall_ms": 0.08953599899541587,
+      "hand_kernel_ms": 0.047352
+    },
+    {
+      "glyph_ms": 2.778228999886778,
+      "native_ms": 0.2647100009198766,
+      "ticks": 100000000,
+      "event": 36390900,
+      "hand_wall_ms": 0.08788299965090118,
+      "hand_kernel_ms": 0.023586,
+      "seq_wall_ms": 909.4182969984104,
+      "seq_kernel_ms": 909.32
+    },
+    {
+      "glyph_ms": 2.823107000949676,
+      "native_ms": 0.19693800095410552,
+      "ticks": 100000000,
+      "event": 79572739,
+      "seq_wall_ms": 859.463198999947,
+      "seq_kernel_ms": 859.298,
+      "hand_wall_ms": 0.08008099939615931,
+      "hand_kernel_ms": 0.03336
+    },
+    {
+      "glyph_ms": 3.4354330000496702,
+      "native_ms": 0.21678800112567842,
+      "ticks": 100000000,
+      "event": 40558449,
+      "hand_wall_ms": 0.12408799921104219,
+      "hand_kernel_ms": 0.035384,
+      "seq_wall_ms": 1206.2181269993744,
+      "seq_kernel_ms": 1204.99
+    },
+    {
+      "glyph_ms": 8.248556001490215,
+      "native_ms": 4.874697999184718,
+      "ticks": 100000000,
+      "event": 80759533,
+      "seq_wall_ms": 1061.915055001009,
+      "seq_kernel_ms": 1060.73,
+      "hand_wall_ms": 0.10095200013893191,
+      "hand_kernel_ms": 0.031447
+    },
+    {
+      "glyph_ms": 4.699982999227359,
+      "native_ms": 0.23591699937242083,
+      "ticks": 100000000,
+      "event": 42594076,
+      "hand_wall_ms": 0.1565769998705946,
+      "hand_kernel_ms": 0.036035,
+      "seq_wall_ms": 1067.922575000921,
+      "seq_kernel_ms": 1067.53
+    },
+    {
+      "glyph_ms": 3.957701001127134,
+      "native_ms": 0.33323400020890404,
+      "ticks": 100000000,
+      "event": 62563683,
+      "seq_wall_ms": 1073.8432930011186,
+      "seq_kernel_ms": 1073.56,
+      "hand_wall_ms": 0.05521300045074895,
+      "hand_kernel_ms": 0.023716
+    },
+    {
+      "glyph_ms": 2.0330229999672156,
+      "native_ms": 0.17481499889981933,
+      "ticks": 100000000,
+      "event": 59536619,
+      "hand_wall_ms": 0.0742819993320154,
+      "hand_kernel_ms": 0.020211,
+      "seq_wall_ms": 971.6661919992475,
+      "seq_kernel_ms": 971.536
+    },
+    {
+      "glyph_ms": 2.945431000625831,
+      "native_ms": 0.20187500012980308,
+      "ticks": 100000000,
+      "event": 79088903,
+      "seq_wall_ms": 759.8210140004085,
+      "seq_kernel_ms": 759.686,
+      "hand_wall_ms": 0.0786990003689425,
+      "hand_kernel_ms": 0.033791
+    },
+    {
+      "glyph_ms": 2.7103459997306345,
+      "native_ms": 0.19541499932529405,
+      "ticks": 100000000,
+      "event": 32897944,
+      "hand_wall_ms": 0.09521399988443591,
+      "hand_kernel_ms": 0.029745,
+      "seq_wall_ms": 756.3066919992707,
+      "seq_kernel_ms": 756.209
+    },
+    {
+      "glyph_ms": 3.127337000478292,
+      "native_ms": 0.23064900051394943,
+      "ticks": 100000000,
+      "event": 65155033,
+      "seq_wall_ms": 782.935309000095,
+      "seq_kernel_ms": 782.757,
+      "hand_wall_ms": 0.06485800076916348,
+      "hand_kernel_ms": 0.024467
+    },
+    {
+      "glyph_ms": 1.9247290001658257,
+      "native_ms": 0.19869999960064888,
+      "ticks": 100000000,
+      "event": 14795170,
+      "hand_wall_ms": 0.08476899893139489,
+      "hand_kernel_ms": 0.037056,
+      "seq_wall_ms": 786.3195739992079,
+      "seq_kernel_ms": 786.232
+    },
+    {
+      "glyph_ms": 2.4898030005715555,
+      "native_ms": 0.2145750004274305,
+      "ticks": 100000000,
+      "event": 83454782,
+      "seq_wall_ms": 846.4028560010775,
+      "seq_kernel_ms": 844.538,
+      "hand_wall_ms": 0.5557000004046131,
+      "hand_kernel_ms": 0.029985
+    },
+    {
+      "glyph_ms": 3.242522001528414,
+      "native_ms": 0.7108640002115862,
+      "ticks": 100000000,
+      "event": 69976640,
+      "hand_wall_ms": 0.19724800040421542,
+      "hand_kernel_ms": 0.027141,
+      "seq_wall_ms": 767.4317059991154,
+      "seq_kernel_ms": 767.316
+    },
+    {
+      "glyph_ms": 2.8333720001683105,
+      "native_ms": 0.205901000299491,
+      "ticks": 100000000,
+      "event": 88011917,
+      "seq_wall_ms": 747.368923999602,
+      "seq_kernel_ms": 747.238,
+      "hand_wall_ms": 0.0564560014026938,
+      "hand_kernel_ms": 0.01984
+    },
+    {
+      "glyph_ms": 2.3962319992278935,
+      "native_ms": 0.18090400044457056,
+      "ticks": 100000000,
+      "event": 55768547,
+      "hand_wall_ms": 0.15858000006119255,
+      "hand_kernel_ms": 0.101043,
+      "seq_wall_ms": 790.0933210003132,
+      "seq_kernel_ms": 789.362
+    },
+    {
+      "glyph_ms": 3.221418000975973,
+      "native_ms": 0.4000940007244935,
+      "ticks": 100000000,
+      "event": 45428238,
+      "seq_wall_ms": 1081.991941000524,
+      "seq_kernel_ms": 1081.86,
+      "hand_wall_ms": 0.0583180008106865,
+      "hand_kernel_ms": 0.027241
+    },
+    {
+      "glyph_ms": 2.4951199993665796,
+      "native_ms": 0.19000700012838934,
+      "ticks": 100000000,
+      "event": 13325454,
+      "hand_wall_ms": 0.06585899973288178,
+      "hand_kernel_ms": 0.021082,
+      "seq_wall_ms": 910.5435799992847,
+      "seq_kernel_ms": 910.021
+    },
+    {
+      "glyph_ms": 2.173274000597303,
+      "native_ms": 0.26236600024276413,
+      "ticks": 100000000,
+      "event": 42396458,
+      "seq_wall_ms": 891.6914189994714,
+      "seq_kernel_ms": 891.566,
+      "hand_wall_ms": 0.07681599890929647,
+      "hand_kernel_ms": 0.032189
+    },
+    {
+      "glyph_ms": 3.2900819987844443,
+      "native_ms": 0.3151560013066046,
+      "ticks": 100000000,
+      "event": 48238618,
+      "hand_wall_ms": 0.08369599891011603,
+      "hand_kernel_ms": 0.021022,
+      "seq_wall_ms": 854.1827099998045,
+      "seq_kernel_ms": 854.098
+    },
+    {
+      "glyph_ms": 2.947635999589693,
+      "native_ms": 0.19870100004482083,
+      "ticks": 100000000,
+      "event": 11071806,
+      "seq_wall_ms": 777.4223889991845,
+      "seq_kernel_ms": 777.319,
+      "hand_wall_ms": 0.051697999879252166,
+      "hand_kernel_ms": 0.01971
+    },
+    {
+      "glyph_ms": 3.149510999719496,
+      "native_ms": 0.20592100008798297,
+      "ticks": 100000000,
+      "event": 16870942,
+      "hand_wall_ms": 0.11016600001312327,
+      "hand_kernel_ms": 0.029735,
+      "seq_wall_ms": 723.8881580015004,
+      "seq_kernel_ms": 723.812
+    },
+    {
+      "glyph_ms": 2.961006000987254,
+      "native_ms": 0.21492499945452437,
+      "ticks": 100000000,
+      "event": 34122364,
+      "seq_wall_ms": 819.0037639997172,
+      "seq_kernel_ms": 808.14,
+      "hand_wall_ms": 2.7734929990401724,
+      "hand_kernel_ms": 0.220693
+    },
+    {
+      "glyph_ms": 5.168382998817833,
+      "native_ms": 1.9637280001916224,
+      "ticks": 100000000,
+      "event": 46048905,
+      "hand_wall_ms": 0.10036200001195539,
+      "hand_kernel_ms": 0.027331,
+      "seq_wall_ms": 852.1050460003607,
+      "seq_kernel_ms": 852.029
+    },
+    {
+      "glyph_ms": 2.082707998852129,
+      "native_ms": 0.19963200065831188,
+      "ticks": 100000000,
+      "event": 75080686,
+      "seq_wall_ms": 953.9431150005839,
+      "seq_kernel_ms": 953.823,
+      "hand_wall_ms": 0.05934000000706874,
+      "hand_kernel_ms": 0.024077
+    },
+    {
+      "glyph_ms": 2.219304999016458,
+      "native_ms": 0.22073400032240897,
+      "ticks": 100000000,
+      "event": 13492412,
+      "hand_wall_ms": 0.047401999836438335,
+      "hand_kernel_ms": 0.017266,
+      "seq_wall_ms": 983.4510020009475,
+      "seq_kernel_ms": 983.017
+    },
+    {
+      "glyph_ms": 3.2815600006870227,
+      "native_ms": 0.3341550000186544,
+      "ticks": 100000000,
+      "event": 81216113,
+      "seq_wall_ms": 983.0788740000571,
+      "seq_kernel_ms": 982.776,
+      "hand_wall_ms": 0.08015099956537597,
+      "hand_kernel_ms": 0.032419
+    },
+    {
+      "glyph_ms": 2.3858460008341353,
+      "native_ms": 0.1733720000629546,
+      "ticks": 100000000,
+      "event": 56557081,
+      "hand_wall_ms": 0.08177299969247542,
+      "hand_kernel_ms": 0.026781,
+      "seq_wall_ms": 775.3307959992526,
+      "seq_kernel_ms": 774.402
+    },
+    {
+      "glyph_ms": 3.816617998381844,
+      "native_ms": 0.6196159993123729,
+      "ticks": 100000000,
+      "event": 52857615,
+      "seq_wall_ms": 822.8783310005383,
+      "seq_kernel_ms": 822.481,
+      "hand_wall_ms": 0.06749200110789388,
+      "hand_kernel_ms": 0.027231
+    },
+    {
+      "glyph_ms": 2.8896669991809176,
+      "native_ms": 0.22834599985799287,
+      "ticks": 100000000,
+      "event": 73800679,
+      "hand_wall_ms": 0.0838269988889806,
+      "hand_kernel_ms": 0.028193,
+      "seq_wall_ms": 867.7161800005706,
+      "seq_kernel_ms": 867.62
+    },
+    {
+      "glyph_ms": 2.6587080010358477,
+      "native_ms": 0.18732299940893427,
+      "ticks": 100000000,
+      "event": 12876684,
+      "seq_wall_ms": 793.7456279996695,
+      "seq_kernel_ms": 793.63,
+      "hand_wall_ms": 0.07641499905730598,
+      "hand_kernel_ms": 0.030466
+    },
+    {
+      "glyph_ms": 2.6903160014626337,
+      "native_ms": 0.22000199896865524,
+      "ticks": 100000000,
+      "event": 29245936,
+      "hand_wall_ms": 0.0758440000936389,
+      "hand_kernel_ms": 0.019479,
+      "seq_wall_ms": 914.9360240007809,
+      "seq_kernel_ms": 914.828
+    },
+    {
+      "glyph_ms": 2.6456489995325683,
+      "native_ms": 0.19505400086927693,
+      "ticks": 100000000,
+      "event": 67575019,
+      "seq_wall_ms": 736.9110090003232,
+      "seq_kernel_ms": 736.765,
+      "hand_wall_ms": 0.07005599945841823,
+      "hand_kernel_ms": 0.030346
+    },
+    {
+      "glyph_ms": 2.8720999998768093,
+      "native_ms": 0.21412400019471534,
+      "ticks": 100000000,
+      "event": 83700036,
+      "hand_wall_ms": 0.10435799958941061,
+      "hand_kernel_ms": 0.035724,
+      "seq_wall_ms": 1000.8860669986461,
+      "seq_kernel_ms": 1000.78
+    },
+    {
+      "glyph_ms": 2.888956998504,
+      "native_ms": 0.2646199991431786,
+      "ticks": 100000000,
+      "event": 61454925,
+      "seq_wall_ms": 804.7978419999708,
+      "seq_kernel_ms": 804.661,
+      "hand_wall_ms": 0.0741320000088308,
+      "hand_kernel_ms": 0.029685
+    },
+    {
+      "glyph_ms": 2.704697999433847,
+      "native_ms": 0.2397030002612155,
+      "ticks": 100000000,
+      "event": 89873770,
+      "hand_wall_ms": 0.0845279992063297,
+      "hand_kernel_ms": 0.024257,
+      "seq_wall_ms": 757.374456999969,
+      "seq_kernel_ms": 755.599
+    },
+    {
+      "glyph_ms": 3.878941999573726,
+      "native_ms": 0.7624129993928364,
+      "ticks": 100000000,
+      "event": 62143328,
+      "seq_wall_ms": 946.2723350006854,
+      "seq_kernel_ms": 946.135,
+      "hand_wall_ms": 0.0834460006444715,
+      "hand_kernel_ms": 0.035203
+    },
+    {
+      "glyph_ms": 3.0573599997296697,
+      "native_ms": 0.20507999943220057,
+      "ticks": 100000000,
+      "event": 74557401,
+      "hand_wall_ms": 0.06981600017752498,
+      "hand_kernel_ms": 0.032509,
+      "seq_wall_ms": 913.478638000015,
+      "seq_kernel_ms": 913.364
+    },
+    {
+      "glyph_ms": 2.836786999978358,
+      "native_ms": 0.19713799883902539,
+      "ticks": 100000000,
+      "event": 38576170,
+      "seq_wall_ms": 986.625475999972,
+      "seq_kernel_ms": 986.47,
+      "hand_wall_ms": 0.07226900015666615,
+      "hand_kernel_ms": 0.020721
+    },
+    {
+      "glyph_ms": 3.2516039991605794,
+      "native_ms": 0.5273070000839652,
+      "ticks": 100000000,
+      "event": 52725663,
+      "hand_wall_ms": 0.08881400026439223,
+      "hand_kernel_ms": 0.033531,
+      "seq_wall_ms": 1030.8504280001216,
+      "seq_kernel_ms": 1030.74
+    },
+    {
+      "glyph_ms": 2.622893998704967,
+      "native_ms": 0.2710999997361796,
+      "ticks": 100000000,
+      "event": 34094545,
+      "seq_wall_ms": 798.4211370003322,
+      "seq_kernel_ms": 798.106,
+      "hand_wall_ms": 0.07882899990363512,
+      "hand_kernel_ms": 0.027842
+    },
+    {
+      "glyph_ms": 3.248869999879389,
+      "native_ms": 0.19651699949463364,
+      "ticks": 100000000,
+      "event": 56875202,
+      "hand_wall_ms": 0.07183800153143238,
+      "hand_kernel_ms": 0.029044,
+      "seq_wall_ms": 803.7315640012821,
+      "seq_kernel_ms": 803.629
+    },
+    {
+      "glyph_ms": 2.880673000618117,
+      "native_ms": 0.7402980008919258,
+      "ticks": 100000000,
+      "event": 46720123,
+      "seq_wall_ms": 928.1897180007945,
+      "seq_kernel_ms": 927.714,
+      "hand_wall_ms": 0.07516400000895374,
+      "hand_kernel_ms": 0.02705
+    },
+    {
+      "glyph_ms": 2.807943999869167,
+      "native_ms": 0.19068800065724645,
+      "ticks": 100000000,
+      "event": 33808461,
+      "hand_wall_ms": 0.07372199979727156,
+      "hand_kernel_ms": 0.029755,
+      "seq_wall_ms": 865.8693480010697,
+      "seq_kernel_ms": 865.784
+    },
+    {
+      "glyph_ms": 2.588612000181456,
+      "native_ms": 0.229236000450328,
+      "ticks": 100000000,
+      "event": 32777793,
+      "seq_wall_ms": 947.7918699994916,
+      "seq_kernel_ms": 945.871,
+      "hand_wall_ms": 0.7207189992186613,
+      "hand_kernel_ms": 0.102715
+    },
+    {
+      "glyph_ms": 3.011331000379869,
+      "native_ms": 0.5415590003394755,
+      "ticks": 100000000,
+      "event": 33566916,
+      "hand_wall_ms": 0.3838299999188166,
+      "hand_kernel_ms": 0.082986,
+      "seq_wall_ms": 891.3688270004059,
+      "seq_kernel_ms": 891.178
+    },
+    {
+      "glyph_ms": 2.7288640012557153,
+      "native_ms": 0.4025689995614812,
+      "ticks": 100000000,
+      "event": 18743126,
+      "seq_wall_ms": 915.9574449986394,
+      "seq_kernel_ms": 915.829,
+      "hand_wall_ms": 0.07441200068569742,
+      "hand_kernel_ms": 0.029365
+    },
+    {
+      "glyph_ms": 3.0583919997297926,
+      "native_ms": 0.2014840010815533,
+      "ticks": 100000000,
+      "event": 52441973,
+      "hand_wall_ms": 0.07610499960719608,
+      "hand_kernel_ms": 0.027782,
+      "seq_wall_ms": 992.7420509993681,
+      "seq_kernel_ms": 984.605
+    },
+    {
+      "glyph_ms": 17.613797999729286,
+      "native_ms": 2.927153000200633,
+      "ticks": 100000000,
+      "event": 39264328,
+      "seq_wall_ms": 906.4921650005999,
+      "seq_kernel_ms": 899.883,
+      "hand_wall_ms": 1.0848099991562776,
+      "hand_kernel_ms": 0.05295
+    },
+    {
+      "glyph_ms": 6.257536000703112,
+      "native_ms": 3.1419480001204647,
+      "ticks": 100000000,
+      "event": 78755861,
+      "hand_wall_ms": 0.16985699949145783,
+      "hand_kernel_ms": 0.038047,
+      "seq_wall_ms": 1049.8833999990893,
+      "seq_kernel_ms": 1049.77
+    }
+  ],
+  "medians": {
+    "glyph_ms": 2.8848149995610584,
+    "native_ms": 0.22662799983663717,
+    "seq_wall_ms": 888.0905264995818,
+    "seq_kernel_ms": 886.438,
+    "hand_wall_ms": 0.0809619996289257,
+    "hand_kernel_ms": 0.029525
+  },
+  "sequential_wall_speedup": 307.85007934120904,
+  "hand_wall_ratio": 0.02806488445229401,
+  "native_vs_sequential": 3918.714929928138,
+  "native_vs_hand": 0.3572462347427787,
+  "cold_batch_including_glyph_proof_and_native_build_vs_sequential_prebuilt": 96.86734521869137,
+  "scope": "prepared source-certified bit observer; initial+all post-steps, arbitrary held input changes; not whole app"
+}

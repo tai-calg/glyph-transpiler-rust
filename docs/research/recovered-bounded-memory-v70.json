@@ -1,0 +1,459 @@
+{
+  "mixed": {
+    "exact": true,
+    "cases": 32,
+    "total_ticks": 3199999504,
+    "observed_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "units": {
+      "heap": {
+        "stack_max_per_TU": {
+          "events": [
+            "/tmp/tmp60g41aes/heap/events.c:20:10:first.part.0",
+            288,
+            "static"
+          ],
+          "periodic": [
+            "/tmp/tmp60g41aes/heap/periodic.c:97:12:translation_shard.constprop",
+            32992,
+            "static"
+          ],
+          "dispatch": [
+            "/tmp/tmp60g41aes/heap/dispatch.c:17:5:glyph_compiled_blocks.part.0",
+            1312,
+            "dynamic,bounded"
+          ],
+          "caller": [
+            "/tmp/tmp60g41aes/heap/caller.c:20:5:main",
+            160,
+            "dynamic,bounded"
+          ]
+        },
+        "object_bytes": {
+          "events": 17288,
+          "periodic": 12768,
+          "dispatch": 3584,
+          "caller": 4656
+        },
+        "library_undefined": [
+          "                 U __udivmodti4",
+          "                 U calloc",
+          "                 U free",
+          "                 U malloc",
+          "                 U __udivmodti4",
+          "                 U calloc",
+          "                 U free",
+          "                 U malloc",
+          "                 U glyph_compiled_bits",
+          "                 U glyph_compiled_periodic"
+        ],
+        "run_ms": [
+          17.19582500004435,
+          17.110206000097605,
+          16.137135999997554,
+          19.48039300009441,
+          17.534277999857295,
+          17.99852900012411,
+          19.93354299997918,
+          18.637463999993997,
+          20.286145999989458,
+          18.85667600004126,
+          18.339042999969024
+        ],
+        "kernel_ms": [
+          14.727826,
+          14.446191,
+          13.843009,
+          17.239725,
+          15.493441,
+          15.330185,
+          17.176715,
+          15.820015,
+          17.391132,
+          16.168818,
+          15.686399
+        ],
+        "peak_heap_bytes": [
+          7994,
+          7994,
+          7994,
+          7994,
+          7994,
+          7994,
+          7994,
+          7994,
+          7994,
+          7994,
+          7994
+        ],
+        "allocation_calls": [
+          5919,
+          5919,
+          5919,
+          5919,
+          5919,
+          5919,
+          5919,
+          5919,
+          5919,
+          5919,
+          5919
+        ],
+        "median_wall_ms": 18.339042999969024,
+        "median_kernel_ms": 15.686399
+      },
+      "bounded": {
+        "stack_max_per_TU": {
+          "events": [
+            "/tmp/tmp60g41aes/bounded/events.c:20:10:first.part.0",
+            288,
+            "static"
+          ],
+          "periodic": [
+            "/tmp/tmp60g41aes/bounded/periodic.c:92:12:translation_shard.constprop",
+            480,
+            "static"
+          ],
+          "dispatch": [
+            "/tmp/tmp60g41aes/bounded/dispatch.c:17:5:glyph_compiled_blocks.part.0",
+            1312,
+            "dynamic,bounded"
+          ],
+          "caller": [
+            "/tmp/tmp60g41aes/bounded/caller.c:20:5:main",
+            160,
+            "dynamic,bounded"
+          ]
+        },
+        "object_bytes": {
+          "events": 16208,
+          "periodic": 17856,
+          "dispatch": 3680,
+          "caller": 4656
+        },
+        "library_undefined": [
+          "                 U __udivmodti4",
+          "                 U __udivmodti4",
+          "                 U glyph_compiled_bits",
+          "                 U glyph_compiled_periodic"
+        ],
+        "run_ms": [
+          16.557370999862542,
+          17.91954899999837,
+          17.4281570000403,
+          17.255826000109664,
+          17.256977999977607,
+          18.26003400014997,
+          18.430079999916416,
+          20.204852999995637,
+          20.350793000034173,
+          20.158593000132896,
+          18.018688999973165
+        ],
+        "kernel_ms": [
+          14.021241,
+          15.304058,
+          15.455616,
+          15.019863,
+          15.257465,
+          15.88046,
+          15.710671,
+          17.018599,
+          17.622331,
+          17.011323,
+          15.395873
+        ],
+        "peak_heap_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "allocation_calls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "median_wall_ms": 18.018688999973165,
+        "median_kernel_ms": 15.455616
+      }
+    }
+  },
+  "wide": {
+    "exact": true,
+    "cases": 32,
+    "total_ticks": 3199999504,
+    "observed_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "units": {
+      "heap": {
+        "stack_max_per_TU": {
+          "events": [
+            "/tmp/tmpaiyk2ly8/heap/events.c:318:5:glyph_compiled_bits",
+            176,
+            "dynamic,bounded"
+          ],
+          "periodic": [
+            "/tmp/tmpaiyk2ly8/heap/periodic.c:282:5:glyph_compiled_periodic",
+            192,
+            "static"
+          ],
+          "dispatch": [
+            "/tmp/tmpaiyk2ly8/heap/dispatch.c:17:5:glyph_compiled_blocks.part.0",
+            752,
+            "dynamic,bounded"
+          ],
+          "caller": [
+            "/tmp/tmpaiyk2ly8/heap/caller.c:20:5:main",
+            160,
+            "dynamic,bounded"
+          ]
+        },
+        "object_bytes": {
+          "events": 6344,
+          "periodic": 5432,
+          "dispatch": 3512,
+          "caller": 4656
+        },
+        "library_undefined": [
+          "                 U calloc",
+          "                 U free",
+          "                 U malloc",
+          "                 U calloc",
+          "                 U free",
+          "                 U malloc",
+          "                 U glyph_compiled_bits",
+          "                 U glyph_compiled_periodic"
+        ],
+        "run_ms": [
+          2.5601079998978093,
+          2.5127369999609073,
+          2.3039719999360386,
+          2.235878999954366,
+          2.5917170000866463,
+          2.5681910001367214,
+          2.2854839999126852,
+          2.2222180000426306,
+          2.2025079999821173,
+          2.484264000031544,
+          2.2393940000711154
+        ],
+        "kernel_ms": [
+          0.820857,
+          0.924378,
+          0.790094,
+          0.855181,
+          0.762118,
+          0.797128,
+          0.788111,
+          0.904904,
+          0.793649,
+          1.033053,
+          0.749999
+        ],
+        "peak_heap_bytes": [
+          786440,
+          786440,
+          786440,
+          786440,
+          786440,
+          786440,
+          786440,
+          786440,
+          786440,
+          786440,
+          786440
+        ],
+        "allocation_calls": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ],
+        "median_wall_ms": 2.3039719999360386,
+        "median_kernel_ms": 0.797128
+      },
+      "bounded": {
+        "stack_max_per_TU": {
+          "events": [
+            "/tmp/tmpaiyk2ly8/bounded/events.c:290:5:glyph_compiled_bits",
+            168,
+            "dynamic,bounded"
+          ],
+          "periodic": [
+            "/tmp/tmpaiyk2ly8/bounded/periodic.c:260:5:glyph_compiled_periodic",
+            160,
+            "static"
+          ],
+          "dispatch": [
+            "/tmp/tmpaiyk2ly8/bounded/dispatch.c:17:5:glyph_compiled_blocks.part.0",
+            752,
+            "dynamic,bounded"
+          ],
+          "caller": [
+            "/tmp/tmpaiyk2ly8/bounded/caller.c:20:5:main",
+            160,
+            "dynamic,bounded"
+          ]
+        },
+        "object_bytes": {
+          "events": 5408,
+          "periodic": 4336,
+          "dispatch": 3600,
+          "caller": 4656
+        },
+        "library_undefined": [
+          "                 U glyph_compiled_bits",
+          "                 U glyph_compiled_periodic"
+        ],
+        "run_ms": [
+          1.6729480000776675,
+          1.6739700001835445,
+          1.5522749999945518,
+          1.6010290000849636,
+          1.9208030000754661,
+          1.8352130000494071,
+          1.7307049999999435,
+          1.4432310001666337,
+          1.5729770000234566,
+          1.5986959999736428,
+          1.5717049998329458
+        ],
+        "kernel_ms": [
+          0.138781,
+          0.135666,
+          0.138149,
+          0.137657,
+          0.139184,
+          0.135543,
+          0.137787,
+          0.135399,
+          0.138579,
+          0.134931,
+          0.137171
+        ],
+        "peak_heap_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "allocation_calls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "median_wall_ms": 1.6010290000849636,
+        "median_kernel_ms": 0.137657
+      }
+    }
+  }
+}

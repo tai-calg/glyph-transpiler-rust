@@ -1,0 +1,107 @@
+{
+  "format": "glyph.verified-region.scenarios.v1",
+  "scenarios": [
+    {
+      "name": "work accumulates through repeated phases",
+      "ticks": 100000000,
+      "initial_state": {
+        "mode": "Idle",
+        "total": 0,
+        "phase": 0
+      },
+      "initial_input": {
+        "reset": false,
+        "start": true,
+        "enable": true
+      },
+      "events": [],
+      "assertions": [
+        {
+          "name": "done eventually",
+          "kind": "eventually",
+          "mode": "Done"
+        },
+        {
+          "name": "total limit reached",
+          "kind": "final",
+          "field": "total",
+          "value": 50000000
+        },
+        {
+          "name": "halfway_reached",
+          "kind": "query_eventually",
+          "query": "halfway"
+        },
+        {
+          "name": "pause_threshold_seen",
+          "kind": "query_eventually",
+          "query": "pause_at_high_total"
+        }
+      ]
+    },
+    {
+      "name": "reset inhibits completion",
+      "ticks": 100000000,
+      "initial_state": {
+        "mode": "Idle",
+        "total": 0,
+        "phase": 0
+      },
+      "initial_input": {
+        "reset": false,
+        "start": true,
+        "enable": true
+      },
+      "events": [
+        {
+          "tick": 1000,
+          "set": {
+            "reset": true
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "name": "done never",
+          "kind": "never",
+          "mode": "Done"
+        },
+        {
+          "name": "total remains zero",
+          "kind": "final",
+          "field": "total",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "name": "halfway",
+      "mode": null,
+      "terms": [
+        {
+          "field": "total",
+          "op": ">=",
+          "value": 25000000
+        }
+      ]
+    },
+    {
+      "name": "pause_at_high_total",
+      "mode": "Pause",
+      "terms": [
+        {
+          "field": "total",
+          "op": ">=",
+          "value": 25000000
+        },
+        {
+          "field": "phase",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

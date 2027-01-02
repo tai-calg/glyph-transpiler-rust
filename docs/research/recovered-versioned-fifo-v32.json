@@ -1,0 +1,411 @@
+{
+  "fabric": "ice40-bram-versioned-row",
+  "stats": {
+    "num_wires": 156,
+    "num_wire_bits": 502,
+    "num_pub_wires": 156,
+    "num_pub_wire_bits": 502,
+    "num_ports": 4,
+    "num_port_bits": 23,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 38,
+    "num_cells_by_type": {
+      "$scopeinfo": 2,
+      "SB_DFFE": 4,
+      "SB_DFFESR": 5,
+      "SB_LUT4": 26,
+      "SB_RAM40_4K": 1
+    }
+  },
+  "mapping_ms": 1287.8338959999382,
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 2274.5939389997147
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 2927.957695999794
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 3070.9728600004382
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "dc7271465fe1eabc1cc7ac9e988587ac1903e05834de681bc032b59ec51857e8",
+    "reference_sha256": "97b91dff8e530c070d78707632357abb63d5fc249e503662d7200406e2724fe1",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "physical_slot_collision_free": true,
+    "source_logical_collision_possible": true,
+    "physical_row_collision_free": true,
+    "cases": [
+      {
+        "case": "base_witness",
+        "proved": true,
+        "elapsed_ms": 277.15412199995626
+      },
+      {
+        "case": "base",
+        "proved": true,
+        "elapsed_ms": 1086.6468009999153
+      },
+      {
+        "case": "induction",
+        "proved": true,
+        "elapsed_ms": 1255.0954099997398
+      },
+      {
+        "case": "physical_slot_collision_reset",
+        "proved": true,
+        "elapsed_ms": 622.2086409998155
+      },
+      {
+        "case": "physical_slot_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 300.83189500055596
+      },
+      {
+        "case": "physical_row_collision_reset",
+        "proved": true,
+        "elapsed_ms": 216.5211569999883
+      },
+      {
+        "case": "physical_row_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 270.00629199937975
+      }
+    ],
+    "preparation_ms": 3788.0932850002864,
+    "proof_miter_sha256": "2e3589b4c4fbe0a3412d2d6672ee0240c9cbc32b42b990a91d4043210fa12f28",
+    "instrumented_model_sha256": "d9c448d2018bf84a10dfda73b0283a62d996af70ba255eb15e2aeede750eb045",
+    "reference_sha256": "07f3b51c4efd838baf6f8605a36528a510869bfd6e9d95a91ec83c0c8468f5bf",
+    "relation": {
+      "mode": "actual_bram_mode1_versioned_storage_relation_v1",
+      "bank": "u.mem_words.0.0",
+      "depth": 8,
+      "width": 8,
+      "locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          14
+        ]
+      ],
+      "write_address_bits": [
+        "49",
+        "31",
+        "32",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "payload_lane_ports": [
+        0,
+        8,
+        4,
+        12,
+        2,
+        10,
+        6,
+        14
+      ],
+      "same_source_clock": true,
+      "mapped_netlist_sha256": "2af0cf1cb4d34d12bf5f29fc0ab164d276f8118f58cc83a74313f6f663472065",
+      "logical_depth": 4,
+      "version_signal": "u.mem_version",
+      "slot_order": "logical_index*2+version",
+      "actual_slot_address_bit": "49"
+    },
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "only DFF power-up and BRAM initial block removed; arbitrary prior Boolean storage relation",
+      "block_model_sha256": "dc5ab894bceaf3aa77160401889a581e99e14f0f36e071f4c1373fd544a5b7f4",
+      "instrumented_block_model_sha256": "5368a16a4a9e448c30c0b173d8d68f5ee075e3b0bd437b5506f6e475aa616b3f"
+    },
+    "scope": "functional actual block primitive model; complete internal relation and observed outputs; no silicon behavior or timing claim"
+  },
+  "lut4": 26,
+  "flip_flops": 9,
+  "carry": 0,
+  "bram": 1,
+  "source_width": 48,
+  "observed_width": 10
+}

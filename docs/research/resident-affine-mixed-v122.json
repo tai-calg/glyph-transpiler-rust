@@ -1,0 +1,74 @@
+{
+  "exact": true,
+  "source_prepare_ms": 239.465846,
+  "runtime_build_ms": 6150.017651,
+  "scope": "single source with three independent domains, source preinstalled ABI15, all complete events and final state match independent C++ tick and GF2/span hand; ordinary tick one sample",
+  "workloads": {
+    "sparse": {
+      "ticks": 800000000,
+      "runs": 819,
+      "events": 219,
+      "median_ms": {
+        "tick_cpp": 1233.775817,
+        "strong_cpp": 0.23195,
+        "resident": 1.196358
+      },
+      "samples": {
+        "tick_cpp": [
+          1233.775817
+        ],
+        "strong_cpp": [
+          0.297439,
+          0.300404,
+          0.866168,
+          0.230468,
+          0.228746,
+          0.23195,
+          0.214535
+        ],
+        "resident": [
+          1.306153,
+          1.714771,
+          1.223088,
+          1.196358,
+          1.014082,
+          1.116898,
+          1.069696
+        ]
+      }
+    },
+    "fragmented": {
+      "ticks": 8000000,
+      "runs": 53046,
+      "events": 11956,
+      "median_ms": {
+        "tick_cpp": 104.087473,
+        "strong_cpp": 10.192841,
+        "resident": 31.142526
+      },
+      "samples": {
+        "tick_cpp": [
+          104.087473
+        ],
+        "strong_cpp": [
+          23.532417,
+          47.491809,
+          10.816493,
+          9.105649,
+          10.192841,
+          8.747057,
+          8.181081
+        ],
+        "resident": [
+          30.213552,
+          31.475128,
+          39.055792,
+          31.142526,
+          57.966596,
+          28.515095,
+          28.795589
+        ]
+      }
+    }
+  }
+}

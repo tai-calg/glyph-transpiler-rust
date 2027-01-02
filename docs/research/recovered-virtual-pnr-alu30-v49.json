@@ -1,0 +1,1226 @@
+{
+  "mode": "virtual_ice40_HX8K_ct256_fixed_pin_multi_seed",
+  "timing_constraint_mhz": 100,
+  "source_portfolio_sha256": "011ec8bc60f4c3d2bab8258bbca32853d58cc24ddc084c97fe3ef9f47dbef401",
+  "nextpnr_sha256": "f70dea4654d99e8c625b1e111918671ff20a2df6464c427e9c17f4455107b97f",
+  "pin_db_sha256": "07a93c71edab68363db302a01cafde9bf9412397a63242c4a9d0de3a9b952087",
+  "pinplans": [
+    {
+      "origin": "bdd-dag-structural",
+      "pin_map": {
+        "state[7]": "L1",
+        "state[6]": "K1",
+        "state[5]": "B6",
+        "state[4]": "G2",
+        "state[3]": "E9",
+        "state[2]": "J5",
+        "state[1]": "H16",
+        "state[0]": "F7",
+        "load": "F1",
+        "inputs[32]": "G11",
+        "inputs[31]": "J4",
+        "inputs[30]": "C8",
+        "inputs[28]": "T6",
+        "inputs[29]": "T5",
+        "inputs[27]": "K13",
+        "inputs[26]": "L9",
+        "inputs[25]": "T9",
+        "inputs[24]": "B8",
+        "inputs[23]": "N10",
+        "inputs[22]": "F9",
+        "inputs[21]": "J11",
+        "inputs[20]": "H13",
+        "inputs[19]": "D10",
+        "inputs[18]": "H2",
+        "inputs[17]": "M3",
+        "inputs[16]": "M6",
+        "inputs[15]": "J1",
+        "inputs[14]": "D9",
+        "inputs[13]": "J16",
+        "inputs[12]": "K3",
+        "inputs[11]": "A9",
+        "inputs[10]": "G16",
+        "inputs[9]": "K14",
+        "inputs[8]": "K16",
+        "inputs[7]": "H6",
+        "inputs[6]": "A7",
+        "inputs[5]": "A6",
+        "inputs[4]": "C7",
+        "inputs[3]": "H11",
+        "inputs[2]": "B7",
+        "inputs[1]": "B9",
+        "state[19]": "C10",
+        "inputs[0]": "H4",
+        "initial_state[30]": "F16",
+        "initial_state[29]": "N3",
+        "initial_state[28]": "L16",
+        "initial_state[27]": "L6",
+        "initial_state[26]": "M2",
+        "initial_state[25]": "K5",
+        "initial_state[24]": "K12",
+        "initial_state[23]": "L5",
+        "initial_state[22]": "R10",
+        "initial_state[21]": "L4",
+        "initial_state[20]": "T8",
+        "initial_state[18]": "L3",
+        "initial_state[19]": "P10",
+        "initial_state[17]": "M15",
+        "initial_state[16]": "L14",
+        "initial_state[15]": "J13",
+        "initial_state[14]": "P9",
+        "initial_state[13]": "B10",
+        "initial_state[12]": "K15",
+        "initial_state[11]": "J3",
+        "initial_state[10]": "M9",
+        "initial_state[9]": "M1",
+        "initial_state[8]": "C9",
+        "initial_state[6]": "C6",
+        "initial_state[7]": "P8",
+        "initial_state[5]": "J2",
+        "initial_state[4]": "H1",
+        "initial_state[3]": "D7",
+        "initial_state[2]": "N9",
+        "initial_state[1]": "B12",
+        "initial_state[0]": "H14",
+        "clk": "A10",
+        "state[30]": "F2",
+        "state[29]": "M8",
+        "state[28]": "L7",
+        "state[27]": "R6",
+        "state[26]": "J10",
+        "state[25]": "T7",
+        "state[24]": "B11",
+        "state[22]": "M16",
+        "state[21]": "A11",
+        "state[23]": "N16",
+        "state[20]": "N2",
+        "state[18]": "J15",
+        "state[17]": "R9",
+        "state[16]": "T11",
+        "state[15]": "K9",
+        "state[14]": "L10",
+        "state[13]": "J14",
+        "state[12]": "G1",
+        "state[9]": "K4",
+        "state[8]": "P7",
+        "state[11]": "J12",
+        "state[10]": "D8"
+      }
+    },
+    {
+      "origin": "bdd-dag-alu-shared",
+      "pin_map": {
+        "state[22]": "G1",
+        "state[21]": "J1",
+        "state[20]": "B9",
+        "state[19]": "J3",
+        "state[18]": "B7",
+        "state[17]": "J2",
+        "state[16]": "H11",
+        "state[15]": "A5",
+        "state[14]": "K3",
+        "state[13]": "J15",
+        "state[11]": "B6",
+        "state[10]": "D10",
+        "inputs[18]": "T5",
+        "state[12]": "R6",
+        "state[9]": "K15",
+        "state[6]": "T8",
+        "state[8]": "R9",
+        "state[7]": "C9",
+        "state[5]": "N7",
+        "state[3]": "A7",
+        "state[2]": "K14",
+        "state[1]": "J10",
+        "state[0]": "B8",
+        "load": "F2",
+        "inputs[32]": "T10",
+        "inputs[31]": "H4",
+        "inputs[30]": "L7",
+        "initial_state[0]": "L16",
+        "inputs[29]": "J13",
+        "inputs[28]": "J4",
+        "inputs[24]": "D8",
+        "inputs[27]": "G11",
+        "inputs[26]": "F16",
+        "inputs[25]": "G15",
+        "inputs[23]": "H3",
+        "inputs[22]": "D7",
+        "inputs[21]": "D9",
+        "inputs[20]": "E9",
+        "inputs[19]": "J16",
+        "inputs[17]": "H14",
+        "inputs[16]": "C6",
+        "inputs[15]": "C8",
+        "inputs[14]": "A11",
+        "inputs[12]": "J14",
+        "inputs[13]": "K4",
+        "inputs[11]": "C10",
+        "inputs[10]": "K1",
+        "inputs[9]": "L9",
+        "inputs[7]": "L1",
+        "inputs[8]": "K13",
+        "inputs[6]": "K5",
+        "inputs[5]": "P7",
+        "inputs[4]": "M2",
+        "inputs[3]": "M8",
+        "inputs[2]": "M1",
+        "inputs[1]": "T7",
+        "inputs[0]": "J11",
+        "initial_state[30]": "T11",
+        "initial_state[29]": "H12",
+        "initial_state[28]": "P9",
+        "initial_state[27]": "A9",
+        "initial_state[26]": "H13",
+        "initial_state[25]": "J5",
+        "initial_state[24]": "N9",
+        "initial_state[22]": "G2",
+        "initial_state[23]": "A10",
+        "initial_state[21]": "J12",
+        "initial_state[20]": "L10",
+        "initial_state[19]": "F1",
+        "initial_state[18]": "H2",
+        "initial_state[10]": "B10",
+        "initial_state[17]": "R10",
+        "initial_state[16]": "B11",
+        "initial_state[14]": "K16",
+        "initial_state[13]": "F9",
+        "initial_state[12]": "L3",
+        "initial_state[11]": "P8",
+        "initial_state[9]": "H1",
+        "initial_state[8]": "P10",
+        "initial_state[7]": "F7",
+        "initial_state[6]": "L6",
+        "initial_state[5]": "A6",
+        "initial_state[4]": "M15",
+        "initial_state[3]": "C7",
+        "initial_state[2]": "M16",
+        "initial_state[1]": "N2",
+        "clk": "H16",
+        "state[30]": "N10",
+        "state[28]": "M9",
+        "state[29]": "T9",
+        "state[27]": "K9",
+        "state[26]": "G10",
+        "state[4]": "L4",
+        "initial_state[15]": "H6",
+        "state[25]": "T6",
+        "state[24]": "G16",
+        "state[23]": "D6"
+      }
+    }
+  ],
+  "results": [
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-structural",
+      "seed": 1,
+      "fmax_mhz": 49.176300048828125,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-structural",
+      "seed": 2,
+      "fmax_mhz": 49.950050354003906,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-structural",
+      "seed": 3,
+      "fmax_mhz": 49.176300048828125,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-structural",
+      "seed": 4,
+      "fmax_mhz": 48.29518127441406,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-structural",
+      "seed": 5,
+      "fmax_mhz": 49.950050354003906,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu",
+      "seed": 1,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu",
+      "seed": 2,
+      "fmax_mhz": 116.42799377441406,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu",
+      "seed": 3,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu",
+      "seed": 4,
+      "fmax_mhz": 123.68583679199219,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu",
+      "seed": 5,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 1,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 2,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 3,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 4,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan0",
+      "pin_origin": "bdd-dag-structural",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 5,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-structural",
+      "seed": 1,
+      "fmax_mhz": 50.89317321777344,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-structural",
+      "seed": 2,
+      "fmax_mhz": 50.89317321777344,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-structural",
+      "seed": 3,
+      "fmax_mhz": 50.89317321777344,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-structural",
+      "seed": 4,
+      "fmax_mhz": 50.89317321777344,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-structural",
+      "seed": 5,
+      "fmax_mhz": 50.89317321777344,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 177
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu",
+      "seed": 1,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu",
+      "seed": 2,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu",
+      "seed": 3,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu",
+      "seed": 4,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu",
+      "seed": 5,
+      "fmax_mhz": 126.53423309326172,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 154
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 1,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 2,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 3,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 4,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    },
+    {
+      "plan": "plan1",
+      "pin_origin": "bdd-dag-alu-shared",
+      "strategy": "bdd-dag-alu-shared",
+      "seed": 5,
+      "fmax_mhz": 142.85714721679688,
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 7680,
+          "used": 96
+        },
+        "ICESTORM_PLL": {
+          "available": 2,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 32,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 2
+        },
+        "SB_IO": {
+          "available": 256,
+          "used": 97
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "bdd-dag-structural": {
+      "median_mhz": 50.42161178588867,
+      "min_mhz": 48.29518127441406,
+      "max_mhz": 50.89317321777344,
+      "runs": 10
+    },
+    "bdd-dag-alu": {
+      "median_mhz": 126.53423309326172,
+      "min_mhz": 116.42799377441406,
+      "max_mhz": 126.53423309326172,
+      "runs": 10
+    },
+    "bdd-dag-alu-shared": {
+      "median_mhz": 142.85714721679688,
+      "min_mhz": 142.85714721679688,
+      "max_mhz": 142.85714721679688,
+      "runs": 10
+    }
+  },
+  "scope": "virtual routed timing model only, no bitstream/silicon; no input/output external timing constraints"
+}

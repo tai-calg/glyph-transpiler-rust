@@ -1,0 +1,31 @@
+         1715048 function calls (1553263 primitive calls) in 0.905 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1059 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.926    0.926 <stdin>:5(run)
+        1    0.000    0.000    0.645    0.645 <research-workspace>/glyph-resident-modular-v106/glyph/verified_trace_session.py:151(_resident)
+49569/1427    0.139    0.000    0.329    0.000 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl_source_bdd.py:46(apply)
+        1    0.000    0.000    0.298    0.298 <stdin>:7(get)
+        1    0.000    0.000    0.298    0.298 <research-workspace>/glyph-resident-modular-v106/glyph/verified_trace_session.py:28(bdd_prepare)
+        1    0.000    0.000    0.298    0.298 <research-workspace>/glyph-resident-modular-v106/glyph/verified_bit_portfolio.py:53(prepare)
+        1    0.000    0.000    0.281    0.281 <research-workspace>/glyph-resident-modular-v106/glyph/verified_trace_session.py:25(parse_compilation_model)
+        1    0.007    0.007    0.253    0.253 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl_source_bdd.py:140(_source)
+     91/9    0.001    0.000    0.219    0.024 <frozen importlib._bootstrap>:1349(_find_and_load)
+     91/9    0.001    0.000    0.218    0.024 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+     90/9    0.001    0.000    0.217    0.024 <frozen importlib._bootstrap>:911(_load_unlocked)
+     86/9    0.000    0.000    0.217    0.024 <frozen importlib._bootstrap_external>:993(exec_module)
+   184/18    0.000    0.000    0.215    0.012 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+    873/9    0.082    0.000    0.215    0.024 {built-in method builtins.exec}
+        2    0.000    0.000    0.203    0.102 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl_source_bdd.py:275(discover_semantic_vectors)
+        1    0.000    0.000    0.196    0.196 <research-workspace>/glyph-resident-modular-v106/glyph/verified_resident_modular.py:12(plan)
+        1    0.000    0.000    0.187    0.187 <research-workspace>/glyph-resident-modular-v106/glyph/verified_bit_trace_wide_variable.py:14(prove_variable)
+      856    0.001    0.000    0.179    0.000 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl_source_bdd.py:84(xor)
+        1    0.000    0.000    0.164    0.164 <research-workspace>/glyph-resident-modular-v106/glyph/assembly_frontend.py:1(<module>)
+    207/2    0.002    0.000    0.159    0.080 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl.py:208(call)
+        2    0.001    0.000    0.157    0.079 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl_source_bdd.py:238(family)
+      132    0.000    0.000    0.156    0.001 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py:1264(wrap)
+   1935/8    0.004    0.000    0.156    0.020 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl.py:180(expr)
+      132    0.009    0.000    0.156    0.001 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py:921(_process_class)
+   910/10    0.000    0.000    0.156    0.016 <research-workspace>/glyph-resident-modular-v106/glyph/verified_rtl.py:201(<genexpr>)

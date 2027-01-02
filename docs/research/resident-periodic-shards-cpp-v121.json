@@ -1,0 +1,128 @@
+{
+  "exact": true,
+  "runtime_install_ms": 6370.62213,
+  "source_prep_with_preinstalled_ms": 226.629766,
+  "scope": "ordinary C++ scalar one sample vs strong independent period cycle+constant modular composition hand implementation and resident ABI14 eleven warmed repeats, full state+events equal; source prep and initial install separate",
+  "workloads": {
+    "no_pulse": {
+      "ticks": 100000000,
+      "events": 0,
+      "median_ms": {
+        "tick_cpp": 341.59269,
+        "strong_cpp": 0.003085,
+        "resident": 0.011727
+      },
+      "samples_ms": {
+        "tick_cpp": [
+          341.59269
+        ],
+        "strong_cpp": [
+          0.008022,
+          0.003735,
+          0.003475,
+          0.003285,
+          0.003085,
+          0.002725,
+          0.002885,
+          0.002704,
+          0.002674,
+          0.002854,
+          0.003335
+        ],
+        "resident": [
+          0.165099,
+          0.028022,
+          0.015133,
+          0.012619,
+          0.011727,
+          0.011217,
+          0.010305,
+          0.009194,
+          0.009274,
+          0.011357,
+          0.014852
+        ]
+      }
+    },
+    "transient": {
+      "ticks": 100000000,
+      "events": 1,
+      "median_ms": {
+        "tick_cpp": 542.65686,
+        "strong_cpp": 0.003115,
+        "resident": 0.012479
+      },
+      "samples_ms": {
+        "tick_cpp": [
+          542.65686
+        ],
+        "strong_cpp": [
+          0.00687,
+          0.003475,
+          0.003425,
+          0.003155,
+          0.003225,
+          0.003025,
+          0.003115,
+          0.003025,
+          0.003074,
+          0.002975,
+          0.002914
+        ],
+        "resident": [
+          0.088334,
+          0.018458,
+          0.01347,
+          0.013059,
+          0.01303,
+          0.012479,
+          0.012339,
+          0.011848,
+          0.010927,
+          0.011287,
+          0.011197
+        ]
+      }
+    },
+    "tail": {
+      "ticks": 99999999,
+      "events": 0,
+      "median_ms": {
+        "tick_cpp": 294.892201,
+        "strong_cpp": 0.002994,
+        "resident": 0.010306
+      },
+      "samples_ms": {
+        "tick_cpp": [
+          294.892201
+        ],
+        "strong_cpp": [
+          0.006931,
+          0.004087,
+          0.003516,
+          0.003005,
+          0.003075,
+          0.002844,
+          0.002874,
+          0.002834,
+          0.002914,
+          0.002994,
+          0.002914
+        ],
+        "resident": [
+          0.08591,
+          0.017266,
+          0.012959,
+          0.011708,
+          0.011357,
+          0.010035,
+          0.009754,
+          0.009354,
+          0.010256,
+          0.009815,
+          0.010306
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "mode": "glyph_ice40_load_portfolio_v1",
+  "objective": "lut",
+  "source_precluded": {
+    "unpartitioned-source": "ANF term budget"
+  },
+  "accepted": [
+    {
+      "strategy": "partitioned-structural",
+      "lut4": 40,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "ae9c3bce33acacc44cdb2ab3690cc6a36c731a65e8625e986e5db0ce6571cd6a",
+      "source_certificate_sha256": "7b74d9a38bbbf20b1737de1d1fb1ca6f0eb74a6b9d617cea6f474897fcc898f4",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "partitioned-alu",
+      "lut4": 36,
+      "flip_flops": 9,
+      "carry": 14,
+      "actual_netlist_sha256": "20de0e5fe772b16a9c32be4d35665cd270d0b989346f6c0be8a726394fbf305a",
+      "source_certificate_sha256": "85ff31b1ae66ed3dbae33ee019edbc09ea34280b37a317b178e93249aa5905af",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "partitioned-alu-shared",
+      "lut4": 26,
+      "flip_flops": 9,
+      "carry": 7,
+      "actual_netlist_sha256": "98b08064425e35a08af17c8684a4b5e85395477eb809f99cd1f4a0dec65b3700",
+      "source_certificate_sha256": "db6d41f67d697c5fcbf92dcf0c7c4c3ea42d3ad161626c1f31fc9d20c29b87db",
+      "source_and_mapped_proof": true
+    }
+  ],
+  "selected": "partitioned-alu-shared",
+  "scope": "actual mapped LUT/FF/carry counts; no physical timing, area or power guarantee",
+  "function": "step"
+}

@@ -1,0 +1,35 @@
+{
+  "verilator": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1+b2)",
+  "runs": {
+    "Feedback": {
+      "exact": true,
+      "verilator_build_ms": 9330.003701999885,
+      "glyph_prepare_ms": 262.8032639995581,
+      "glyph_build_ms": 2643.6671780002143,
+      "verilator_ms": [
+        13501.272745999813,
+        13196.500199000184
+      ],
+      "glyph_native_session_ms": [
+        29.757792000054906,
+        13.861600000382168
+      ],
+      "speedup": 612.0620146363452
+    },
+    "Cancellation": {
+      "exact": true,
+      "verilator_build_ms": 9289.02251799991,
+      "glyph_prepare_ms": 160.74134100017545,
+      "glyph_build_ms": 4233.933280000201,
+      "verilator_ms": [
+        14103.276173999802,
+        11161.34743100065
+      ],
+      "glyph_native_session_ms": [
+        31.492156999775034,
+        8.887971999683941
+      ],
+      "speedup": 625.6697101026833
+    }
+  }
+}

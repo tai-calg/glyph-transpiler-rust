@@ -1,0 +1,1577 @@
+{
+  "format": "glyph.verified-coupled-bank.scenarios.v1",
+  "components": {
+    "control": {
+      "backend": "finite",
+      "queries": [
+        {
+          "name": "active",
+          "terms": [
+            {
+              "field": "phase",
+              "value": "Run"
+            },
+            {
+              "field": "gate",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "d0": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d1": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d2": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d3": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d4": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d5": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d6": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    },
+    "d7": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "equal_head",
+          "fields": [
+            "a0",
+            "b0"
+          ],
+          "value": false
+        },
+        {
+          "name": "flag_zero",
+          "fields": [
+            "flag"
+          ],
+          "value": false
+        },
+        {
+          "name": "mixed",
+          "fields": [
+            "a0",
+            "a30",
+            "b0"
+          ],
+          "value": true
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "bank-0",
+      "ticks": 100000000,
+      "initial_state": {
+        "control": {
+          "phase": "Boot",
+          "gate": false
+        },
+        "d0": {
+          "a0": true,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": true,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d1": {
+          "a0": false,
+          "a1": true,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": true,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d2": {
+          "a0": false,
+          "a1": false,
+          "a2": true,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": true,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d3": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": true,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": true,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d4": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": true,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": true,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d5": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": true,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": true,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d6": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": true,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": true,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d7": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": true,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": true,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        }
+      },
+      "initial_input": {
+        "control": {
+          "reset": false,
+          "hold": false
+        },
+        "e0": {
+          "reset": false,
+          "inject": false
+        },
+        "e1": {
+          "reset": false,
+          "inject": true
+        }
+      },
+      "events": [],
+      "assertions": {
+        "control": [
+          {
+            "name": "active eventually",
+            "kind": "query_eventually",
+            "query": "active"
+          }
+        ],
+        "d0": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d1": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d2": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d3": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d4": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d5": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d6": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d7": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ]
+      }
+    },
+    {
+      "name": "bank-1",
+      "ticks": 100000000,
+      "initial_state": {
+        "control": {
+          "phase": "Boot",
+          "gate": false
+        },
+        "d0": {
+          "a0": true,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": true,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d1": {
+          "a0": false,
+          "a1": true,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": true,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d2": {
+          "a0": false,
+          "a1": false,
+          "a2": true,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": true,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d3": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": true,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": true,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d4": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": true,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": true,
+          "b5": false,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d5": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": true,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": true,
+          "b6": false,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d6": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": true,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": true,
+          "b7": false,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        },
+        "d7": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": true,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "b0": false,
+          "b1": false,
+          "b2": false,
+          "b3": false,
+          "b4": false,
+          "b5": false,
+          "b6": false,
+          "b7": true,
+          "b8": false,
+          "b9": false,
+          "b10": false,
+          "b11": false,
+          "b12": false,
+          "b13": false,
+          "b14": false,
+          "b15": false,
+          "b16": false,
+          "b17": false,
+          "b18": false,
+          "b19": false,
+          "b20": false,
+          "b21": false,
+          "b22": false,
+          "b23": false,
+          "b24": false,
+          "b25": false,
+          "b26": false,
+          "b27": false,
+          "b28": false,
+          "b29": false,
+          "b30": false,
+          "flag": false
+        }
+      },
+      "initial_input": {
+        "control": {
+          "reset": false,
+          "hold": false
+        },
+        "e0": {
+          "reset": false,
+          "inject": false
+        },
+        "e1": {
+          "reset": false,
+          "inject": true
+        }
+      },
+      "events": [
+        {
+          "tick": 1003,
+          "set": {
+            "e0": {
+              "inject": true
+            },
+            "e1": {
+              "inject": false
+            }
+          }
+        },
+        {
+          "tick": 50000003,
+          "set": {
+            "control": {
+              "hold": true
+            }
+          }
+        }
+      ],
+      "assertions": {
+        "control": [
+          {
+            "name": "active eventually",
+            "kind": "query_eventually",
+            "query": "active"
+          }
+        ],
+        "d0": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d1": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d2": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d3": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d4": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d5": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d6": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ],
+        "d7": [
+          {
+            "name": "equal",
+            "kind": "query_always",
+            "query": "equal_head"
+          },
+          {
+            "name": "flag",
+            "kind": "query_always",
+            "query": "flag_zero"
+          }
+        ]
+      }
+    }
+  ]
+}

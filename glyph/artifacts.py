@@ -307,7 +307,12 @@ def _finalize_model(
         capabilities,
     )
 
-    program = remap_source_lines(core.program, preprocess)
+    # Program and all its AST records are frozen. When the source-line
+    # mapping is exactly the identity for every in-range line (out-of-range
+    # lines map to themselves by definition), rebuilding the full AST
+    # cannot change its value. Nonidentity macro maps retain full remapping.
+    identity_lines = all(row.source_line == i for i, row in enumerate(preprocess.lines, 1))
+    program = core.program if identity_lines else remap_source_lines(core.program, preprocess)
     inline_effects = remap_source_lines(core.inline_effects, preprocess)
     specs = remap_source_lines(core.specs, preprocess)
     machines = remap_source_lines(core.machines, preprocess)

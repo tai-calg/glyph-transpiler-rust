@@ -1,0 +1,102 @@
+{
+  "structural": {
+    "lut4": 27,
+    "ff": 9,
+    "carry": 0,
+    "net_sha256": "47e193bc1aa96da1a9949c9f684b3b23529fae303295108b85d1f1415a604490",
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+    },
+    "source_and_mapped_sat": true,
+    "mapping_ms": 1514.7258060005697,
+    "generic_cells": 54,
+    "generic_depth_proxy": 15
+  },
+  "modular-add": {
+    "lut4": 18,
+    "ff": 9,
+    "carry": 7,
+    "net_sha256": "3a54c0b7bf4a154e1d91bfcbafbe2d7d08adada64757d44151f8d1997580fc6d",
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+    },
+    "source_and_mapped_sat": true,
+    "mapping_ms": 1244.0730279995478,
+    "generic_cells": 54,
+    "generic_depth_proxy": 15
+  },
+  "shared-support": {
+    "lut4": 28,
+    "ff": 9,
+    "carry": 0,
+    "net_sha256": "e9d2aeecb7582fbae6c1edd228af611fcb71a0f1786bfd252b895a42b3da518e",
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+    },
+    "source_and_mapped_sat": true,
+    "mapping_ms": 716.1047259996849,
+    "generic_cells": 64,
+    "generic_depth_proxy": 12
+  },
+  "manual-native": {
+    "lut4": 18,
+    "ff": 9,
+    "carry": 7,
+    "net_sha256": "6380f7adedcd1b71c74b6f9d55515ce8e640221d56094b9296f711d638472f3c",
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+    },
+    "source_and_mapped_sat": true,
+    "mapping_ms": 470.1393110008212,
+    "generic_cells": 54,
+    "generic_depth_proxy": 15
+  }
+}

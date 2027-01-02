@@ -1,0 +1,43 @@
+{
+  "exact": true,
+  "workload": "four entries x eight-bit data synchronous FIFO, full-duplex old-word read, reset, wrap, fill and drain; 2 x 100M actual ticks",
+  "cpp_compile_ms": 817.2484720003013,
+  "verilator_build_ms": 8824.710595999932,
+  "verilator_version": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1+b2)",
+  "glyph_prepare_ms": 3387.2514370000317,
+  "raw_ms": {
+    "cpp_tick": [
+      2635.5768700000226,
+      2735.1926169999388
+    ],
+    "glyph_prepared": [
+      31.068468999819743,
+      8.428017000369437
+    ],
+    "glyph_session": [
+      9.16590199994971,
+      1.6867889999048202
+    ],
+    "glyph_cli": [
+      5210.447247000047,
+      3629.803785000149
+    ],
+    "verilator": [
+      14431.710723999913,
+      16719.885432999945
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 2685.3847434999807,
+    "glyph_prepared": 19.74824300009459,
+    "glyph_session": 5.426345499927265,
+    "glyph_cli": 4420.125516000098,
+    "verilator": 15575.798078499929
+  },
+  "speedup_vs_tick": {
+    "glyph_prepared": 135.98094491176346,
+    "glyph_session": 494.87905691518824,
+    "glyph_cli": 0.6075358570202016
+  },
+  "speedup_vs_verilator": 2870.402940378328
+}

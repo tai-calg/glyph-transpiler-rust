@@ -1,0 +1,21 @@
+*State(lo:B,hi:B,busy:B,ack:B,drop:B,accepted:B,phase:B)
+*Input(req:B,service:B,reset:B)
+>deq(s:State,x:Input):B
+  _ >> ((!s.busy)&x.service)&(s.lo|s.hi)
+>inc(s:State,x:Input):B
+  _ >> x.req&((!(s.lo&s.hi))|deq(s,x))
+>only_inc(s:State,x:Input):B
+  _ >> inc(s,x)&(!deq(s,x))
+>only_dec(s:State,x:Input):B
+  _ >> deq(s,x)&(!inc(s,x))
+>next_lo(s:State,x:Input):B
+  (inc(s,x)!=deq(s,x)) >> !s.lo
+  _ >> s.lo
+>next_hi(s:State,x:Input):B
+  (only_inc(s,x)&s.lo)|(only_dec(s,x)&(!s.lo)) >> !s.hi
+  _ >> s.hi
+>complete(s:State,x:Input):B
+  _ >> s.busy&x.service
+>step(s:State,x:Input):State
+  x.reset >> State(false,false,false,false,false,false,false)
+  _ >> State(next_lo(s,x),next_hi(s,x),(s.busy&(!x.service))|deq(s,x),complete(s,x),x.req&(!inc(s,x)),inc(s,x),(s.phase!=complete(s,x)))

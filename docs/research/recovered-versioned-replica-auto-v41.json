@@ -1,0 +1,39 @@
+{
+  "mode": "qualified_ice40_resource_portfolio_v1",
+  "objective": "lut",
+  "bram_budget": 2,
+  "selected": "ice40-bram-replicated-versioned-row",
+  "accepted": [
+    {
+      "fabric": "ice40",
+      "metrics": {
+        "lut4": 41,
+        "flip_flops": 50,
+        "carry": 0,
+        "bram": 0,
+        "physical_rows_used": 0
+      },
+      "elapsed_ms": 9184.06724200031,
+      "source_and_mapped_proof": true,
+      "actual_netlist_sha256": "2b11b8dae946a7456a6c6259a2c677f3ea93d17d3aab72a5e704347e26ca7c27"
+    },
+    {
+      "fabric": "ice40-bram-replicated-versioned-row",
+      "metrics": {
+        "lut4": 16,
+        "flip_flops": 6,
+        "carry": 1,
+        "bram": 2,
+        "physical_rows_used": 16
+      },
+      "elapsed_ms": 13421.003904000827,
+      "source_and_mapped_proof": true,
+      "actual_netlist_sha256": "9c9d44ac3117b7658afc585b865ba3ab20ed8f20a6b1ae98dd691069ab9a5003"
+    }
+  ],
+  "rejected": [],
+  "source_precluded": {
+    "ice40-bram-replicated-row": "replicated BRAM same-word write/read overlap"
+  },
+  "scope": "actual functional mapping; selected objective among measured qualified candidates only; no timing/placement/area claim"
+}

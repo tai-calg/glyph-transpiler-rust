@@ -1,0 +1,52 @@
+{
+  "exact": true,
+  "cases": 64,
+  "ticks_each": 100000000,
+  "observe_bits": [
+    0,
+    7,
+    15,
+    23,
+    31,
+    32
+  ],
+  "runtime_ms": {
+    "glyph": [
+      2.5081799994950416,
+      2.4549200006731553,
+      2.004007999858004,
+      1.748593000229448,
+      1.445404001060524,
+      1.7930499998328742,
+      1.7507459997432306,
+      1.5494419985770946,
+      1.5861370011407416
+    ],
+    "hand": [
+      3.372417000718997,
+      2.915755998401437,
+      3.2222490008280147,
+      3.1183629998849938,
+      2.139623000402935,
+      2.526326999941375,
+      3.0111510004644515,
+      2.657977000126266,
+      2.608931999930064
+    ],
+    "seq": [
+      54582.77468400047
+    ]
+  },
+  "medians_ms": {
+    "glyph": 1.7507459997432306,
+    "hand": 2.915755998401437,
+    "seq": 54582.77468400047
+  },
+  "glyph_compile_source_proof_and_c_ms": 836.884006001128,
+  "cpp_compile_ms": 2152.537111998754,
+  "prebuilt_vs_seq": 31176.866713964067,
+  "prebuilt_vs_hand": 1.6654363333282327,
+  "glyph_cold_vs_prebuilt_seq": 65.08527646126423,
+  "same_lifecycle_cold_ratio": 67.65199231326426,
+  "scope": "standalone compiled executable, identical packed decimal stream, exact final state and six bit counts plus earliest true/false; C++ hand floor-sum strengthened; not generic app or formal machine proof"
+}

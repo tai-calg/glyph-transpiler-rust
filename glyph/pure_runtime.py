@@ -7,10 +7,8 @@ import json
 import math
 from pathlib import Path
 import threading
-from typing import Any
+from typing import Any, TYPE_CHECKING
 
-from .artifacts import CompilationModel
-from .compiled_live_image import CompiledLiveImage
 from .compiler import (
     AliasDecl,
     BinaryExpr,
@@ -29,7 +27,9 @@ from .compiler import (
     UnaryExpr,
     Variant,
 )
-from .incremental import IncrementalCompiler
+if TYPE_CHECKING:
+    from .artifacts import CompilationModel
+    from .incremental import IncrementalCompiler
 
 
 class PureRuntimeError(RuntimeError):
@@ -640,6 +640,8 @@ class LivePureGlyphRuntime:
         *,
         compiler: IncrementalCompiler | None = None,
     ) -> None:
+        from .incremental import IncrementalCompiler
+        from .compiled_live_image import CompiledLiveImage
         self.source_path = Path(source_path).resolve()
         self.compiler = compiler or IncrementalCompiler()
         self.image = CompiledLiveImage()

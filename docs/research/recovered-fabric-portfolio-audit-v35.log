@@ -1,0 +1,3 @@
+Portfolio actual accepted proofs/counts/rank PASS: ice40-bram-versioned-row
+Block model trace certificate PASS; physical-row collision freedom: True
+Projected mapped trace + full internal relation certificate PASS

@@ -1,0 +1,58 @@
+{
+  "native_build_ms": 1082.5775350003823,
+  "prepared_packet_ms": 51.570096000432386,
+  "prepared_packet_bytes": 60082,
+  "prepared_native_ms": [
+    6.726487000378256,
+    8.111424000162515,
+    4.756418999932066
+  ],
+  "prepared_median_speedup": 1.094980485308395,
+  "native_session_ms": [
+    98.25229700072668,
+    65.15057700016769,
+    106.95333199964807
+  ],
+  "native_median_speedup": 0.07496386573069451,
+  "exact": true,
+  "ticks": 100000,
+  "events": 9999,
+  "cpp_compile_ms": 1041.2435680000272,
+  "cpp_tick_process_ms": [
+    3.4586370002216427,
+    7.365372000094794,
+    7.8777860007903655
+  ],
+  "glyph_session_ms": [
+    1400.7610469998326,
+    1211.590387999422,
+    1292.911579000247
+  ],
+  "median_speedup": 0.005696732955079666,
+  "diagnostics": [
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 0,
+      "checked_periods": 0,
+      "matrix_cache_size": 8,
+      "phase_cache_size": 0
+    },
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 0,
+      "checked_periods": 0,
+      "matrix_cache_size": 8,
+      "phase_cache_size": 0
+    },
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 0,
+      "checked_periods": 0,
+      "matrix_cache_size": 8,
+      "phase_cache_size": 0
+    }
+  ]
+}

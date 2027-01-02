@@ -1,0 +1,173 @@
+{
+  "source": "verified_fifo.glyph",
+  "function": "step",
+  "proof_build_ms": 167.19601200020406,
+  "candidates": {
+    "structural": {
+      "equivalent_netlist": true,
+      "num_cells": 282,
+      "cells_by_type": {
+        "$_AND_": 76,
+        "$_DFFE_PP_": 4,
+        "$_DFF_P_": 44,
+        "$_MUX_": 81,
+        "$_NOT_": 15,
+        "$_OR_": 59,
+        "$_XOR_": 2,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 9,
+      "decision_nodes": 0,
+      "decision_depth": null,
+      "rtl_bytes": 29925,
+      "synthesis_ms": 3988.0032419996496,
+      "netlist_sat_ms": 4519.067160999839,
+      "total_candidate_ms": 8517.33539099996,
+      "netlist_sha256": "d1ad956d9fefb941e97b59aeb08cbb84b721dc6ae6db7d2056c81b21b9cc2c32"
+    },
+    "state-first": {
+      "equivalent_netlist": true,
+      "num_cells": 419,
+      "cells_by_type": {
+        "$_AND_": 130,
+        "$_DFFE_PP_": 40,
+        "$_DFF_P_": 8,
+        "$_MUX_": 107,
+        "$_NOT_": 16,
+        "$_OR_": 113,
+        "$_XOR_": 4,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 9,
+      "decision_nodes": 528,
+      "decision_depth": 9,
+      "rtl_bytes": 34751,
+      "synthesis_ms": 444.3432690000009,
+      "netlist_sat_ms": 4465.598524000143,
+      "total_candidate_ms": 4921.8713949999255,
+      "netlist_sha256": "4acdb94df4714f0ee57f964d1de2f34834ba6854355ce70076fa3858e0cdb695"
+    },
+    "input-first": {
+      "equivalent_netlist": true,
+      "num_cells": 444,
+      "cells_by_type": {
+        "$_AND_": 139,
+        "$_DFFE_PP_": 48,
+        "$_MUX_": 99,
+        "$_NOT_": 20,
+        "$_OR_": 135,
+        "$_XOR_": 2,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 7,
+      "decision_nodes": 722,
+      "decision_depth": 9,
+      "rtl_bytes": 47217,
+      "synthesis_ms": 768.5111159998996,
+      "netlist_sat_ms": 3957.9640419997304,
+      "total_candidate_ms": 4736.741372999859,
+      "netlist_sha256": "8c3a17fd6f61f9b9260486f606138a3f22f611ad422932088723f7b254136314"
+    },
+    "shared-support": {
+      "equivalent_netlist": true,
+      "num_cells": 254,
+      "cells_by_type": {
+        "$_AND_": 43,
+        "$_DFFE_PP_": 47,
+        "$_DFF_P_": 1,
+        "$_MUX_": 98,
+        "$_NOT_": 17,
+        "$_OR_": 46,
+        "$_XOR_": 1,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 8,
+      "decision_nodes": 461,
+      "decision_depth": 8,
+      "rtl_bytes": 30010,
+      "synthesis_ms": 360.4659699999502,
+      "netlist_sat_ms": 4901.522959999966,
+      "total_candidate_ms": 5275.462705000336,
+      "netlist_sha256": "35f5d90af6ee08a0534a220bfd525173265eaa8a6f8832489d245089bd185ea6"
+    },
+    "term-frequency": {
+      "equivalent_netlist": true,
+      "num_cells": 402,
+      "cells_by_type": {
+        "$_AND_": 124,
+        "$_DFFE_PP_": 45,
+        "$_DFF_P_": 3,
+        "$_MUX_": 69,
+        "$_NOT_": 23,
+        "$_OR_": 134,
+        "$_XOR_": 3,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 8,
+      "decision_nodes": 540,
+      "decision_depth": 8,
+      "rtl_bytes": 35416,
+      "synthesis_ms": 486.85745400007363,
+      "netlist_sat_ms": 4423.293322000063,
+      "total_candidate_ms": 4959.124878000239,
+      "netlist_sha256": "f0ee95448e63e625fe262cd9b44eb0478231a4dff6f411255f644cfc780e27a5"
+    },
+    "input-reverse": {
+      "equivalent_netlist": true,
+      "num_cells": 294,
+      "cells_by_type": {
+        "$_AND_": 53,
+        "$_DFFE_PP_": 47,
+        "$_DFF_P_": 1,
+        "$_MUX_": 101,
+        "$_NOT_": 18,
+        "$_OR_": 71,
+        "$_XOR_": 2,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 9,
+      "decision_nodes": 933,
+      "decision_depth": 9,
+      "rtl_bytes": 59964,
+      "synthesis_ms": 832.0421590001388,
+      "netlist_sat_ms": 4939.223015000152,
+      "total_candidate_ms": 5804.440318000161,
+      "netlist_sha256": "cf767334b12b42cb30b31540ffec2786cba99601eee3205043cf68f4d267975d"
+    },
+    "state-reverse": {
+      "equivalent_netlist": true,
+      "num_cells": 863,
+      "cells_by_type": {
+        "$_AND_": 327,
+        "$_DFF_P_": 48,
+        "$_MUX_": 76,
+        "$_NOT_": 76,
+        "$_OR_": 335,
+        "$scopeinfo": 1
+      },
+      "generic_logic_depth_proxy": 14,
+      "decision_nodes": 828,
+      "decision_depth": 10,
+      "rtl_bytes": 54041,
+      "synthesis_ms": 829.2914700000438,
+      "netlist_sat_ms": 4431.114272999821,
+      "total_candidate_ms": 5267.710761999751,
+      "netlist_sha256": "42199eb1752ca7bc8a4af829728df5322d75b1cdc2ebadb2b6e0d1bba473d52f"
+    }
+  },
+  "reject": {},
+  "winner": "shared-support",
+  "winner_rtl_sat_ms": 7435.369132999313,
+  "winner_rtl_sat": true,
+  "hand_fifo_cells": 207,
+  "hand_fifo_cells_by_type": {
+    "$_AND_": 22,
+    "$_DFFE_PP_": 47,
+    "$_MUX_": 98,
+    "$_NOT_": 12,
+    "$_OR_": 25,
+    "$_XOR_": 3
+  },
+  "hand_synth_ms": 362.53876899991155,
+  "caveat": "generic simple-gate counts/depth proxies; different hand FIFO state encoding and load interface; not silicon area or timing"
+}

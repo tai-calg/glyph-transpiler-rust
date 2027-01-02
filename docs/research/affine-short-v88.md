@@ -1,0 +1,5 @@
+# Adaptive short held spans v88
+
+The previous affine/invariant shortcut was restricted to ≥1024 ticks. Because invariant closure proves no pulse FOREVER for the held input, attempting it for shorter spans remains exact: if the invariant fails, replay instead. Auto v7 uses a cheap cost heuristic for n>=16: popcount(n) times matrix chunks/rows plus twice invariant rank plus 8 must be less than n (for n<1024); else original exact replay. Nonaffine modes early reject. The proof and full final/events are unchanged; the new plan records the minimum and heuristic; older auto versions regenerate their old thresholds.
+
+Same-run paired LFSR packed changing 3.9821->2.7914ms (1.43x, tick 2.9628ms, strongest hand1.9782ms); CRC packed changing4.2593->3.0859ms (1.38x, tick3.7230ms, hand2.3501ms). Raw dense LFSR20.829->20.786ms, CRC21.204->21.435ms (essentially parity). CRC mixed1.12x, sparse1.07x. Long prepared CRC0.2394->0.2355ms, LFSR0.3652->0.2051ms (microsecond-scale noise possible). All exact. Still not universally faster than strong hand. Raw JSON and full repeats preserved; no paired-cold claim. Related6/6 focused passed.

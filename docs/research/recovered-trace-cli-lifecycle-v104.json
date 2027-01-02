@@ -1,0 +1,105 @@
+{
+  "exact": true,
+  "cases": 16,
+  "ticks": 1600000000,
+  "events": 16,
+  "runtime_install_build_ms": 3811.623252,
+  "runtime_install_verify_ms": 3445.197528,
+  "reference_build_ms": 298.592213,
+  "reference_table_ms": 0.134874,
+  "median_ms": {
+    "tick_cpp": 4006.870268,
+    "strong_cpp": 0.42361,
+    "pinned_cli": 285.495814,
+    "fresh_cli": 3258.321912
+  },
+  "samples_ms": {
+    "tick_cpp": [
+      3879.808483,
+      4006.870268,
+      4558.14078
+    ],
+    "strong_cpp": [
+      0.391442,
+      0.42361,
+      0.685145
+    ],
+    "pinned_cli": [
+      285.495814,
+      262.566386,
+      290.364638
+    ],
+    "fresh_cli": [
+      3258.321912,
+      3237.908341,
+      3422.139999
+    ]
+  },
+  "cli_details": {
+    "pinned_cli": [
+      {
+        "source_preparation_wall_ms": 35.350735,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.330831,
+        "source_proof_ms": 32.290602,
+        "native_init_ms": 0.367976,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.854271,
+        "execution_sum_ms": 0.75579
+      },
+      {
+        "source_preparation_wall_ms": 35.10251,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.001753,
+        "source_proof_ms": 32.491275,
+        "native_init_ms": 0.38382,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.001085,
+        "execution_sum_ms": 0.767879
+      },
+      {
+        "source_preparation_wall_ms": 36.110065,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.310821,
+        "source_proof_ms": 33.121611,
+        "native_init_ms": 0.351662,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.239744,
+        "execution_sum_ms": 0.547776
+      }
+    ],
+    "fresh_cli": [
+      {
+        "source_preparation_wall_ms": 3007.543646,
+        "runtime_build_ms": 2966.510908,
+        "runtime_load_ms": 0.226693,
+        "source_proof_ms": 38.45905,
+        "native_init_ms": 0.431752,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.340942,
+        "execution_sum_ms": 0.804314
+      },
+      {
+        "source_preparation_wall_ms": 3005.047176,
+        "runtime_build_ms": 2968.939379,
+        "runtime_load_ms": 0.297961,
+        "source_proof_ms": 34.537463,
+        "native_init_ms": 0.282778,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.735404,
+        "execution_sum_ms": 0.685626
+      },
+      {
+        "source_preparation_wall_ms": 3083.662844,
+        "runtime_build_ms": 3053.265619,
+        "runtime_load_ms": 0.235686,
+        "source_proof_ms": 26.727952,
+        "native_init_ms": 1.680951,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 4.183652,
+        "execution_sum_ms": 1.678708
+      }
+    ]
+  },
+  "scope": "CLI wall includes launch/JSON/proof/runtime init/execution; C++ prepared packed buffers only; C++ compile/table and runtime proof install separately"
+}

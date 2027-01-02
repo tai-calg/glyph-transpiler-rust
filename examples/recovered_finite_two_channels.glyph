@@ -1,0 +1,4 @@
+*State(a0:B,b0:B,a1:B,b1:B)
+*Input(en0:B,rst0:B,en1:B,rst1:B)
+>step(s:State,x:Input):State
+  _ >> State(!x.rst0&((x.en0&!s.b0)|(!x.en0&s.a0)),!x.rst0&((x.en0&s.a0)|(!x.en0&s.b0)),!x.rst1&((x.en1&!s.b1)|(!x.en1&s.a1)),!x.rst1&((x.en1&s.a1)|(!x.en1&s.b1)))

@@ -1,0 +1,137 @@
+{
+  "exact": true,
+  "unique_cases": 24,
+  "cpp_compile_ms": 1735.6986339998457,
+  "cpp_process_startup_ms": 2.1844610000698594,
+  "cpp_math_prepare_ms": 0.02009,
+  "glyph_source_proof_prepare_ms": 116.19474400004037,
+  "raw": [
+    {
+      "cpp_wall_ms": 0.2399420000074315,
+      "cpp_kernel_ms": 0.002604,
+      "glyph_wall_ms": 7.662460000119609,
+      "glyph_reference_ms": 4.13053200009017,
+      "ticks": [
+        84370107,
+        76749349
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.23820999990675773,
+      "cpp_kernel_ms": 0.003666,
+      "glyph_wall_ms": 2.044690000047922,
+      "glyph_reference_ms": 1.958981000143467,
+      "ticks": [
+        95461311,
+        61594330
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.24177499994948448,
+      "cpp_kernel_ms": 0.003706,
+      "glyph_wall_ms": 1.4689700001326855,
+      "glyph_reference_ms": 1.3937160001660232,
+      "ticks": [
+        86201340,
+        74536228
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.18166499990002194,
+      "cpp_kernel_ms": 0.003585,
+      "glyph_wall_ms": 1.171611000017947,
+      "glyph_reference_ms": 1.110227999788549,
+      "ticks": [
+        50208621,
+        61955197
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.21489499999916006,
+      "cpp_kernel_ms": 0.002714,
+      "glyph_wall_ms": 1.071149000154037,
+      "glyph_reference_ms": 1.0133820001101412,
+      "ticks": [
+        51878977,
+        54382996
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.2924419998180383,
+      "cpp_kernel_ms": 0.003005,
+      "glyph_wall_ms": 1.600499000005584,
+      "glyph_reference_ms": 1.5321460000450315,
+      "ticks": [
+        86494896,
+        78659836
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.2064620000510331,
+      "cpp_kernel_ms": 0.002715,
+      "glyph_wall_ms": 1.2749170000461163,
+      "glyph_reference_ms": 1.2032489999000973,
+      "ticks": [
+        86731944,
+        55080409
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.1980099998490914,
+      "cpp_kernel_ms": 0.002394,
+      "glyph_wall_ms": 1.608451000038258,
+      "glyph_reference_ms": 1.545496000062485,
+      "ticks": [
+        97394046,
+        79467230
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.19679799993355118,
+      "cpp_kernel_ms": 0.003014,
+      "glyph_wall_ms": 1.5642240000488528,
+      "glyph_reference_ms": 1.4920349999556493,
+      "ticks": [
+        52451802,
+        56045753
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.23048800017022586,
+      "cpp_kernel_ms": 0.002674,
+      "glyph_wall_ms": 1.088705000029222,
+      "glyph_reference_ms": 1.021784000158732,
+      "ticks": [
+        84672816,
+        72474352
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.17578599999978906,
+      "cpp_kernel_ms": 0.002945,
+      "glyph_wall_ms": 1.2950970001384121,
+      "glyph_reference_ms": 1.234666000073048,
+      "ticks": [
+        88188870,
+        85794694
+      ]
+    },
+    {
+      "cpp_wall_ms": 0.1718900000469148,
+      "cpp_kernel_ms": 0.003115,
+      "glyph_wall_ms": 1.2957079998159315,
+      "glyph_reference_ms": 1.2353969998457615,
+      "ticks": [
+        65525709,
+        68373757
+      ]
+    }
+  ],
+  "medians": {
+    "cpp_wall_ms": 0.21067850002509658,
+    "cpp_kernel_ms": 0.002975,
+    "glyph_wall_ms": 1.3823389999743085,
+    "glyph_reference_ms": 1.3145565000058923
+  },
+  "glyph_vs_hand_wall": 0.1524072604686782
+}

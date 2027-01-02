@@ -1,0 +1,374 @@
+{
+  "format": "glyph.verified-affine.scenarios.v1",
+  "queries": [
+    {
+      "name": "lsb",
+      "fields": [
+        "b0"
+      ],
+      "value": true
+    },
+    {
+      "name": "msb",
+      "fields": [
+        "b31"
+      ],
+      "value": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "known-message",
+      "ticks": 72,
+      "initial_state": {
+        "b0": true,
+        "b1": true,
+        "b2": true,
+        "b3": true,
+        "b4": true,
+        "b5": true,
+        "b6": true,
+        "b7": true,
+        "b8": true,
+        "b9": true,
+        "b10": true,
+        "b11": true,
+        "b12": true,
+        "b13": true,
+        "b14": true,
+        "b15": true,
+        "b16": true,
+        "b17": true,
+        "b18": true,
+        "b19": true,
+        "b20": true,
+        "b21": true,
+        "b22": true,
+        "b23": true,
+        "b24": true,
+        "b25": true,
+        "b26": true,
+        "b27": true,
+        "b28": true,
+        "b29": true,
+        "b30": true,
+        "b31": true
+      },
+      "initial_input": {
+        "bit": true
+      },
+      "events": [
+        {
+          "tick": 1,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 4,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 6,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 9,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 10,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 12,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 14,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 16,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 18,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 20,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 22,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 26,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 27,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 28,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 30,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 32,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 33,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 34,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 35,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 36,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 38,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 41,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 43,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 44,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 46,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 48,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 51,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 52,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 54,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 59,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 62,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 64,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 65,
+          "set": {
+            "bit": false
+          }
+        },
+        {
+          "tick": 67,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 70,
+          "set": {
+            "bit": false
+          }
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "name": "zero-fill",
+      "ticks": 100000000,
+      "initial_state": {
+        "b0": true,
+        "b1": true,
+        "b2": true,
+        "b3": true,
+        "b4": true,
+        "b5": true,
+        "b6": true,
+        "b7": true,
+        "b8": true,
+        "b9": true,
+        "b10": true,
+        "b11": true,
+        "b12": true,
+        "b13": true,
+        "b14": true,
+        "b15": true,
+        "b16": true,
+        "b17": true,
+        "b18": true,
+        "b19": true,
+        "b20": true,
+        "b21": true,
+        "b22": true,
+        "b23": true,
+        "b24": true,
+        "b25": true,
+        "b26": true,
+        "b27": true,
+        "b28": true,
+        "b29": true,
+        "b30": true,
+        "b31": true
+      },
+      "initial_input": {
+        "bit": false
+      },
+      "events": [],
+      "assertions": []
+    },
+    {
+      "name": "zero-ff-zero-segments",
+      "ticks": 100000000,
+      "initial_state": {
+        "b0": true,
+        "b1": true,
+        "b2": true,
+        "b3": true,
+        "b4": true,
+        "b5": true,
+        "b6": true,
+        "b7": true,
+        "b8": true,
+        "b9": true,
+        "b10": true,
+        "b11": true,
+        "b12": true,
+        "b13": true,
+        "b14": true,
+        "b15": true,
+        "b16": true,
+        "b17": true,
+        "b18": true,
+        "b19": true,
+        "b20": true,
+        "b21": true,
+        "b22": true,
+        "b23": true,
+        "b24": true,
+        "b25": true,
+        "b26": true,
+        "b27": true,
+        "b28": true,
+        "b29": true,
+        "b30": true,
+        "b31": true
+      },
+      "initial_input": {
+        "bit": false
+      },
+      "events": [
+        {
+          "tick": 32000000,
+          "set": {
+            "bit": true
+          }
+        },
+        {
+          "tick": 72000000,
+          "set": {
+            "bit": false
+          }
+        }
+      ],
+      "assertions": []
+    }
+  ]
+}

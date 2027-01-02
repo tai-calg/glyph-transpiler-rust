@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from functools import lru_cache
+import re
 from pathlib import Path
 from typing import Iterable, Sequence
 
@@ -110,6 +112,23 @@ class FieldExpr(Expr):
 @dataclass(frozen=True)
 class TryExpr(Expr):
     expr: Expr
+
+
+def walk_expr_preorder(expr: Expr):
+    """Iterative left-to-right preorder; each AST occurrence visited exactly once."""
+    pending = [expr]
+    while pending:
+        node = pending.pop()
+        yield node
+        if isinstance(node, (UnaryExpr, TryExpr)):
+            pending.append(node.expr)
+        elif isinstance(node, BinaryExpr):
+            pending.extend((node.right, node.left))
+        elif isinstance(node, FieldExpr):
+            pending.append(node.base)
+        elif isinstance(node, CallExpr):
+            pending.extend(reversed(node.args))
+            pending.append(node.callee)
 
 
 @dataclass(frozen=True)
@@ -310,8 +329,17 @@ class _TypeParser:
         return TypeRef(name, tuple(args))
 
 
+@lru_cache(maxsize=512)
+def _parse_type_cached(text: str) -> TypeRef:
+    # TypeRef and all its children are immutable. Cache only successful
+    # exact textual parses and bound cache size; errors keep diagnostics.
+    return _TypeParser(text).parse()
+
+
 def parse_type(text: str) -> TypeRef:
-    return _TypeParser(text.strip()).parse()
+    text = text.strip()
+    # Avoid retaining large unique type descriptions.
+    return _parse_type_cached(text) if len(text) <= 512 else _TypeParser(text).parse()
 
 
 def _parse_fields(text: str) -> tuple[Field, ...]:
@@ -347,7 +375,7 @@ _TWO_CHAR = {"<=", ">=", "!=", "=="}
 _SINGLE = set("(),.?+-*/<>=!|&")
 
 
-def lex_expr(text: str) -> list[Token]:
+def _lex_expr_reference(text: str) -> list[Token]:
     tokens: list[Token] = []
     i = 0
     while i < len(text):
@@ -385,6 +413,34 @@ def lex_expr(text: str) -> list[Token]:
             i += 1
             continue
         raise GlyphError(f"式に使えない文字 '{ch}' at {i}: {text}")
+    tokens.append(Token("EOF", "", len(text)))
+    return tokens
+
+# ASCII only; non-ASCII uses the exact original isalpha/isalnum/isdigit
+# semantics (including Unicode digits and their original error positions).
+# The final alternative covers every code point, so finditer cannot skip
+# invalid characters. Whitespace is the same Python Unicode predicate.
+_ASCII_EXPR_TOKEN = re.compile(
+    r"(?P<SPACE>\s+)|(?P<IDENT>[A-Za-z_][A-Za-z0-9_]*)|"
+    r"(?P<NUMBER>[0-9]+(?:\.[0-9]*)?)|(?P<OP><=|>=|!=|==|[+*/<>=!|&-])|"
+    r"(?P<PUNCT>[(),.?])|(?P<BAD>[\s\S])"
+)
+
+
+def lex_expr(text: str) -> list[Token]:
+    if not text.isascii():
+        return _lex_expr_reference(text)
+    tokens: list[Token] = []
+    for match in _ASCII_EXPR_TOKEN.finditer(text):
+        kind = match.lastgroup
+        if kind == "SPACE":
+            continue
+        value = match.group()
+        if kind == "BAD":
+            raise GlyphError(f"式に使えない文字 '{value}' at {match.start()}: {text}")
+        if kind == "IDENT" and value in ("true", "false"):
+            kind = "BOOL"
+        tokens.append(Token(kind, value, match.start()))
     tokens.append(Token("EOF", "", len(text)))
     return tokens
 

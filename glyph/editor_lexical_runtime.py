@@ -472,3 +472,8 @@ def enhance_editor_lexical_runtime_html(html: str) -> str:
 
 
 __all__ = ["enhance_editor_lexical_runtime_html"]
+
+# Install the production enhancement before any consumer receives this module.
+from .editor_lexical_runtime_fast_schedule import install_adaptive_lexical_schedule as _install
+_install()
+del _install

@@ -1,0 +1,228 @@
+{
+  "format": "glyph.verified-finite.scenarios.v1",
+  "queries": [
+    {
+      "name": "root_leaf",
+      "terms": [
+        {
+          "field": "root",
+          "value": true
+        },
+        {
+          "field": "a15",
+          "value": true
+        }
+      ]
+    },
+    {
+      "name": "cross_leaf",
+      "terms": [
+        {
+          "field": "a0",
+          "value": true
+        },
+        {
+          "field": "b15",
+          "value": false
+        }
+      ]
+    },
+    {
+      "name": "same_leaf",
+      "terms": [
+        {
+          "field": "a0",
+          "value": true
+        },
+        {
+          "field": "b0",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "clock_active_100m",
+      "ticks": 100000000,
+      "initial_state": {
+        "root": false,
+        "a0": false,
+        "b0": false,
+        "a1": false,
+        "b1": false,
+        "a2": false,
+        "b2": false,
+        "a3": false,
+        "b3": false,
+        "a4": false,
+        "b4": false,
+        "a5": false,
+        "b5": false,
+        "a6": false,
+        "b6": false,
+        "a7": false,
+        "b7": false,
+        "a8": false,
+        "b8": false,
+        "a9": false,
+        "b9": false,
+        "a10": false,
+        "b10": false,
+        "a11": false,
+        "b11": false,
+        "a12": false,
+        "b12": false,
+        "a13": false,
+        "b13": false,
+        "a14": false,
+        "b14": false,
+        "a15": false,
+        "b15": false
+      },
+      "initial_input": {
+        "clock": true,
+        "en0": true,
+        "rst0": false,
+        "en1": true,
+        "rst1": false,
+        "en2": true,
+        "rst2": false,
+        "en3": true,
+        "rst3": false,
+        "en4": true,
+        "rst4": false,
+        "en5": true,
+        "rst5": false,
+        "en6": true,
+        "rst6": false,
+        "en7": true,
+        "rst7": false,
+        "en8": true,
+        "rst8": false,
+        "en9": true,
+        "rst9": false,
+        "en10": true,
+        "rst10": false,
+        "en11": true,
+        "rst11": false,
+        "en12": true,
+        "rst12": false,
+        "en13": true,
+        "rst13": false,
+        "en14": true,
+        "rst14": false,
+        "en15": true,
+        "rst15": false
+      },
+      "events": [],
+      "assertions": [
+        {
+          "name": "overlap_seen",
+          "kind": "query_eventually",
+          "query": "root_leaf"
+        },
+        {
+          "name": "root_returns",
+          "kind": "final",
+          "field": "root",
+          "value": false
+        },
+        {
+          "name": "leaf_returns",
+          "kind": "final",
+          "field": "a15",
+          "value": false
+        }
+      ]
+    },
+    {
+      "name": "clock_disabled",
+      "ticks": 100000000,
+      "initial_state": {
+        "root": false,
+        "a0": false,
+        "b0": false,
+        "a1": false,
+        "b1": false,
+        "a2": false,
+        "b2": false,
+        "a3": false,
+        "b3": false,
+        "a4": false,
+        "b4": false,
+        "a5": false,
+        "b5": false,
+        "a6": false,
+        "b6": false,
+        "a7": false,
+        "b7": false,
+        "a8": false,
+        "b8": false,
+        "a9": false,
+        "b9": false,
+        "a10": false,
+        "b10": false,
+        "a11": false,
+        "b11": false,
+        "a12": false,
+        "b12": false,
+        "a13": false,
+        "b13": false,
+        "a14": false,
+        "b14": false,
+        "a15": false,
+        "b15": false
+      },
+      "initial_input": {
+        "clock": false,
+        "en0": true,
+        "rst0": false,
+        "en1": true,
+        "rst1": false,
+        "en2": true,
+        "rst2": false,
+        "en3": true,
+        "rst3": false,
+        "en4": true,
+        "rst4": false,
+        "en5": true,
+        "rst5": false,
+        "en6": true,
+        "rst6": false,
+        "en7": true,
+        "rst7": false,
+        "en8": true,
+        "rst8": false,
+        "en9": true,
+        "rst9": false,
+        "en10": true,
+        "rst10": false,
+        "en11": true,
+        "rst11": false,
+        "en12": true,
+        "rst12": false,
+        "en13": true,
+        "rst13": false,
+        "en14": true,
+        "rst14": false,
+        "en15": true,
+        "rst15": false
+      },
+      "events": [],
+      "assertions": [
+        {
+          "name": "no_root_overlap",
+          "kind": "query_never",
+          "query": "root_leaf"
+        },
+        {
+          "name": "leaf_stays",
+          "kind": "final",
+          "field": "a15",
+          "value": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "verified_constant_timer32": {
+    "linked": true,
+    "exact": null,
+    "runner": "unavailable: host rejects ELF32 and no qemu-i386 installed",
+    "cases": 9,
+    "all_state_bits": 32,
+    "total_ticks": 400003071,
+    "elf": "/tmp/tmp2txvhoxc/engine32: ELF 32-bit LSB executable, Intel i386, version 1 (SYSV), statically linked, not stripped",
+    "bytes": 26300,
+    "run_ms": null,
+    "undefined_symbols": ""
+  },
+  "verified_saturating_timer32": {
+    "linked": true,
+    "exact": null,
+    "runner": "unavailable: host rejects ELF32 and no qemu-i386 installed",
+    "cases": 9,
+    "all_state_bits": 32,
+    "total_ticks": 400003071,
+    "elf": "/tmp/tmp241_udnc/engine32: ELF 32-bit LSB executable, Intel i386, version 1 (SYSV), statically linked, not stripped",
+    "bytes": 30500,
+    "run_ms": null,
+    "undefined_symbols": ""
+  },
+  "verified_mixed_alu_queue": {
+    "linked": true,
+    "exact": null,
+    "runner": "unavailable: host rejects ELF32 and no qemu-i386 installed",
+    "cases": 9,
+    "all_state_bits": 47,
+    "total_ticks": 400002953,
+    "elf": "/tmp/tmpic848shf/engine32: ELF 32-bit LSB executable, Intel i386, version 1 (SYSV), statically linked, not stripped",
+    "bytes": 42312,
+    "run_ms": null,
+    "undefined_symbols": ""
+  },
+  "verified_feedback_register24": {
+    "linked": true,
+    "exact": null,
+    "runner": "unavailable: host rejects ELF32 and no qemu-i386 installed",
+    "cases": 9,
+    "all_state_bits": 24,
+    "total_ticks": 400002995,
+    "elf": "/tmp/tmptzlf3_sp/engine32: ELF 32-bit LSB executable, Intel i386, version 1 (SYSV), statically linked, not stripped",
+    "bytes": 28288,
+    "run_ms": null,
+    "undefined_symbols": ""
+  },
+  "verified_nested_alu32": {
+    "linked": true,
+    "exact": null,
+    "runner": "unavailable: host rejects ELF32 and no qemu-i386 installed",
+    "cases": 9,
+    "all_state_bits": 33,
+    "total_ticks": 400002953,
+    "elf": "/tmp/tmpqgoglhdh/engine32: ELF 32-bit LSB executable, Intel i386, version 1 (SYSV), statically linked, not stripped",
+    "bytes": 30488,
+    "run_ms": null,
+    "undefined_symbols": ""
+  },
+  "verified_transaction_queue": {
+    "linked": true,
+    "exact": null,
+    "runner": "unavailable: host rejects ELF32 and no qemu-i386 installed",
+    "cases": 9,
+    "all_state_bits": 7,
+    "total_ticks": 400003071,
+    "elf": "/tmp/tmp9xo7pkh6/engine32: ELF 32-bit LSB executable, Intel i386, version 1 (SYSV), statically linked, not stripped",
+    "bytes": 24844,
+    "run_ms": null,
+    "undefined_symbols": ""
+  }
+}

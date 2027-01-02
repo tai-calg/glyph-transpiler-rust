@@ -1,0 +1,382 @@
+{
+  "format": "glyph.verified-bit.scenarios.v1",
+  "observe": [
+    "alu.word.p0.q0",
+    "alu.word.p0.q7",
+    "alu.word.p0.q15",
+    "alu.word.p1.q7",
+    "alu.word.p1.q15",
+    "alu.flag",
+    "q0.lo",
+    "q0.hi",
+    "q0.busy",
+    "q0.ack",
+    "q0.drop",
+    "q0.accepted",
+    "q0.phase",
+    "q1.lo",
+    "q1.hi",
+    "q1.busy",
+    "q1.ack",
+    "q1.drop",
+    "q1.accepted",
+    "q1.phase"
+  ],
+  "scenarios": [
+    {
+      "name": "mixed-irregular-100M",
+      "ticks": 100000000,
+      "initial_state": {
+        "alu": {
+          "word": {
+            "p0": {
+              "q0": true,
+              "q1": false,
+              "q2": true,
+              "q3": false,
+              "q4": true,
+              "q5": false,
+              "q6": false,
+              "q7": false,
+              "q8": true,
+              "q9": false,
+              "q10": true,
+              "q11": true,
+              "q12": false,
+              "q13": false,
+              "q14": true,
+              "q15": true
+            },
+            "p1": {
+              "q0": true,
+              "q1": true,
+              "q2": false,
+              "q3": true,
+              "q4": true,
+              "q5": false,
+              "q6": true,
+              "q7": false,
+              "q8": true,
+              "q9": true,
+              "q10": true,
+              "q11": false,
+              "q12": false,
+              "q13": false,
+              "q14": false,
+              "q15": false
+            }
+          },
+          "flag": false
+        },
+        "q0": {
+          "lo": false,
+          "hi": false,
+          "busy": false,
+          "ack": false,
+          "drop": false,
+          "accepted": false,
+          "phase": false
+        },
+        "q1": {
+          "lo": false,
+          "hi": false,
+          "busy": false,
+          "ack": false,
+          "drop": false,
+          "accepted": false,
+          "phase": false
+        }
+      },
+      "initial_input": {
+        "alu": {
+          "arg": {
+            "p0": {
+              "q0": true,
+              "q1": false,
+              "q2": false,
+              "q3": false,
+              "q4": false,
+              "q5": false,
+              "q6": false,
+              "q7": false,
+              "q8": false,
+              "q9": false,
+              "q10": false,
+              "q11": false,
+              "q12": false,
+              "q13": false,
+              "q14": false,
+              "q15": false
+            },
+            "p1": {
+              "q0": false,
+              "q1": false,
+              "q2": false,
+              "q3": false,
+              "q4": false,
+              "q5": false,
+              "q6": false,
+              "q7": false,
+              "q8": false,
+              "q9": false,
+              "q10": false,
+              "q11": false,
+              "q12": false,
+              "q13": false,
+              "q14": false,
+              "q15": false
+            }
+          },
+          "sel": false,
+          "keep": false,
+          "marker": false
+        },
+        "q0": {
+          "req": false,
+          "service": false,
+          "reset": false
+        },
+        "q1": {
+          "req": false,
+          "service": false,
+          "reset": false
+        }
+      },
+      "events": [
+        {
+          "tick": 11,
+          "input": {
+            "alu": {
+              "arg": {
+                "p0": {
+                  "q0": true,
+                  "q1": false,
+                  "q2": false,
+                  "q3": false,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                },
+                "p1": {
+                  "q0": false,
+                  "q1": false,
+                  "q2": false,
+                  "q3": false,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                }
+              },
+              "sel": false,
+              "keep": false,
+              "marker": false
+            },
+            "q0": {
+              "req": true,
+              "service": false,
+              "reset": false
+            },
+            "q1": {
+              "req": false,
+              "service": false,
+              "reset": false
+            }
+          }
+        },
+        {
+          "tick": 1937,
+          "input": {
+            "alu": {
+              "arg": {
+                "p0": {
+                  "q0": true,
+                  "q1": true,
+                  "q2": true,
+                  "q3": false,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                },
+                "p1": {
+                  "q0": false,
+                  "q1": false,
+                  "q2": false,
+                  "q3": false,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                }
+              },
+              "sel": false,
+              "keep": false,
+              "marker": true
+            },
+            "q0": {
+              "req": false,
+              "service": false,
+              "reset": false
+            },
+            "q1": {
+              "req": false,
+              "service": false,
+              "reset": false
+            }
+          }
+        },
+        {
+          "tick": 12345678,
+          "input": {
+            "alu": {
+              "arg": {
+                "p0": {
+                  "q0": true,
+                  "q1": false,
+                  "q2": false,
+                  "q3": true,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                },
+                "p1": {
+                  "q0": false,
+                  "q1": false,
+                  "q2": false,
+                  "q3": false,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                }
+              },
+              "sel": true,
+              "keep": false,
+              "marker": false
+            },
+            "q0": {
+              "req": true,
+              "service": false,
+              "reset": false
+            },
+            "q1": {
+              "req": false,
+              "service": false,
+              "reset": false
+            }
+          }
+        },
+        {
+          "tick": 50000001,
+          "input": {
+            "alu": {
+              "arg": {
+                "p0": {
+                  "q0": true,
+                  "q1": false,
+                  "q2": false,
+                  "q3": false,
+                  "q4": true,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                },
+                "p1": {
+                  "q0": false,
+                  "q1": false,
+                  "q2": false,
+                  "q3": false,
+                  "q4": false,
+                  "q5": false,
+                  "q6": false,
+                  "q7": false,
+                  "q8": false,
+                  "q9": false,
+                  "q10": false,
+                  "q11": false,
+                  "q12": false,
+                  "q13": false,
+                  "q14": false,
+                  "q15": false
+                }
+              },
+              "sel": false,
+              "keep": false,
+              "marker": false
+            },
+            "q0": {
+              "req": false,
+              "service": false,
+              "reset": false
+            },
+            "q1": {
+              "req": true,
+              "service": false,
+              "reset": false
+            }
+          }
+        }
+      ],
+      "assertions": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+GLYPH_DIRECT_1 {
+    global:
+        glyph_native_direct_abi;
+        glyph_native_direct_run_v1;
+        glyph_native_direct_get_v1;
+        glyph_native_direct_destroy_v1;
+        glyph_native_direct_prepare_v1;
+        glyph_native_direct_prepared_get_v1;
+        glyph_native_direct_run_prepared_v1;
+        glyph_native_direct_run_prepared_compact_v1;
+        glyph_native_direct_prepared_destroy_v1;
+        glyph_native_direct_prepared_memo_stats_v1;
+        glyph_native_direct_prepared_short_memo_stats_v1;
+        glyph_native_direct_pack_numeric_v1;
+        glyph_native_direct_pack_numeric_into_v1;
+        glyph_native_direct_observation_size_v1;
+        glyph_native_direct_observations_into_v1;
+        glyph_native_direct_assertions_prepare_v1;
+        glyph_native_direct_assertions_destroy_v1;
+        glyph_native_direct_assertions_pin_v1;
+        glyph_native_direct_checked_observations_into_v1;
+        glyph_native_direct_source_checked_into_v1;
+    local:
+        *;
+};

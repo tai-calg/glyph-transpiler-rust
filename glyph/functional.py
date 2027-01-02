@@ -17,6 +17,7 @@ from .compiler import (
     TryExpr,
     TypeRef,
     UnaryExpr,
+    walk_expr_preorder,
 )
 from .pattern_codegen import PatternRustGenerator
 
@@ -42,21 +43,7 @@ def as_function_type(ty: TypeRef) -> FunctionType | None:
     return FunctionType(params, result)
 
 
-def _walk(expr: Expr) -> Iterable[Expr]:
-    yield expr
-    if isinstance(expr, UnaryExpr):
-        yield from _walk(expr.expr)
-    elif isinstance(expr, TryExpr):
-        yield from _walk(expr.expr)
-    elif isinstance(expr, BinaryExpr):
-        yield from _walk(expr.left)
-        yield from _walk(expr.right)
-    elif isinstance(expr, FieldExpr):
-        yield from _walk(expr.base)
-    elif isinstance(expr, CallExpr):
-        yield from _walk(expr.callee)
-        for arg in expr.args:
-            yield from _walk(arg)
+_walk = walk_expr_preorder
 
 
 def _function_exprs(decl: FunctionDecl) -> Iterable[Expr]:

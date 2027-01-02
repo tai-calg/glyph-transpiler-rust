@@ -1,0 +1,8 @@
++Mode=Waiting|Expired
+*State(mode:Mode,now:u64,deadline:u64)
+*Input(tick:B,extend:B)
+>step(s:State,x:Input):State
+  s.now<s.deadline&x.tick >> State(Waiting,s.now+1,s.deadline)
+  s.now<s.deadline >> State(Waiting,s.now,s.deadline)
+  s.deadline<s.now&x.extend >> State(Waiting,s.now,s.deadline+1)
+  _ >> State(Expired,s.now,s.deadline)

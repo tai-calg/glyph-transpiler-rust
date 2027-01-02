@@ -1,0 +1,325 @@
+{
+  "exact": true,
+  "cases": 64,
+  "ticks_range": [
+    99999937,
+    100000000
+  ],
+  "period_range": [
+    7,
+    19
+  ],
+  "state_bits": 47,
+  "input_bits": 41,
+  "observed_bits": [
+    0,
+    7,
+    15,
+    23,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "native_plan": {
+    "mode": "glyph_native_partitioned_periodic_v1",
+    "shards": [
+      {
+        "kind": "translation",
+        "state_bits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "input_bits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "vector": {
+          "state_offset": 0,
+          "input_offset": 0,
+          "width": 32,
+          "controls": [
+            32,
+            33
+          ],
+          "operations": [
+            "add",
+            "sub",
+            "hold",
+            "hold"
+          ]
+        },
+        "allowed_operations": [
+          "add",
+          "hold",
+          "sub"
+        ]
+      },
+      {
+        "kind": "finite-table",
+        "state_bits": [
+          32
+        ],
+        "input_bits": [
+          34
+        ],
+        "rows": 4,
+        "table_sha256": "2392619f397925a165cf31634781d68b006c396611c425f6c67f338356e47f8f"
+      },
+      {
+        "kind": "finite-table",
+        "state_bits": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "input_bits": [
+          35,
+          36,
+          37
+        ],
+        "rows": 1024,
+        "table_sha256": "75b261dc3193821c16ff84b5891fddfc1a88c9acdfd6c867ed88896e7f2f1484"
+      },
+      {
+        "kind": "finite-table",
+        "state_bits": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "input_bits": [
+          38,
+          39,
+          40
+        ],
+        "rows": 1024,
+        "table_sha256": "75b261dc3193821c16ff84b5891fddfc1a88c9acdfd6c867ed88896e7f2f1484"
+      }
+    ],
+    "total_table_rows": 2052,
+    "max_local_combined_bits": 16,
+    "max_total_table_rows": 262144,
+    "max_orbit_work": 2000000,
+    "max_boundary_states": 32768,
+    "max_finite_allocation_bytes": 8388608,
+    "proof_scope": "exact source BDD closure and complete local table or exact modular family; not machine-code proof"
+  },
+  "glyph_compile_ms": {
+    "size": [
+      586.476271999345,
+      608.2606069994654,
+      606.6155309999886
+    ],
+    "speed": [
+      658.4681809999893,
+      669.4102689998545,
+      775.2474549997714
+    ]
+  },
+  "glyph_compile_median_ms": {
+    "size": 606.6155309999886,
+    "speed": 669.4102689998545
+  },
+  "cpp_compile_ms": 1923.5019460011245,
+  "runtime_ms": {
+    "size": [
+      4.141449999224278,
+      3.6887650003336603,
+      3.9553780006826855,
+      3.8590120002481854,
+      3.883258999849204,
+      4.030832000353257,
+      3.869729000143707,
+      3.911600999344955,
+      4.165795999142574
+    ],
+    "speed": [
+      4.1416089989070315,
+      4.311655999117647,
+      4.206167999655008,
+      4.135589999350486,
+      4.194659999484429,
+      4.076920999068534,
+      4.254821000358788,
+      4.084533000423107,
+      4.153296998993028
+    ],
+    "hand": [
+      5.889621999813244,
+      5.968109999230364,
+      5.528204999791342,
+      5.835210000441293,
+      5.615296999167185,
+      5.702628999642911,
+      5.609858999378048,
+      5.547685001147329,
+      5.723831000068458
+    ],
+    "split": [
+      239157.64856600072
+    ],
+    "fused": [
+      333272.6815309998
+    ]
+  },
+  "runtime_median_ms": {
+    "size": 3.911600999344955,
+    "speed": 4.153296998993028,
+    "hand": 5.702628999642911,
+    "split": 239157.64856600072,
+    "fused": 333272.6815309998
+  },
+  "typed_cold_ms": {
+    "auto": [
+      {
+        "wall_ms": 544.3638130000181,
+        "prepare_ms": 156.3335829996504,
+        "build_ms": 0.0,
+        "execution_ms": 134.04929299940704,
+        "execution_plan": "reference-shards"
+      },
+      {
+        "wall_ms": 537.2701769993,
+        "prepare_ms": 180.19010499847354,
+        "build_ms": 0.0,
+        "execution_ms": 115.1364969991846,
+        "execution_plan": "reference-shards"
+      },
+      {
+        "wall_ms": 568.0809919995227,
+        "prepare_ms": 196.86556800115795,
+        "build_ms": 0.0,
+        "execution_ms": 114.50164500092797,
+        "execution_plan": "reference-shards"
+      }
+    ],
+    "compiled": [
+      {
+        "wall_ms": 708.8450100000045,
+        "prepare_ms": 187.3248779993446,
+        "build_ms": 253.83533800049918,
+        "execution_ms": 23.687581000558566,
+        "execution_plan": "glyph_native_partitioned_periodic_v1"
+      },
+      {
+        "wall_ms": 722.7167759992881,
+        "prepare_ms": 194.92173500111676,
+        "build_ms": 249.70032700002776,
+        "execution_ms": 26.71733100032725,
+        "execution_plan": "glyph_native_partitioned_periodic_v1"
+      },
+      {
+        "wall_ms": 729.4917649996933,
+        "prepare_ms": 197.44524300040212,
+        "build_ms": 253.59025900070264,
+        "execution_ms": 26.159888000620413,
+        "execution_plan": "glyph_native_partitioned_periodic_v1"
+      }
+    ]
+  },
+  "typed_cold_median_ms": {
+    "auto": 544.3638130000181,
+    "compiled": 722.7167759992881
+  },
+  "seq_baseline_ms": 239157.64856600072,
+  "typed_cold_vs_fastest_prebuilt_seq": {
+    "auto": 439.334215196984,
+    "compiled": 330.9147601220707
+  },
+  "compiled_cold_vs_fastest_prebuilt_seq": {
+    "size": 391.72321102719116,
+    "speed": 355.06321992245336
+  },
+  "prebuilt_vs_fastest_seq": {
+    "size": 61140.604219615074,
+    "speed": 57582.602116820635
+  },
+  "prebuilt_vs_hand": {
+    "size": 1.4578759440438545,
+    "speed": 1.373036650407019
+  },
+  "scope": "47-bit mixed independent modular + two nonlinear queue states, identical all 20 observations/final, 3 builds/typed cold, 9 repeated prebuilt, both optimized fused/split sequential baselines; not general software or machine code proof"
+}

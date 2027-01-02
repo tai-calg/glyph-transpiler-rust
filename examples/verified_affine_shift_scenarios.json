@@ -1,0 +1,224 @@
+{
+  "format": "glyph.verified-affine.scenarios.v1",
+  "queries": [
+    {
+      "name": "equal_head",
+      "fields": [
+        "a0",
+        "b0"
+      ],
+      "value": false
+    },
+    {
+      "name": "flag_zero",
+      "fields": [
+        "flag"
+      ],
+      "value": false
+    },
+    {
+      "name": "mixed",
+      "fields": [
+        "a0",
+        "a30",
+        "b0"
+      ],
+      "value": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "equal_lanes_invariant",
+      "ticks": 100000000,
+      "initial_state": {
+        "a0": true,
+        "a1": false,
+        "a2": false,
+        "a3": false,
+        "a4": false,
+        "a5": false,
+        "a6": false,
+        "a7": false,
+        "a8": false,
+        "a9": false,
+        "a10": false,
+        "a11": false,
+        "a12": false,
+        "a13": false,
+        "a14": false,
+        "a15": false,
+        "a16": false,
+        "a17": false,
+        "a18": false,
+        "a19": false,
+        "a20": false,
+        "a21": false,
+        "a22": false,
+        "a23": false,
+        "a24": false,
+        "a25": false,
+        "a26": false,
+        "a27": false,
+        "a28": false,
+        "a29": false,
+        "a30": false,
+        "b0": true,
+        "b1": false,
+        "b2": false,
+        "b3": false,
+        "b4": false,
+        "b5": false,
+        "b6": false,
+        "b7": false,
+        "b8": false,
+        "b9": false,
+        "b10": false,
+        "b11": false,
+        "b12": false,
+        "b13": false,
+        "b14": false,
+        "b15": false,
+        "b16": false,
+        "b17": false,
+        "b18": false,
+        "b19": false,
+        "b20": false,
+        "b21": false,
+        "b22": false,
+        "b23": false,
+        "b24": false,
+        "b25": false,
+        "b26": false,
+        "b27": false,
+        "b28": false,
+        "b29": false,
+        "b30": false,
+        "flag": false
+      },
+      "initial_input": {
+        "reset": false,
+        "enable": true,
+        "inject": false
+      },
+      "events": [
+        {
+          "tick": 12345,
+          "set": {
+            "inject": true
+          }
+        },
+        {
+          "tick": 23456,
+          "set": {
+            "inject": false
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "name": "lane_agreement",
+          "kind": "query_always",
+          "query": "equal_head"
+        },
+        {
+          "name": "flag_invariant",
+          "kind": "query_always",
+          "query": "flag_zero"
+        },
+        {
+          "name": "flag_final",
+          "kind": "final",
+          "field": "flag",
+          "value": false
+        }
+      ]
+    },
+    {
+      "name": "mismatch_witness",
+      "ticks": 100000000,
+      "initial_state": {
+        "a0": true,
+        "a1": false,
+        "a2": false,
+        "a3": false,
+        "a4": false,
+        "a5": false,
+        "a6": false,
+        "a7": false,
+        "a8": false,
+        "a9": false,
+        "a10": false,
+        "a11": false,
+        "a12": false,
+        "a13": false,
+        "a14": false,
+        "a15": false,
+        "a16": false,
+        "a17": false,
+        "a18": false,
+        "a19": false,
+        "a20": false,
+        "a21": false,
+        "a22": false,
+        "a23": false,
+        "a24": false,
+        "a25": false,
+        "a26": false,
+        "a27": false,
+        "a28": false,
+        "a29": false,
+        "a30": false,
+        "b0": false,
+        "b1": false,
+        "b2": false,
+        "b3": false,
+        "b4": false,
+        "b5": false,
+        "b6": false,
+        "b7": false,
+        "b8": false,
+        "b9": false,
+        "b10": false,
+        "b11": false,
+        "b12": false,
+        "b13": false,
+        "b14": false,
+        "b15": false,
+        "b16": false,
+        "b17": false,
+        "b18": false,
+        "b19": false,
+        "b20": false,
+        "b21": false,
+        "b22": false,
+        "b23": false,
+        "b24": false,
+        "b25": false,
+        "b26": false,
+        "b27": false,
+        "b28": false,
+        "b29": false,
+        "b30": false,
+        "flag": false
+      },
+      "initial_input": {
+        "reset": false,
+        "enable": true,
+        "inject": false
+      },
+      "events": [],
+      "assertions": [
+        {
+          "name": "flag_eventually_zero",
+          "kind": "query_eventually",
+          "query": "flag_zero"
+        },
+        {
+          "name": "mixed_seen",
+          "kind": "query_eventually",
+          "query": "mixed"
+        }
+      ]
+    }
+  ]
+}

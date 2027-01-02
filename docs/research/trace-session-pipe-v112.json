@@ -1,0 +1,292 @@
+{
+  "exact": true,
+  "stream_startup_ms": 78.933397,
+  "stream_metadata": {
+    "format": "glyph.trace-stream-ready.v1",
+    "state_bits": 33,
+    "input_bits": 9,
+    "sample_bits": 16,
+    "projection": {
+      "complete_source_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "mode": "closed-source-observation-projection-v1",
+      "requested_fields": [
+        "b0"
+      ],
+      "scope": "pulse and projected post-state trace only; unselected source state is not returned",
+      "source_input_leaves": [
+        "d0",
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6",
+        "d7",
+        "marker"
+      ],
+      "source_input_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_input_width": 9,
+      "source_state_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "source_state_width": 33,
+      "state_leaves": [
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18",
+        "b19",
+        "b20",
+        "b21",
+        "b22",
+        "b23",
+        "b24",
+        "b25",
+        "b26",
+        "b27",
+        "b28",
+        "b29",
+        "b30",
+        "b31",
+        "p"
+      ]
+    },
+    "source_preparation_wall_ms": 11.698748,
+    "runtime_build_ms": 0.0,
+    "runtime_load_ms": 0.924587,
+    "runtime_binary_pin": "13fead77906a56f2d20ffee4c1c93c49bbffcffc37e9e426dc66cf10405b1624",
+    "source_proof_ms": 0.0,
+    "pinned_plan_load_ms": 10.665848,
+    "source_plan_pin": "c6d2deff0b8b0dd30b3fdc041abbe6a43fa89730c03a889d6bfb0c09ade27043",
+    "exported_plan_pin": null,
+    "native_init_ms": 0.372312,
+    "compiled_prepare_ms": 0.0,
+    "resident_rejection": null
+  },
+  "wire_bytes": 15790,
+  "cases": 16,
+  "ticks": 1600000000,
+  "events": 16,
+  "runtime_install_build_ms": 4903.193691,
+  "runtime_install_verify_ms": 3989.806253,
+  "plan_export_ms": 10.637804,
+  "reference_build_ms": 414.470176,
+  "reference_table_ms": 0.166261,
+  "median_ms": {
+    "tick_cpp": 4133.601489,
+    "strong_cpp": 0.523912,
+    "pinned_both_cli": 117.531963,
+    "stream_roundtrip": 5.48579
+  },
+  "samples_ms": {
+    "tick_cpp": [
+      4133.601489,
+      3809.949595,
+      3776.465592,
+      4774.823169,
+      4179.187532
+    ],
+    "strong_cpp": [
+      0.523912,
+      0.427376,
+      0.419905,
+      0.597042,
+      3.236481
+    ],
+    "pinned_both_cli": [
+      117.531963,
+      116.12738,
+      103.531193,
+      130.020595,
+      581.541335
+    ],
+    "stream_roundtrip": [
+      9.262847,
+      5.48579,
+      5.407362,
+      3.382652,
+      8.38494
+    ]
+  },
+  "cli_details": {
+    "pinned_both_cli": [
+      {
+        "source_preparation_wall_ms": 13.415973,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.063137,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 11.555101,
+        "native_init_ms": 0.386734,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.827862,
+        "execution_sum_ms": 0.820602
+      },
+      {
+        "source_preparation_wall_ms": 11.989117,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.990997,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.249708,
+        "native_init_ms": 0.372402,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.550934,
+        "execution_sum_ms": 0.651594
+      },
+      {
+        "source_preparation_wall_ms": 14.100668,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.174154,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 12.178725,
+        "native_init_ms": 0.411021,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.499245,
+        "execution_sum_ms": 0.585032
+      },
+      {
+        "source_preparation_wall_ms": 13.020746,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.21728,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.748422,
+        "native_init_ms": 0.364521,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.487548,
+        "execution_sum_ms": 0.738847
+      },
+      {
+        "source_preparation_wall_ms": 13.839303,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.563904,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 11.295919,
+        "native_init_ms": 0.479094,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.475479,
+        "execution_sum_ms": 0.634008
+      }
+    ],
+    "stream_roundtrip": [
+      {
+        "manifest_input_ms": 1.722143,
+        "execution_sum_ms": 0.735921
+      },
+      {
+        "manifest_input_ms": 3.071131,
+        "execution_sum_ms": 1.2832
+      },
+      {
+        "manifest_input_ms": 1.457493,
+        "execution_sum_ms": 0.700971
+      },
+      {
+        "manifest_input_ms": 1.525295,
+        "execution_sum_ms": 0.698183
+      },
+      {
+        "manifest_input_ms": 1.841853,
+        "execution_sum_ms": 0.988364
+      }
+    ]
+  },
+  "scope": "Pinned CLI includes launch/JSON/auth/init/execution; stream startup separately recorded, request includes pipe transport, JSON parse, all output encode/decode; C++ prepared packed buffers only; initial runtime install and C++ compile separate"
+}

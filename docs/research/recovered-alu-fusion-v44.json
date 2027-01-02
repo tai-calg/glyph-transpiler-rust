@@ -1,0 +1,38 @@
+[
+  {
+    "strategy": "structural",
+    "lut4": 30,
+    "flip_flops": 7,
+    "carry": 0,
+    "actual_netlist_sha256": "ad915708ef6fc00d319e5d129789a4afce92cadecc6871bb636c454d1423a1e9",
+    "source_certificate_sha256": "003fd148c9c6d8365209e648e9dfe8713ef830877c56adc7d0c385f3abdb0e80",
+    "source_and_mapped_proof": true
+  },
+  {
+    "strategy": "modular-alu",
+    "lut4": 27,
+    "flip_flops": 7,
+    "carry": 10,
+    "actual_netlist_sha256": "6431af9a2a1f35bb48b4a3bb96cc4eb0e1b0fc95482cea7ea9a290948c129cd8",
+    "source_certificate_sha256": "398267c692c174a6ae287635cdc66a03ef45e564b1054fb28c4a2c80c5ecd5df",
+    "source_and_mapped_proof": true
+  },
+  {
+    "strategy": "modular-alu-shared",
+    "lut4": 20,
+    "flip_flops": 7,
+    "carry": 5,
+    "actual_netlist_sha256": "574c5934590c00d741b313c541b829c0c1f7233bf6265571fad4e32ec7651f8d",
+    "source_certificate_sha256": "e8c5a51fd2927ad136cd823759e004a3fe21d4f133fac1fd93dbf886ca94a33d",
+    "source_and_mapped_proof": true
+  },
+  {
+    "strategy": "shared-support",
+    "lut4": 37,
+    "flip_flops": 7,
+    "carry": 0,
+    "actual_netlist_sha256": "601dd5429a2773b0913283d40f42dc190d70cc66a990d9dbeb2498bbc45228af",
+    "source_certificate_sha256": "87fff7a6062db5e5d4728c24daa95171c5e86156fb4a8f160fbbc221158cb13d",
+    "source_and_mapped_proof": true
+  }
+]

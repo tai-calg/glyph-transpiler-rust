@@ -1,0 +1,50 @@
+{
+  "native_build_ms": 1153.4419149993482,
+  "native_session_ms": [
+    97.22083900032885,
+    87.86204900025041,
+    71.01316500029498
+  ],
+  "native_median_speedup": 0.10559761700669094,
+  "exact": true,
+  "ticks": 100000,
+  "events": 9999,
+  "cpp_compile_ms": 955.6498940000893,
+  "cpp_tick_process_ms": [
+    5.520998999600124,
+    9.278022999751556,
+    11.717655999746057
+  ],
+  "glyph_session_ms": [
+    1303.0274880002253,
+    1521.6739089992188,
+    1026.9648769999549
+  ],
+  "median_speedup": 0.007120358614990286,
+  "diagnostics": [
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 0,
+      "checked_periods": 0,
+      "matrix_cache_size": 8,
+      "phase_cache_size": 0
+    },
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 0,
+      "checked_periods": 0,
+      "matrix_cache_size": 8,
+      "phase_cache_size": 0
+    },
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 0,
+      "checked_periods": 0,
+      "matrix_cache_size": 8,
+      "phase_cache_size": 0
+    }
+  ]
+}

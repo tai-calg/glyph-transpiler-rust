@@ -1,0 +1,351 @@
+{
+  "prepare_ms": 58.98600200009696,
+  "cells": 768,
+  "reference_cases": 2048,
+  "queries": [
+    {
+      "name": "warm_work",
+      "mode": "Work",
+      "terms": [
+        {
+          "field": "total",
+          "op": ">=",
+          "value": 16666666
+        },
+        {
+          "field": "phase",
+          "op": "!=",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "cross",
+      "mode": null,
+      "terms": [
+        {
+          "field": "total",
+          "op": ">=",
+          "value": 25000000
+        }
+      ]
+    },
+    {
+      "name": "at_threshold",
+      "mode": null,
+      "terms": [
+        {
+          "field": "total",
+          "op": "==",
+          "value": 25000000
+        }
+      ]
+    },
+    {
+      "name": "pause_low",
+      "mode": "Pause",
+      "terms": [
+        {
+          "field": "total",
+          "op": "<",
+          "value": 25000000
+        },
+        {
+          "field": "phase",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "name": "unreachable",
+      "mode": "Idle",
+      "terms": [
+        {
+          "field": "total",
+          "op": ">",
+          "value": 50000000
+        }
+      ]
+    },
+    {
+      "name": "done",
+      "mode": "Done",
+      "terms": []
+    }
+  ],
+  "workloads": {
+    "100M_constant": {
+      "ticks": 100000000,
+      "events": 0,
+      "observed": {
+        "counts": {
+          "Idle": 1,
+          "Work": 60000000,
+          "Pause": 39999996,
+          "Done": 4
+        },
+        "first_tick": {
+          "Idle": 0,
+          "Work": 1,
+          "Pause": 7,
+          "Done": 99999997
+        },
+        "last_state": {
+          "mode": "Done",
+          "total": 50000000,
+          "phase": 5
+        },
+        "queries": {
+          "warm_work": {
+            "count": 33333335,
+            "first_tick": 33333332
+          },
+          "cross": {
+            "count": 50000005,
+            "first_tick": 49999996
+          },
+          "at_threshold": {
+            "count": 6,
+            "first_tick": 49999996
+          },
+          "pause_low": {
+            "count": 14999997,
+            "first_tick": 7
+          },
+          "unreachable": {
+            "count": 0,
+            "first_tick": null
+          },
+          "done": {
+            "count": 4,
+            "first_tick": 99999997
+          }
+        }
+      },
+      "output_sha256": "abc4e7e70726b17f3bdf8265a5d6a012c331d02ebe50e642a9cfdf714bd98f92",
+      "median_ms": {
+        "glyph-auto": 3.9431900000863607,
+        "glyph-drift": 3.6650189999818394,
+        "cpp-tick": 849.3243219999158,
+        "cpp-hand-drift": 4.231475000096907
+      },
+      "raw_ms": {
+        "glyph-auto": [
+          3.9431900000863607,
+          2.249840999979824,
+          4.490256000053705,
+          7.636622000063653,
+          2.9223470000943053
+        ],
+        "glyph-drift": [
+          3.6650189999818394,
+          2.0519710000144187,
+          4.699341999980788,
+          4.479339999988952,
+          2.051020000067183
+        ],
+        "cpp-tick": [
+          805.8327599999302,
+          809.3768149999505,
+          849.3243219999158,
+          936.6719480000256,
+          906.3458729999638
+        ],
+        "cpp-hand-drift": [
+          3.4112459999278144,
+          3.4329989999832833,
+          6.583330000012211,
+          4.231475000096907,
+          4.572420999920723
+        ]
+      },
+      "stats": {
+        "glyph-auto": "jumps=41 exact_skipped=0 drift_skipped=99999940 rejected=0",
+        "glyph-drift": "jumps=34 exact_skipped=0 drift_skipped=99999950 rejected=0"
+      }
+    },
+    "100M_varying": {
+      "ticks": 100000000,
+      "events": 1000,
+      "observed": {
+        "counts": {
+          "Idle": 6400001,
+          "Work": 74880000,
+          "Pause": 18720000,
+          "Done": 0
+        },
+        "first_tick": {
+          "Idle": 0,
+          "Work": 1,
+          "Pause": 100006,
+          "Done": null
+        },
+        "last_state": {
+          "mode": "Work",
+          "total": 2200000,
+          "phase": 0
+        },
+        "queries": {
+          "warm_work": {
+            "count": 0,
+            "first_tick": null
+          },
+          "cross": {
+            "count": 0,
+            "first_tick": null
+          },
+          "at_threshold": {
+            "count": 0,
+            "first_tick": null
+          },
+          "pause_low": {
+            "count": 14040000,
+            "first_tick": 100006
+          },
+          "unreachable": {
+            "count": 0,
+            "first_tick": null
+          },
+          "done": {
+            "count": 0,
+            "first_tick": null
+          }
+        }
+      },
+      "output_sha256": "4658b8172bac0094ac20772476960549c2b7c2b9d0abe216809ab56e68c14459",
+      "median_ms": {
+        "glyph-auto": 3.631358999996337,
+        "glyph-drift": 3.0536460000121224,
+        "cpp-tick": 763.611236000088,
+        "cpp-hand-drift": 5.946086999983891
+      },
+      "raw_ms": {
+        "glyph-auto": [
+          3.631358999996337,
+          2.780603000019255,
+          10.99229400006152,
+          6.780238000033023,
+          3.286658000092757
+        ],
+        "glyph-drift": [
+          2.7706079999916255,
+          2.4730180000460678,
+          12.305158000003757,
+          7.260102999907758,
+          3.0536460000121224
+        ],
+        "cpp-tick": [
+          719.72553899991,
+          747.0296440000084,
+          763.611236000088,
+          896.891926999956,
+          804.4343050000862
+        ],
+        "cpp-hand-drift": [
+          2.543885000022783,
+          3.682145000084347,
+          6.278919999999744,
+          5.946086999983891,
+          6.3164970000570975
+        ]
+      },
+      "stats": {
+        "glyph-auto": "jumps=5294 exact_skipped=0 drift_skipped=46793080 rejected=0",
+        "glyph-drift": "jumps=2963 exact_skipped=0 drift_skipped=46796410 rejected=0"
+      }
+    },
+    "1M_dense": {
+      "ticks": 1000000,
+      "events": 100000,
+      "observed": {
+        "counts": {
+          "Idle": 38351,
+          "Work": 770226,
+          "Pause": 191424,
+          "Done": 0
+        },
+        "first_tick": {
+          "Idle": 0,
+          "Work": 1,
+          "Pause": 7,
+          "Done": null
+        },
+        "last_state": {
+          "mode": "Work",
+          "total": 125,
+          "phase": 0
+        },
+        "queries": {
+          "warm_work": {
+            "count": 0,
+            "first_tick": null
+          },
+          "cross": {
+            "count": 0,
+            "first_tick": null
+          },
+          "at_threshold": {
+            "count": 0,
+            "first_tick": null
+          },
+          "pause_low": {
+            "count": 143568,
+            "first_tick": 7
+          },
+          "unreachable": {
+            "count": 0,
+            "first_tick": null
+          },
+          "done": {
+            "count": 0,
+            "first_tick": null
+          }
+        }
+      },
+      "output_sha256": "797d467990a95f172b731ee4970af0795d8cb554f1a9d4d8a31241ff84be325a",
+      "median_ms": {
+        "glyph-auto": 21.63434800002051,
+        "glyph-drift": 22.053591000030792,
+        "cpp-tick": 19.94011599992973,
+        "cpp-hand-drift": 13.8399570000729
+      },
+      "raw_ms": {
+        "glyph-auto": [
+          21.936073999995642,
+          22.09602499999619,
+          21.63434800002051,
+          20.77226400001564,
+          21.28331699998398
+        ],
+        "glyph-drift": [
+          23.841453999921214,
+          21.338600000035512,
+          22.297229000059815,
+          22.053591000030792,
+          20.765825000012228
+        ],
+        "cpp-tick": [
+          19.60545099996125,
+          20.407804000001306,
+          19.968148999964797,
+          19.94011599992973,
+          19.50631100010014
+        ],
+        "cpp-hand-drift": [
+          13.855421000016577,
+          13.51355400004195,
+          13.8399570000729,
+          14.40016399999422,
+          13.611481999987518
+        ]
+      },
+      "stats": {
+        "glyph-auto": "jumps=375342 exact_skipped=0 drift_skipped=4320 rejected=0",
+        "glyph-drift": "jumps=374446 exact_skipped=0 drift_skipped=5600 rejected=0"
+      }
+    }
+  },
+  "glyph_build_ms": 3987.516975999938,
+  "cpp_build_ms": 850.2423910000516
+}

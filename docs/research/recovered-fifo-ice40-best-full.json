@@ -1,0 +1,498 @@
+{
+  "candidates": [
+    {
+      "stats": {
+        "num_wires": 744,
+        "num_wire_bits": 9862,
+        "num_pub_wires": 744,
+        "num_pub_wire_bits": 9862,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 138,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFF": 40,
+          "SB_DFFESR": 3,
+          "SB_DFFESS": 1,
+          "SB_DFFSR": 4,
+          "SB_LUT4": 89
+        }
+      },
+      "lut4": 89,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 138,
+      "logic_cells": 137,
+      "synthesis_ms": 5729.875635999633,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 2215.8013489997757
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 2825.3073670002777
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 2826.0741230005806
+          }
+        ],
+        "initial_data": "equal-data",
+        "rtl_sha256": "98c283533d715f3eabbdbc5fa23d9e00bea826045c7131d8c418f7187cd6a99b",
+        "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+        "scope": "functional iCE40 LUT/positive-edge FF/carry reset and induction; no electrical timing or placement",
+        "actual_netlist_sha256": "3d215b528d9f4ec905cbfd5c251cee20c5b07da59ba776d23c140a4be8846c4c",
+        "primitive_library": {
+          "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+          "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+          "allowed_primitives": [
+            "SB_LUT4",
+            "SB_CARRY",
+            "SB_DFF",
+            "SB_DFFE",
+            "SB_DFFSR",
+            "SB_DFFSS",
+            "SB_DFFESR",
+            "SB_DFFESS"
+          ],
+          "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+        },
+        "checked_mapped_cell_types": {
+          "SB_DFFESR": 3,
+          "SB_LUT4": 89,
+          "SB_DFFESS": 1,
+          "SB_DFFSR": 4,
+          "SB_DFF": 40
+        },
+        "single_source_clock": true
+      },
+      "strategy": "structural",
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 6016.12563100025
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 6620.699934000186
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 7326.841188999424
+          }
+        ],
+        "initial_data": "equal-data",
+        "rtl_sha256": "8bed872bd031663e1e0014c7e36154a503effd366c50864baffbdcf39a02a739",
+        "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      }
+    },
+    {
+      "stats": {
+        "num_wires": 221,
+        "num_wire_bits": 609,
+        "num_pub_wires": 221,
+        "num_pub_wire_bits": 609,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 194,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFF": 8,
+          "SB_DFFE": 40,
+          "SB_LUT4": 145
+        }
+      },
+      "lut4": 145,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 194,
+      "logic_cells": 193,
+      "synthesis_ms": 1170.1463459994557,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": null,
+      "strategy": "state-first"
+    },
+    {
+      "stats": {
+        "num_wires": 190,
+        "num_wire_bits": 420,
+        "num_pub_wires": 190,
+        "num_pub_wire_bits": 420,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 173,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFFE": 40,
+          "SB_DFFESR": 7,
+          "SB_DFFESS": 1,
+          "SB_LUT4": 124
+        }
+      },
+      "lut4": 124,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 173,
+      "logic_cells": 172,
+      "synthesis_ms": 3156.3323540003694,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": null,
+      "strategy": "input-first"
+    },
+    {
+      "stats": {
+        "num_wires": 190,
+        "num_wire_bits": 455,
+        "num_pub_wires": 190,
+        "num_pub_wire_bits": 455,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 148,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFF": 1,
+          "SB_DFFE": 44,
+          "SB_DFFESR": 3,
+          "SB_LUT4": 99
+        }
+      },
+      "lut4": 99,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 148,
+      "logic_cells": 147,
+      "synthesis_ms": 1519.8763299995335,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": null,
+      "strategy": "shared-support"
+    },
+    {
+      "stats": {
+        "num_wires": 298,
+        "num_wire_bits": 544,
+        "num_pub_wires": 298,
+        "num_pub_wire_bits": 544,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 166,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFF": 3,
+          "SB_DFFE": 43,
+          "SB_DFFESR": 2,
+          "SB_LUT4": 117
+        }
+      },
+      "lut4": 117,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 166,
+      "logic_cells": 165,
+      "synthesis_ms": 2281.4764719996674,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": null,
+      "strategy": "term-frequency"
+    },
+    {
+      "stats": {
+        "num_wires": 217,
+        "num_wire_bits": 477,
+        "num_pub_wires": 217,
+        "num_pub_wire_bits": 477,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 152,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFF": 1,
+          "SB_DFFE": 45,
+          "SB_DFFESR": 2,
+          "SB_LUT4": 103
+        }
+      },
+      "lut4": 103,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 152,
+      "logic_cells": 151,
+      "synthesis_ms": 2679.5827400001144,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": null,
+      "strategy": "input-reverse"
+    },
+    {
+      "stats": {
+        "num_wires": 117,
+        "num_wire_bits": 359,
+        "num_pub_wires": 117,
+        "num_pub_wire_bits": 359,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 180,
+        "num_cells_by_type": {
+          "$scopeinfo": 1,
+          "SB_DFF": 48,
+          "SB_LUT4": 131
+        }
+      },
+      "lut4": 131,
+      "flip_flops": 48,
+      "carry": 0,
+      "raw_cells": 180,
+      "logic_cells": 179,
+      "synthesis_ms": 2627.5067850001506,
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "netlist_proof": null,
+      "strategy": "state-reverse"
+    }
+  ],
+  "winner": {
+    "stats": {
+      "num_wires": 744,
+      "num_wire_bits": 9862,
+      "num_pub_wires": 744,
+      "num_pub_wire_bits": 9862,
+      "num_ports": 4,
+      "num_port_bits": 61,
+      "num_memories": 0,
+      "num_memory_bits": 0,
+      "num_processes": 0,
+      "num_cells": 138,
+      "num_cells_by_type": {
+        "$scopeinfo": 1,
+        "SB_DFF": 40,
+        "SB_DFFESR": 3,
+        "SB_DFFESS": 1,
+        "SB_DFFSR": 4,
+        "SB_LUT4": 89
+      }
+    },
+    "lut4": 89,
+    "flip_flops": 48,
+    "carry": 0,
+    "raw_cells": 138,
+    "logic_cells": 137,
+    "synthesis_ms": 5729.875635999633,
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+    },
+    "netlist_proof": {
+      "proved": true,
+      "cases": [
+        {
+          "case": "reset_base_witness",
+          "proved": true,
+          "elapsed_ms": 2215.8013489997757
+        },
+        {
+          "case": "reset_base",
+          "proved": true,
+          "elapsed_ms": 2825.3073670002777
+        },
+        {
+          "case": "reset_induction",
+          "proved": true,
+          "elapsed_ms": 2826.0741230005806
+        }
+      ],
+      "initial_data": "equal-data",
+      "rtl_sha256": "98c283533d715f3eabbdbc5fa23d9e00bea826045c7131d8c418f7187cd6a99b",
+      "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+      "scope": "functional iCE40 LUT/positive-edge FF/carry reset and induction; no electrical timing or placement",
+      "actual_netlist_sha256": "3d215b528d9f4ec905cbfd5c251cee20c5b07da59ba776d23c140a4be8846c4c",
+      "primitive_library": {
+        "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+        "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+        "allowed_primitives": [
+          "SB_LUT4",
+          "SB_CARRY",
+          "SB_DFF",
+          "SB_DFFE",
+          "SB_DFFSR",
+          "SB_DFFSS",
+          "SB_DFFESR",
+          "SB_DFFESS"
+        ],
+        "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+      },
+      "checked_mapped_cell_types": {
+        "SB_DFFESR": 3,
+        "SB_LUT4": 89,
+        "SB_DFFESS": 1,
+        "SB_DFFSR": 4,
+        "SB_DFF": 40
+      },
+      "single_source_clock": true
+    },
+    "strategy": "structural",
+    "rtl_proof": {
+      "proved": true,
+      "cases": [
+        {
+          "case": "reset_base_witness",
+          "proved": true,
+          "elapsed_ms": 6016.12563100025
+        },
+        {
+          "case": "reset_base",
+          "proved": true,
+          "elapsed_ms": 6620.699934000186
+        },
+        {
+          "case": "reset_induction",
+          "proved": true,
+          "elapsed_ms": 7326.841188999424
+        }
+      ],
+      "initial_data": "equal-data",
+      "rtl_sha256": "8bed872bd031663e1e0014c7e36154a503effd366c50864baffbdcf39a02a739",
+      "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+      "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+    }
+  },
+  "scope": "functional iCE40 mapping, same full-state reset interface; winner qualified"
+}

@@ -1,0 +1,62 @@
+{
+  "exact": true,
+  "workload": "two 100M-tick scenarios 62-bit mutually coupled Boolean state; 4 parity observation families",
+  "cpp_compile_ms": 1408.9556290000473,
+  "glyph_prepare_ms": 349.73255600016273,
+  "raw_ms": {
+    "cpp_tick": [
+      1944.7522210002717,
+      1462.869908000357,
+      1709.720802999982
+    ],
+    "cpp_hand": [
+      6.429185999877518,
+      17.550481999933254,
+      8.533114999409008
+    ],
+    "glyph_session": [
+      17.143889000180934,
+      16.649526999572117,
+      18.742664999990666
+    ],
+    "glyph_cli": [
+      616.5018049996434,
+      820.5665160003264,
+      677.2831939997559
+    ],
+    "glyph_native_cached": [
+      3077.9318940003577,
+      82.30081300007441,
+      109.64101599984133
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 1709.720802999982,
+    "cpp_hand": 8.533114999409008,
+    "glyph_session": 17.143889000180934,
+    "glyph_cli": 677.2831939997559,
+    "glyph_native_cached": 109.64101599984133
+  },
+  "native_details": [
+    {
+      "build_ms": 2977.091451999513,
+      "execution_ms": 4.235471000356483,
+      "cache_hit": false
+    },
+    {
+      "build_ms": 9.830064999732713,
+      "execution_ms": 5.910682000831002,
+      "cache_hit": true
+    },
+    {
+      "build_ms": 16.366507000384445,
+      "execution_ms": 4.368752999653225,
+      "cache_hit": true
+    }
+  ],
+  "speedup_vs_tick": {
+    "glyph_session": 99.72771073015801,
+    "glyph_cli": 2.524380965225306
+  },
+  "speedup_vs_hand": 0.4977350821227874
+}

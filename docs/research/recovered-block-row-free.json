@@ -1,0 +1,277 @@
+{
+  "fabric": "ice40-bram",
+  "stats": {
+    "num_wires": 453,
+    "num_wire_bits": 8021,
+    "num_pub_wires": 453,
+    "num_pub_wire_bits": 8021,
+    "num_ports": 4,
+    "num_port_bits": 22,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 11,
+    "num_cells_by_type": {
+      "$scopeinfo": 2,
+      "SB_DFFESR": 2,
+      "SB_LUT4": 6,
+      "SB_RAM40_4K": 1
+    }
+  },
+  "mapping_ms": 4169.980004000536,
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 1034.0936940001484
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 1012.4364660005085
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 1119.1722590001518
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "8a6638d97aa02537fb2fd12a3da529540c4d6157ff80779260b63211951e3ea5",
+    "reference_sha256": "137e8501813f1b36c22c305bbffa53ae2ff51c30c1447accae83fe5b8f976986",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "logical_same_word_collision_free": true,
+    "physical_row_collision_free": true,
+    "cases": [
+      {
+        "case": "base_witness",
+        "proved": true,
+        "elapsed_ms": 98.47887700016145
+      },
+      {
+        "case": "base",
+        "proved": true,
+        "elapsed_ms": 278.09053900000436
+      },
+      {
+        "case": "induction",
+        "proved": true,
+        "elapsed_ms": 331.1470270000427
+      },
+      {
+        "case": "logical_collision_reset",
+        "proved": true,
+        "elapsed_ms": 99.25170999940747
+      },
+      {
+        "case": "logical_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 158.9310330000444
+      },
+      {
+        "case": "physical_row_collision_reset",
+        "proved": true,
+        "elapsed_ms": 155.49166500022693
+      },
+      {
+        "case": "physical_row_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 203.88759599973127
+      }
+    ],
+    "preparation_ms": 3439.1705300004105,
+    "proof_miter_sha256": "62477f5668494aff0d04af9ca68907f596f317c81e498c8c225df53c1321f255",
+    "instrumented_model_sha256": "35d82096140c31f902debb7a64126387892b9e03559961a3d3abcf6e3bb8d377",
+    "reference_sha256": "f9b14a0c47214b17095b836846f225e19bc9f819adda03b7eb7fd65fd598fcc3",
+    "relation": {
+      "mode": "actual_bram_mode1_storage_relation_v1",
+      "bank": "u.mem_words.0.0",
+      "depth": 4,
+      "width": 8,
+      "locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          15
+        ]
+      ],
+      "write_address_bits": [
+        "25",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "27",
+        "0",
+        "0"
+      ],
+      "payload_lane_ports": [
+        0,
+        8,
+        4,
+        12,
+        2,
+        10,
+        6,
+        14
+      ],
+      "same_source_clock": true,
+      "mapped_netlist_sha256": "4c75a6752edc8abc7e6c9e7d54c318868efcf8d644a4de9d18afcdca3b9fc911"
+    },
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "only DFF power-up and BRAM initial block removed; arbitrary prior Boolean storage relation",
+      "block_model_sha256": "dc5ab894bceaf3aa77160401889a581e99e14f0f36e071f4c1373fd544a5b7f4",
+      "instrumented_block_model_sha256": "5d4b301e44df2eb360527730b201f52e9724d8615203e556195631b21bcafcc4"
+    },
+    "scope": "functional actual block primitive model; complete internal relation and observed outputs; no silicon behavior or timing claim"
+  },
+  "lut4": 6,
+  "flip_flops": 2,
+  "carry": 0,
+  "bram": 1,
+  "source_width": 43,
+  "observed_width": 8
+}

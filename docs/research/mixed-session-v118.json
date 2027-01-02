@@ -1,0 +1,37 @@
+{
+  "exact": true,
+  "ticks": 808000000,
+  "runs": 54025,
+  "events": 12097,
+  "input_bytes": 453954,
+  "engine": "compiled",
+  "resident_rejection": "resident finite local support budget; no direct affine or literal root; no complete canonical variable modular word for wide pulse",
+  "cpp_tick_one_ms": 400.495847,
+  "cpp_strong_one_ms": 21.822854,
+  "source_session_prepare_ms": 1134.844704,
+  "warm_session_median_ms": 5.501733,
+  "warm_session_samples_ms": [
+    5.879004,
+    38.06442,
+    6.106387,
+    5.501733,
+    5.395333,
+    5.215592,
+    5.316504,
+    5.468153,
+    5.579762
+  ],
+  "stream_ready_ms": 999.268614,
+  "stream_warm_median_ms": 143.181995,
+  "stream_samples_ms": [
+    180.940131,
+    143.181995,
+    125.311059,
+    149.035556,
+    157.036285,
+    134.473136,
+    161.720053,
+    133.163385,
+    117.507067
+  ]
+}

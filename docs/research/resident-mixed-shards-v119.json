@@ -1,0 +1,99 @@
+{
+  "exact": true,
+  "ticks": 808000000,
+  "runs": 54025,
+  "events": 12097,
+  "input_bytes": {
+    "runs": 453954,
+    "packed-runs-base64": 865726,
+    "packed-runs-zlib-base64": 242502
+  },
+  "client_encode_ms": {
+    "runs": 16.457313,
+    "packed-runs-base64": 20.305706,
+    "packed-runs-zlib-base64": 28.462808
+  },
+  "engine": "resident",
+  "resident_rejection": null,
+  "cpp_tick_one_ms": 592.220373,
+  "cpp_strong_one_ms": 4.486719,
+  "source_session_prepare_ms": 123.276874,
+  "runtime_install_build_ms": 3885.514407,
+  "engines": {
+    "auto": "resident",
+    "compiled": "compiled"
+  },
+  "prepare_samples_ms": {
+    "auto": [
+      218.853185,
+      123.276874,
+      80.906905,
+      110.567164,
+      149.014776
+    ],
+    "compiled": [
+      841.191688,
+      622.54105,
+      553.129445,
+      641.465794,
+      519.540347
+    ]
+  },
+  "prepare_medians_ms": {
+    "auto": 123.276874,
+    "compiled": 622.54105
+  },
+  "execution_medians_ms": {
+    "auto": 8.277585,
+    "compiled": 8.328843
+  },
+  "warm_session_median_ms": 8.277585,
+  "warm_session_samples_ms": [
+    10.275519,
+    5.350873,
+    37.560492,
+    8.277585,
+    7.536885
+  ],
+  "stream_ready_ms": 346.048263,
+  "stream_warm_median_ms": {
+    "runs": 114.935239,
+    "packed-runs-base64": 19.949312,
+    "packed-runs-zlib-base64": 16.23713
+  },
+  "stream_samples_ms": {
+    "runs": [
+      123.904322,
+      151.192436,
+      128.648614,
+      196.334342,
+      107.458472,
+      106.435302,
+      86.041568,
+      101.126817,
+      114.935239
+    ],
+    "packed-runs-base64": [
+      21.781746,
+      27.681158,
+      19.949312,
+      18.758168,
+      19.9876,
+      17.831828,
+      22.19554,
+      17.545361,
+      18.674061
+    ],
+    "packed-runs-zlib-base64": [
+      14.546585,
+      25.126839,
+      16.408197,
+      16.054734,
+      17.405745,
+      16.23713,
+      24.129888,
+      15.017646,
+      15.964839
+    ]
+  }
+}

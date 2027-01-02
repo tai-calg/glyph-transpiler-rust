@@ -1,0 +1,296 @@
+{
+  "fabric": "ice40-bram-masked-row",
+  "stats": {
+    "num_wires": 460,
+    "num_wire_bits": 8455,
+    "num_pub_wires": 460,
+    "num_pub_wire_bits": 8455,
+    "num_ports": 4,
+    "num_port_bits": 23,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 13,
+    "num_cells_by_type": {
+      "$scopeinfo": 2,
+      "SB_DFFESR": 2,
+      "SB_LUT4": 8,
+      "SB_RAM40_4K": 1
+    }
+  },
+  "mapping_ms": 1584.2394979990786,
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 784.6421649992408
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 1188.1177639988891
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 978.9785759985534
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "9cd2540381acc73eb5f96ff0addc4556f11f66fdf4f84f9d063d1768ce8a475b",
+    "reference_sha256": "dc09a9ef0609f09a87198bfba6377145afef603251a35654b299f4b353a3cc86",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "physical_bit_collision_free": true,
+    "logical_same_word_collision_free": true,
+    "physical_row_collision_free": true,
+    "cases": [
+      {
+        "case": "base_witness",
+        "proved": true,
+        "elapsed_ms": 66.43721699947491
+      },
+      {
+        "case": "base",
+        "proved": true,
+        "elapsed_ms": 198.97921600022528
+      },
+      {
+        "case": "induction",
+        "proved": true,
+        "elapsed_ms": 213.20905100037635
+      },
+      {
+        "case": "physical_bit_collision_reset",
+        "proved": true,
+        "elapsed_ms": 66.89057299990964
+      },
+      {
+        "case": "physical_bit_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 90.91553200050839
+      },
+      {
+        "case": "physical_row_collision_reset",
+        "proved": true,
+        "elapsed_ms": 75.17380599892931
+      },
+      {
+        "case": "physical_row_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 79.83815599982336
+      }
+    ],
+    "preparation_ms": 2385.6990189997305,
+    "proof_miter_sha256": "415b03329c32cb2801f9bcb984071f716a92c7ac61278bbfbebc247c673aaaf2",
+    "instrumented_model_sha256": "70b95869efb71a2b77b15ac2c00bd65d76933d0e954a1cabdd428bddca847537",
+    "reference_sha256": "9f8e55bc4b2db75f80717477ef7155c264982634cb6b6bb4eb7e5c32771dc9c2",
+    "relation": {
+      "mode": "actual_bram_masked_read_derived_relation_v1",
+      "bank": "u.mem_words.0.0",
+      "depth": 4,
+      "width": 8,
+      "locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          14
+        ]
+      ],
+      "same_source_clock": true,
+      "mapped_netlist_sha256": "9130338c697ef1f0c1fd548db2da287e241bc19cafebc58d16d72a4b75eb1cb1",
+      "read_address_bits": [
+        "28",
+        "26",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "read_data_lane_ports": [
+        0,
+        8,
+        4,
+        12,
+        2,
+        10,
+        6,
+        14
+      ],
+      "read_mode": 1,
+      "write_mode": 0,
+      "actual_mask_bits": [
+        "29",
+        "1",
+        "30",
+        "1",
+        "29",
+        "1",
+        "30",
+        "1",
+        "29",
+        "1",
+        "30",
+        "1",
+        "29",
+        "1",
+        "30",
+        "1"
+      ]
+    },
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "only DFF power-up and BRAM initial block removed; arbitrary prior Boolean storage relation",
+      "block_model_sha256": "dc5ab894bceaf3aa77160401889a581e99e14f0f36e071f4c1373fd544a5b7f4",
+      "instrumented_block_model_sha256": "dd581ba354ddc642fa45a869b8ce035478b7ac5c442ef36d019d26483f812960"
+    },
+    "scope": "functional actual block primitive model; complete internal relation and observed outputs; no silicon behavior or timing claim"
+  },
+  "lut4": 8,
+  "flip_flops": 2,
+  "carry": 0,
+  "bram": 1
+}

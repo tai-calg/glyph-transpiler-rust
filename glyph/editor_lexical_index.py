@@ -385,3 +385,8 @@ def enhance_editor_lexical_index_html(html: str) -> str:
 
 
 __all__ = ["LEXICAL_WORKER_JS", "enhance_editor_lexical_index_html"]
+
+# Install the production enhancement before any consumer receives this module.
+from .editor_lexical_worker_fast import install_fast_lexical_worker as _install
+_install()
+del _install

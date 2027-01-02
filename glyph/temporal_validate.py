@@ -15,6 +15,7 @@ from .compiler import (
     SumDecl,
     TryExpr,
     UnaryExpr,
+    walk_expr_preorder,
 )
 from .temporal import (
     Always,
@@ -49,10 +50,7 @@ def _expr_children(expr: Expr) -> tuple[Expr, ...]:
     return ()
 
 
-def _walk_expr(expr: Expr) -> Iterable[Expr]:
-    yield expr
-    for child in _expr_children(expr):
-        yield from _walk_expr(child)
+_walk_expr = walk_expr_preorder
 
 
 def _formula_children(formula: Formula) -> tuple[Formula, ...]:
@@ -146,6 +144,9 @@ def _impure_functions(program: Program) -> tuple[set[str], set[str], set[str]]:
 
 def validate_temporal_specs(program: Program, specs: Iterable[SpecDecl]) -> None:
     """時相述語が観測だけに依存し、外部作用を起こさないことを検査する。"""
+    specs = tuple(specs)
+    if not specs:
+        return  # no temporal predicates exist to validate
     externs, constructors, impure_functions = _impure_functions(program)
     pure_functions = {
         decl.name

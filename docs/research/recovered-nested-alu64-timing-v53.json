@@ -1,0 +1,37 @@
+{
+  "mode": "glyph_verified_virtual_timing_portfolio_v1",
+  "objective": "robust-fmax",
+  "source_portfolio_sha256": "bc924735d4b85c90f28349c33bd01db2791425a812dc590a9f4ab50aab56495d",
+  "timing_result_sha256": "a5b4434d57629ef9c6d13022635f3bf0c3f257b5a25b651188fe2e9a16a0c781",
+  "seeds_per_pin_plan": 5,
+  "clock_constraint_mhz": 100,
+  "selected": "bdd-dag-alu-shared-dc",
+  "selected_netlist_sha256": "e2d13bf48df8924916fa3e77747cd0a7318cb7c1e02253c972ad87ac846bef36",
+  "summary": {
+    "bdd-dag-structural": {
+      "median_mhz": 21.77073860168457,
+      "min_mhz": 19.191280364990234,
+      "max_mhz": 24.045974731445312,
+      "runs": 10
+    },
+    "bdd-dag-alu": {
+      "median_mhz": 77.09506225585938,
+      "min_mhz": 72.92350006103516,
+      "max_mhz": 77.09506225585938,
+      "runs": 10
+    },
+    "bdd-dag-alu-shared": {
+      "median_mhz": 81.53946685791016,
+      "min_mhz": 81.53946685791016,
+      "max_mhz": 81.53946685791016,
+      "runs": 10
+    },
+    "bdd-dag-alu-shared-dc": {
+      "median_mhz": 81.7260513305664,
+      "min_mhz": 81.7260513305664,
+      "max_mhz": 81.7260513305664,
+      "runs": 10
+    }
+  },
+  "scope": "measured virtual routed estimates on fixed HX8K package and pin plans, not physical silicon or guaranteed Fmax"
+}

@@ -1,0 +1,78 @@
+{
+  "exact": true,
+  "scope": "same immutable periodic input and complete output; ABI13 one sample vs ABI14 nine; excludes both runtime build and source proof, independent analytical reference for each pattern; no C++ comparison here",
+  "workloads": {
+    "no_pulse": {
+      "ticks": 100000000,
+      "events": 0,
+      "median_ms": {
+        "abi13": 873.295239,
+        "abi14": 0.011848
+      },
+      "samples_ms": {
+        "abi13": [
+          873.295239
+        ],
+        "abi14": [
+          0.104949,
+          0.024637,
+          0.015423,
+          0.011848,
+          0.012119,
+          0.011117,
+          0.010816,
+          0.011116,
+          0.010325
+        ]
+      }
+    },
+    "transient_one_event": {
+      "ticks": 100000000,
+      "events": 1,
+      "median_ms": {
+        "abi13": 2039.244588,
+        "abi14": 0.008523
+      },
+      "samples_ms": {
+        "abi13": [
+          2039.244588
+        ],
+        "abi14": [
+          0.07317,
+          0.015664,
+          0.011687,
+          0.009314,
+          0.008523,
+          0.008253,
+          0.007662,
+          0.007341,
+          0.008203
+        ]
+      }
+    },
+    "tail": {
+      "ticks": 99999999,
+      "events": 0,
+      "median_ms": {
+        "abi13": 961.592763,
+        "abi14": 0.007822
+      },
+      "samples_ms": {
+        "abi13": [
+          961.592763
+        ],
+        "abi14": [
+          0.486846,
+          0.014211,
+          0.009504,
+          0.007731,
+          0.007771,
+          0.007451,
+          0.008433,
+          0.007191,
+          0.007822
+        ]
+      }
+    }
+  }
+}

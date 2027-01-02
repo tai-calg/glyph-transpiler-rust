@@ -1,0 +1,15 @@
+*Phase(a:B,b:B,c:B)
+*Command(reset:B,advance:B,write:B,read:B)
+>phase(s:Phase,x:Command):Phase
+  x.reset >> Phase(true,false,false)
+  x.advance >> Phase(s.c,s.a,s.b)
+  _ >> s
+*Store(m0b0:B,m1b0:B,m2b0:B,m0b1:B,m1b1:B,m2b1:B,m0b2:B,m1b2:B,m2b2:B,m0b3:B,m1b3:B,m2b3:B,z0:B,z1:B,z2:B,z3:B)
+*Bus(p0:B,p1:B,p2:B,p3:B)
+*Drive(lo:B,hi:B,we:B,re:B,p0:B,p1:B,p2:B,p3:B)
+>store(s:Store,x:Drive):Store
+  _ >> Store((((x.we&(!x.lo&!x.hi))&x.p0)|(!(x.we&(!x.lo&!x.hi))&s.m0b0)),(((x.we&(x.lo&!x.hi))&x.p0)|(!(x.we&(x.lo&!x.hi))&s.m1b0)),(((x.we&(!x.lo&x.hi))&x.p0)|(!(x.we&(!x.lo&x.hi))&s.m2b0)),(((x.we&(!x.lo&!x.hi))&x.p1)|(!(x.we&(!x.lo&!x.hi))&s.m0b1)),(((x.we&(x.lo&!x.hi))&x.p1)|(!(x.we&(x.lo&!x.hi))&s.m1b1)),(((x.we&(!x.lo&x.hi))&x.p1)|(!(x.we&(!x.lo&x.hi))&s.m2b1)),(((x.we&(!x.lo&!x.hi))&x.p2)|(!(x.we&(!x.lo&!x.hi))&s.m0b2)),(((x.we&(x.lo&!x.hi))&x.p2)|(!(x.we&(x.lo&!x.hi))&s.m1b2)),(((x.we&(!x.lo&x.hi))&x.p2)|(!(x.we&(!x.lo&x.hi))&s.m2b2)),(((x.we&(!x.lo&!x.hi))&x.p3)|(!(x.we&(!x.lo&!x.hi))&s.m0b3)),(((x.we&(x.lo&!x.hi))&x.p3)|(!(x.we&(x.lo&!x.hi))&s.m1b3)),(((x.we&(!x.lo&x.hi))&x.p3)|(!(x.we&(!x.lo&x.hi))&s.m2b3)),((!x.re&s.z0)|(x.re&(((!x.lo&!x.hi)&s.m0b0)|((x.lo&!x.hi)&s.m1b0)|((!x.lo&x.hi)&s.m2b0)))),((!x.re&s.z1)|(x.re&(((!x.lo&!x.hi)&s.m0b1)|((x.lo&!x.hi)&s.m1b1)|((!x.lo&x.hi)&s.m2b1)))),((!x.re&s.z2)|(x.re&(((!x.lo&!x.hi)&s.m0b2)|((x.lo&!x.hi)&s.m1b2)|((!x.lo&x.hi)&s.m2b2)))),((!x.re&s.z3)|(x.re&(((!x.lo&!x.hi)&s.m0b3)|((x.lo&!x.hi)&s.m1b3)|((!x.lo&x.hi)&s.m2b3)))))
+*Top(data:Store,control:Phase)
+*Input(payload:Bus,req:Command)
+>step(s:Top,x:Input):Top
+  _ >> Top(store(s.data,Drive(s.control.b,s.control.c,(!x.req.reset&x.req.write),(!x.req.reset&x.req.read),x.payload.p0,x.payload.p1,x.payload.p2,x.payload.p3)),phase(s.control,x.req))

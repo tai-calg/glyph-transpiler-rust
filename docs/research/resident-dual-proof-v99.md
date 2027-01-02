@@ -1,0 +1,5 @@
+# v99 independent symbolic/BDD proof
+
+The v2 symbolic certificate can opt in to a direct canonical BDD-root cross-check during preparation, independent of the algebraic representation. Verification repeats this check; --full-bdd-rebuild additionally reconstructs and compares the complete data plan. Legacy certificate behavior remains unchanged. This is a source-level equivalence check, not compiler/machine-code verification.
+
+Focused tests: 5 + 3 pass; includes failed-form mismatch, cross-check and optional full byte reconstruction. CRC exact across tested workload/state/events. Same-run raw data: recovered-resident-crc-dual-v99.json. 1.6B ticks: optimized ordinary C++ 3907.25 ms, dual preparation 50.58 ms, native init 0.365 ms, resident execution 1.189 ms, combined ~52.13 ms (~75x) with preinstalled runtime. Separate independent verification 37.55 ms additional; initial shared runtime build 2729 ms. Hand-specialized reference 0.277 ms. Dual proof cold 100x not achieved, optimize proof lowering next. Dense random resident slower than tick C++; compiled alternative faster in this sample.

@@ -1,0 +1,188 @@
+{
+  "exact": true,
+  "cases": 64,
+  "ticks_each": 100000000,
+  "observations": [
+    "word.p0.q0",
+    "word.p0.q7",
+    "word.p0.q15",
+    "word.p1.q7",
+    "word.p1.q15",
+    "flag"
+  ],
+  "cold_times": {
+    "reference": [
+      {
+        "wall_ms": 689.4391890000406,
+        "prepare_ms": 321.75597500099684,
+        "build_ms": 0.0,
+        "execution_ms": 12.358474999928148,
+        "native": false
+      },
+      {
+        "wall_ms": 699.320028999864,
+        "prepare_ms": 329.6963840002718,
+        "build_ms": 0.0,
+        "execution_ms": 13.318473998879199,
+        "native": false
+      },
+      {
+        "wall_ms": 907.5518409990764,
+        "prepare_ms": 513.7324939987593,
+        "build_ms": 0.0,
+        "execution_ms": 15.935127999910037,
+        "native": false
+      }
+    ],
+    "native": [
+      {
+        "wall_ms": 929.6180609999283,
+        "prepare_ms": 323.10175800012075,
+        "build_ms": 95.21617199970933,
+        "execution_ms": 4.999904998840066,
+        "native": true
+      },
+      {
+        "wall_ms": 731.3738569991983,
+        "prepare_ms": 305.9394550000434,
+        "build_ms": 83.71927000007418,
+        "execution_ms": 4.58473800063075,
+        "native": true
+      },
+      {
+        "wall_ms": 934.182322000197,
+        "prepare_ms": 419.75841599924024,
+        "build_ms": 94.525288001023,
+        "execution_ms": 5.032383000070695,
+        "native": true
+      }
+    ],
+    "auto": [
+      {
+        "wall_ms": 890.9216699994431,
+        "prepare_ms": 412.996994000423,
+        "build_ms": 103.38379300083034,
+        "execution_ms": 6.361351999657927,
+        "native": true
+      },
+      {
+        "wall_ms": 753.8477060006699,
+        "prepare_ms": 336.27374099887675,
+        "build_ms": 70.97220899959211,
+        "execution_ms": 5.270703999485704,
+        "native": true
+      },
+      {
+        "wall_ms": 1251.352635999865,
+        "prepare_ms": 551.4796420011407,
+        "build_ms": 277.4799170001643,
+        "execution_ms": 9.086519999982556,
+        "native": true
+      }
+    ],
+    "hand": {
+      "wall_ms": 11.962864999077283,
+      "kernel_sum_ms": 0.323087,
+      "kernel_median_ms": 0.0040765
+    },
+    "seq": {
+      "wall_ms": 67455.1936709995,
+      "kernel_sum_ms": 67384.217,
+      "kernel_median_ms": 910.742
+    }
+  },
+  "glyph_cold_median_ms": {
+    "reference": 699.320028999864,
+    "native": 929.6180609999283,
+    "auto": 890.9216699994431
+  },
+  "cpp_build_ms": 2612.314633999631,
+  "cold_auto_vs_prebuilt_cpp": 75.71394426969283,
+  "cold_reference_vs_prebuilt_cpp": 96.45826070142863,
+  "cold_native_vs_prebuilt_cpp": 72.56226669955448,
+  "cold_auto_vs_hand": 0.013427516022912273,
+  "routes": {
+    "reference": {
+      "modular_vectors": [
+        {
+          "state_offset": 0,
+          "input_offset": 0,
+          "width": 32,
+          "controls": [
+            32,
+            33
+          ],
+          "operations": [
+            "add",
+            "sub",
+            "hold",
+            "hold"
+          ]
+        }
+      ],
+      "orbit_shards": [
+        [
+          32
+        ]
+      ],
+      "native_modular": false,
+      "native_estimated_units": 640,
+      "native_fallback": null
+    },
+    "native": {
+      "modular_vectors": [
+        {
+          "state_offset": 0,
+          "input_offset": 0,
+          "width": 32,
+          "controls": [
+            32,
+            33
+          ],
+          "operations": [
+            "add",
+            "sub",
+            "hold",
+            "hold"
+          ]
+        }
+      ],
+      "orbit_shards": [
+        [
+          32
+        ]
+      ],
+      "native_modular": true,
+      "native_estimated_units": 640,
+      "native_fallback": null
+    },
+    "auto": {
+      "modular_vectors": [
+        {
+          "state_offset": 0,
+          "input_offset": 0,
+          "width": 32,
+          "controls": [
+            32,
+            33
+          ],
+          "operations": [
+            "add",
+            "sub",
+            "hold",
+            "hold"
+          ]
+        }
+      ],
+      "orbit_shards": [
+        [
+          32
+        ]
+      ],
+      "native_modular": true,
+      "native_estimated_units": 640,
+      "native_fallback": null
+    }
+  },
+  "scope": "fresh CLI, independent C++ sequential and closed form, not whole app; file input/output included only for Glyph"
+}

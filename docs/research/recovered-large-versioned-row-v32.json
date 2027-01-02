@@ -1,0 +1,1384 @@
+{
+  "source_prepare_ms": 1018.1804019994161,
+  "source_full_rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 9782.384378000643
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 13594.74686700014
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 15733.355091000703
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "7ddaac222cd08b034b66fe6327bfc6e945b1aa669fac6ddc64fdba6b6a502360",
+    "reference_sha256": "951c01ad6e660cccfe1401dac0575c762d81290291c32cfb189e0ebc2400ee1b",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "variants": {
+    "ice40-bram-versioned-row": {
+      "fabric": "ice40-bram-versioned-row",
+      "stats": {
+        "num_wires": 2341,
+        "num_wire_bits": 73496,
+        "num_pub_wires": 2341,
+        "num_pub_wire_bits": 73496,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 83,
+        "num_cells_by_type": {
+          "$scopeinfo": 2,
+          "SB_CARRY": 5,
+          "SB_DFFE": 16,
+          "SB_DFFESR": 4,
+          "SB_LUT4": 55,
+          "SB_RAM40_4K": 1
+        }
+      },
+      "mapping_ms": 8419.814380999014,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 13859.052214000258
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 19562.839542000802
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 25076.53869400019
+          }
+        ],
+        "initial_data": "equal-data",
+        "rtl_sha256": "4d7170b4de5a71657400fed7767f56f0376ce15b258c1f822f8032182b5dc5d1",
+        "reference_sha256": "59cec2a8aec4a7ba6dacfe9c92835947541993d583366bc6ffeb3ac60ee5a54f",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "physical_slot_collision_free": true,
+        "source_logical_collision_possible": true,
+        "physical_row_collision_free": true,
+        "cases": [
+          {
+            "case": "base_witness",
+            "proved": true,
+            "elapsed_ms": 765.8836230002635
+          },
+          {
+            "case": "base",
+            "proved": true,
+            "elapsed_ms": 8035.017121001147
+          },
+          {
+            "case": "induction",
+            "proved": true,
+            "elapsed_ms": 12276.57513899976
+          },
+          {
+            "case": "physical_slot_collision_reset",
+            "proved": true,
+            "elapsed_ms": 590.4230260002805
+          },
+          {
+            "case": "physical_slot_collision_qualified",
+            "proved": true,
+            "elapsed_ms": 728.0852009989758
+          },
+          {
+            "case": "physical_row_collision_reset",
+            "proved": true,
+            "elapsed_ms": 548.3349919995817
+          },
+          {
+            "case": "physical_row_collision_qualified",
+            "proved": true,
+            "elapsed_ms": 800.3031439984625
+          }
+        ],
+        "preparation_ms": 13156.720246999612,
+        "proof_miter_sha256": "345db2b076e4ec01ea047d5bc8c89d613225b4e49afd400907fa620ba9466f95",
+        "instrumented_model_sha256": "9385d2b4612b2c053b062278cb3b7703c1ac31e19cf24f2777f966cac1247dd5",
+        "reference_sha256": "a31a626dfa0bf1a739ff03c79b83a75e77505ef1cebd3e4b82e32daf97a409c7",
+        "relation": {
+          "mode": "actual_bram_mode1_versioned_storage_relation_v1",
+          "bank": "u.mem_words.0.0",
+          "depth": 32,
+          "width": 8,
+          "locations": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              14
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              14
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              14,
+              8
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              14,
+              6
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              14
+            ],
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              8
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              16,
+              12
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              16,
+              6
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              8
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              17,
+              12
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              17,
+              10
+            ],
+            [
+              17,
+              6
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              8
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              10
+            ],
+            [
+              18,
+              6
+            ],
+            [
+              18,
+              14
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              19,
+              10
+            ],
+            [
+              19,
+              6
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              8
+            ],
+            [
+              20,
+              4
+            ],
+            [
+              20,
+              12
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              6
+            ],
+            [
+              20,
+              14
+            ],
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              8
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              21,
+              12
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              21,
+              10
+            ],
+            [
+              21,
+              6
+            ],
+            [
+              21,
+              14
+            ],
+            [
+              22,
+              0
+            ],
+            [
+              22,
+              8
+            ],
+            [
+              22,
+              4
+            ],
+            [
+              22,
+              12
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              22,
+              10
+            ],
+            [
+              22,
+              6
+            ],
+            [
+              22,
+              14
+            ],
+            [
+              23,
+              0
+            ],
+            [
+              23,
+              8
+            ],
+            [
+              23,
+              4
+            ],
+            [
+              23,
+              12
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              23,
+              10
+            ],
+            [
+              23,
+              6
+            ],
+            [
+              23,
+              14
+            ],
+            [
+              24,
+              0
+            ],
+            [
+              24,
+              8
+            ],
+            [
+              24,
+              4
+            ],
+            [
+              24,
+              12
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              24,
+              10
+            ],
+            [
+              24,
+              6
+            ],
+            [
+              24,
+              14
+            ],
+            [
+              25,
+              0
+            ],
+            [
+              25,
+              8
+            ],
+            [
+              25,
+              4
+            ],
+            [
+              25,
+              12
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              25,
+              10
+            ],
+            [
+              25,
+              6
+            ],
+            [
+              25,
+              14
+            ],
+            [
+              26,
+              0
+            ],
+            [
+              26,
+              8
+            ],
+            [
+              26,
+              4
+            ],
+            [
+              26,
+              12
+            ],
+            [
+              26,
+              2
+            ],
+            [
+              26,
+              10
+            ],
+            [
+              26,
+              6
+            ],
+            [
+              26,
+              14
+            ],
+            [
+              27,
+              0
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              27,
+              4
+            ],
+            [
+              27,
+              12
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              27,
+              10
+            ],
+            [
+              27,
+              6
+            ],
+            [
+              27,
+              14
+            ],
+            [
+              28,
+              0
+            ],
+            [
+              28,
+              8
+            ],
+            [
+              28,
+              4
+            ],
+            [
+              28,
+              12
+            ],
+            [
+              28,
+              2
+            ],
+            [
+              28,
+              10
+            ],
+            [
+              28,
+              6
+            ],
+            [
+              28,
+              14
+            ],
+            [
+              29,
+              0
+            ],
+            [
+              29,
+              8
+            ],
+            [
+              29,
+              4
+            ],
+            [
+              29,
+              12
+            ],
+            [
+              29,
+              2
+            ],
+            [
+              29,
+              10
+            ],
+            [
+              29,
+              6
+            ],
+            [
+              29,
+              14
+            ],
+            [
+              30,
+              0
+            ],
+            [
+              30,
+              8
+            ],
+            [
+              30,
+              4
+            ],
+            [
+              30,
+              12
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              30,
+              6
+            ],
+            [
+              30,
+              14
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              31,
+              8
+            ],
+            [
+              31,
+              4
+            ],
+            [
+              31,
+              12
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              31,
+              10
+            ],
+            [
+              31,
+              6
+            ],
+            [
+              31,
+              14
+            ]
+          ],
+          "write_address_bits": [
+            "97",
+            "29",
+            "30",
+            "27",
+            "25",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "payload_lane_ports": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "same_source_clock": true,
+          "mapped_netlist_sha256": "ea3f934b9d62b989121f290a37f705c46e4eeca19cc7992d555e7f85372efa2a",
+          "logical_depth": 16,
+          "version_signal": "u.mem_version",
+          "slot_order": "logical_index*2+version",
+          "actual_slot_address_bit": "97"
+        },
+        "primitive_library": {
+          "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+          "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+          "allowed_primitives": [
+            "SB_LUT4",
+            "SB_CARRY",
+            "SB_DFF",
+            "SB_DFFE",
+            "SB_DFFSR",
+            "SB_DFFSS",
+            "SB_DFFESR",
+            "SB_DFFESS"
+          ],
+          "initialization_abstraction": "only DFF power-up and BRAM initial block removed; arbitrary prior Boolean storage relation",
+          "block_model_sha256": "dc5ab894bceaf3aa77160401889a581e99e14f0f36e071f4c1373fd544a5b7f4",
+          "instrumented_block_model_sha256": "e370e08d4a2e44a7dd0ee43215ce11b99ee4da4fd97bef18bc978120a02ef1a2"
+        },
+        "scope": "functional actual block primitive model; complete internal relation and observed outputs; no silicon behavior or timing claim"
+      },
+      "lut4": 55,
+      "flip_flops": 20,
+      "carry": 5,
+      "bram": 1
+    },
+    "ice40": {
+      "fabric": "ice40",
+      "logic_cells": 284,
+      "stats": {
+        "num_wires": 2379,
+        "num_wire_bits": 73674,
+        "num_pub_wires": 2379,
+        "num_pub_wire_bits": 73674,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 286,
+        "num_cells_by_type": {
+          "$scopeinfo": 2,
+          "SB_CARRY": 2,
+          "SB_DFFE": 136,
+          "SB_DFFESR": 4,
+          "SB_LUT4": 142
+        }
+      },
+      "mapping_ms": 8250.463558000774,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 9692.048172000796
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 13594.73873999923
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 16035.991259001094
+          }
+        ],
+        "initial_data": "equal-data",
+        "rtl_sha256": "1663836a896a990305ba149fe4d3055f374c93b93830af8d8fde9c4382ef03f0",
+        "reference_sha256": "59cec2a8aec4a7ba6dacfe9c92835947541993d583366bc6ffeb3ac60ee5a54f",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 5421.3454500004445
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 9298.50444099975
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 14251.46358299935
+          }
+        ],
+        "initial_data": "equal-data",
+        "rtl_sha256": "9b2974f788d3f83e6974122a220bdfd5d0db7f2b3d570ba82550cfa989eab529",
+        "reference_sha256": "59cec2a8aec4a7ba6dacfe9c92835947541993d583366bc6ffeb3ac60ee5a54f",
+        "scope": "actual projected output equality and reconstructed full-state relation after qualified reset; no timing",
+        "relation": {
+          "mode": "actual_mapped_state_relation_v1",
+          "mapped_netlist_sha256": "c64081e0b9efc92ca44aaab0c404d8aa059d98fedbd76074189be34b406b9e9f",
+          "proof_instrumented_sha256": "ad47331014068f4f8134532e744c67008c5e3a293cf28387fa1f147d6d19d9af",
+          "witness_wires": {
+            "u.compact_root": {
+              "width": 4,
+              "driver_checked": true
+            },
+            "u.mem_words[0]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[1]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[2]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[3]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[4]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[5]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[6]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[7]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[8]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[9]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[10]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[11]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[12]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[13]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[14]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_words[15]": {
+              "width": 8,
+              "driver_checked": true
+            },
+            "u.mem_read": {
+              "width": 8,
+              "driver_checked": true
+            }
+          },
+          "source_state_bits": 141,
+          "observed_bits": 8,
+          "all_witness_bits_driven": true,
+          "single_source_clock": true,
+          "relation": "actual compact code decoded from source certificate + actual memory words and read register"
+        },
+        "primitive_library": {
+          "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+          "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+          "allowed_primitives": [
+            "SB_LUT4",
+            "SB_CARRY",
+            "SB_DFF",
+            "SB_DFFE",
+            "SB_DFFSR",
+            "SB_DFFSS",
+            "SB_DFFESR",
+            "SB_DFFESS"
+          ],
+          "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary"
+        }
+      },
+      "source_width": 141,
+      "observed_width": 8,
+      "lut4": 142,
+      "flip_flops": 140,
+      "carry": 2
+    }
+  },
+  "scope": "same observed interface, actual functional technology cell model; no placement/routing/clock or silicon claim"
+}

@@ -1,0 +1,53 @@
+{
+  "verified_fifo": {
+    "old_ms": [
+      180.6197189998784,
+      155.69545699963783,
+      152.27893500014034
+    ],
+    "new_ms": [
+      35.29246600010083,
+      34.71174799960863,
+      30.988684000476496
+    ],
+    "old_median_ms": 155.69545699963783,
+    "new_median_ms": 34.71174799960863,
+    "old_certificate_bytes": 187928,
+    "new_certificate_bytes": 175376,
+    "rtl_and_memory_witness_identical": true
+  },
+  "verified_large_row_store": {
+    "old_ms": [
+      1147.4245599993083,
+      1040.0731280005857,
+      1508.8917410002978
+    ],
+    "new_ms": [
+      54.336354000042775,
+      56.51845000011235,
+      150.82320100009383
+    ],
+    "old_median_ms": 1147.4245599993083,
+    "new_median_ms": 56.51845000011235,
+    "old_certificate_bytes": 309724,
+    "new_certificate_bytes": 253113,
+    "rtl_and_memory_witness_identical": true
+  },
+  "verified_multi_bank": {
+    "old_ms": [
+      9958.079914000336,
+      8264.909372999682,
+      7862.051467999663
+    ],
+    "new_ms": [
+      1065.332873999978,
+      1040.5879779991665,
+      1175.8792869995887
+    ],
+    "old_median_ms": 8264.909372999682,
+    "new_median_ms": 1065.332873999978,
+    "old_certificate_bytes": 75428,
+    "new_certificate_bytes": 54147,
+    "rtl_and_memory_witness_identical": true
+  }
+}

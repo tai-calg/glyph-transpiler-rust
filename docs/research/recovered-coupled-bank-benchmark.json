@@ -1,0 +1,89 @@
+{
+  "exact": true,
+  "workload": "two 100M-step scenarios, 8\u00d763-bit affine lanes sharing one controller; 30 observation families",
+  "cpp_compile_ms": 1076.8551369992565,
+  "glyph_prepare_ms": 62.38916399979644,
+  "raw_ms": {
+    "cpp_tick": [
+      8142.740317999596,
+      7775.49128300052,
+      6765.06675499968
+    ],
+    "cpp_hand": [
+      3.3591269993848982,
+      10.365610999542696,
+      6.636609999986831
+    ],
+    "glyph_session": [
+      52.90470399995684,
+      37.70847400028288,
+      41.737722999641846
+    ],
+    "glyph_cli": [
+      550.6707260001349,
+      430.8604589996321,
+      454.9442409997937
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 7775.49128300052,
+    "cpp_hand": 6.636609999986831,
+    "glyph_session": 41.737722999641846,
+    "glyph_cli": 454.9442409997937
+  },
+  "speedup_vs_tick": {
+    "glyph_session": 186.29409378818394,
+    "glyph_cli": 17.091086296450218
+  },
+  "speedup_vs_hand": 0.15900747628335596,
+  "diagnostic": [
+    [
+      {
+        "segments": 1,
+        "controller_orbits": 1,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "verified_absence_rows": 16
+      },
+      {
+        "segments": 3,
+        "controller_orbits": 3,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "verified_absence_rows": 48
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "controller_orbits": 1,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "verified_absence_rows": 16
+      },
+      {
+        "segments": 3,
+        "controller_orbits": 3,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "verified_absence_rows": 48
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "controller_orbits": 1,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "verified_absence_rows": 16
+      },
+      {
+        "segments": 3,
+        "controller_orbits": 3,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "verified_absence_rows": 48
+      }
+    ]
+  ]
+}

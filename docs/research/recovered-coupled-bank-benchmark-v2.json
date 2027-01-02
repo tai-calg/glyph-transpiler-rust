@@ -1,0 +1,95 @@
+{
+  "exact": true,
+  "workload": "two 100M-step scenarios, 8\u00d763-bit affine lanes sharing one controller; 30 observation families",
+  "cpp_compile_ms": 1318.9000310003394,
+  "glyph_prepare_ms": 50.142705000325805,
+  "raw_ms": {
+    "cpp_tick": [
+      8502.662560000317,
+      8048.507064999285,
+      9082.21516499998
+    ],
+    "cpp_hand": [
+      13.896943999498035,
+      16.324217999681423,
+      5.983113000183948
+    ],
+    "glyph_session": [
+      40.57704700062459,
+      39.723103000142146,
+      18.497046999982558
+    ],
+    "glyph_cli": [
+      643.3146609997493,
+      530.713788999492,
+      459.10776399978204
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 8502.662560000317,
+    "cpp_hand": 13.896943999498035,
+    "glyph_session": 39.723103000142146,
+    "glyph_cli": 530.713788999492
+  },
+  "speedup_vs_tick": {
+    "glyph_session": 214.0482972835705,
+    "glyph_cli": 16.021182671793095
+  },
+  "speedup_vs_hand": 0.3498453783796373,
+  "diagnostic": [
+    [
+      {
+        "segments": 1,
+        "controller_orbits": 1,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "shared_power_keys": 2,
+        "verified_absence_rows": 16
+      },
+      {
+        "segments": 3,
+        "controller_orbits": 3,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "shared_power_keys": 2,
+        "verified_absence_rows": 48
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "controller_orbits": 1,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "shared_power_keys": 2,
+        "verified_absence_rows": 16
+      },
+      {
+        "segments": 3,
+        "controller_orbits": 3,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "shared_power_keys": 2,
+        "verified_absence_rows": 48
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "controller_orbits": 1,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "shared_power_keys": 2,
+        "verified_absence_rows": 16
+      },
+      {
+        "segments": 3,
+        "controller_orbits": 3,
+        "data_children": 8,
+        "shared_compiled_data_plans": 1,
+        "shared_power_keys": 2,
+        "verified_absence_rows": 48
+      }
+    ]
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "fabric": "ice40-bram-replicated-row",
+  "stats": {
+    "num_wires": 586,
+    "num_wire_bits": 13136,
+    "num_pub_wires": 586,
+    "num_pub_wire_bits": 13136,
+    "num_ports": 4,
+    "num_port_bits": 31,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 13,
+    "num_cells_by_type": {
+      "$scopeinfo": 2,
+      "SB_DFFESR": 2,
+      "SB_LUT4": 7,
+      "SB_RAM40_4K": 2
+    }
+  },
+  "mapping_ms": 1587.800741999672,
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 1031.837197000641
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 1059.6792830001505
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 1340.315849000035
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "7fc5c0d4736c6c10e148872064e6a886815a5a6511dcaad302d34efb98e48c5e",
+    "reference_sha256": "241270227b413478ff4d1a87e4e3df27310afa6bfdb516f4a665ac9fb841de6a",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "physical_slot_collision_free": true,
+    "physical_row_collision_free": true,
+    "replica_coherence_inductively_proved": true,
+    "relation": {
+      "mode": "actual_bram_replica_relation_v1",
+      "replicas": [
+        {
+          "bank_index": 0,
+          "read_port": 0,
+          "cell": "u.bank_0_words.1.0",
+          "depth": 4,
+          "width": 8,
+          "locations": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              14
+            ]
+          ],
+          "actual_write_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_read_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_write_address_bits": [
+            "43",
+            "44",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "bank_index": 0,
+          "read_port": 1,
+          "cell": "u.bank_0_words.0.0",
+          "depth": 4,
+          "width": 8,
+          "locations": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              14
+            ]
+          ],
+          "actual_write_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_read_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_write_address_bits": [
+            "43",
+            "44",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "mapped_netlist_sha256": "ac7d8b90a40b51b0a0bd34f7e1b6ca71e53eaa68b1642d8b3bb33c46a082fbbb",
+      "same_source_clock": true,
+      "initial_data_scope": "equal logical source data and all physical replicas coherent at synchronization; actual coherence proved inductively"
+    },
+    "cases": [
+      {
+        "case": "base_witness",
+        "proved": true,
+        "elapsed_ms": 110.73091499929433
+      },
+      {
+        "case": "arbitrary_incoherent_prior_witness",
+        "proved": true,
+        "elapsed_ms": 125.96744099937496
+      },
+      {
+        "case": "base",
+        "proved": true,
+        "elapsed_ms": 385.4661789991951
+      },
+      {
+        "case": "induction",
+        "proved": true,
+        "elapsed_ms": 452.4106799999572
+      },
+      {
+        "case": "collision_reset",
+        "proved": true,
+        "elapsed_ms": 237.21477599974605
+      },
+      {
+        "case": "collision_qualified",
+        "proved": true,
+        "elapsed_ms": 253.71397100025206
+      },
+      {
+        "case": "row_collision_reset",
+        "proved": true,
+        "elapsed_ms": 206.0969379999733
+      },
+      {
+        "case": "row_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 126.37221300064994
+      }
+    ],
+    "preparation_ms": 3374.4916840005317,
+    "proof_miter_sha256": "51f93a87d998f8f08591c95c0e09d104b48573b6dcc956c1483d38151ccf715b",
+    "instrumented_model_sha256": "acc5aef083efa439295e478ef2aae0aca9493fb25c409ddd0bf70bd9f4776958",
+    "reference_sha256": "2e166c77c00132fd08f2ca97daaef9f389d13c68eb6e50ca7ff7ffcabbd55b91",
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary",
+      "block_model_sha256": "dc5ab894bceaf3aa77160401889a581e99e14f0f36e071f4c1373fd544a5b7f4",
+      "instrumented_block_models_sha256": [
+        "93fcdde70069e9db362cb8e57ed9702e642ad60718e05d1d6a42ac7b070f67c7",
+        "bcc99c2ef11d36ca617a23e309f9212cb30ab6e1c9e727a339758f243e64b590"
+      ]
+    },
+    "scope": "actual functional model and complete source state/coherent replicas after qualified equal logical data reset; no physical timing claim"
+  },
+  "lut4": 7,
+  "flip_flops": 2,
+  "carry": 0,
+  "bram": 2,
+  "source_width": 51,
+  "observed_width": 16
+}

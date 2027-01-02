@@ -1,0 +1,622 @@
+{
+  "exact": true,
+  "source_prepare_ms": 50.61697200017079,
+  "cpp_compile_ms": 1739.6339290000924,
+  "results": [
+    {
+      "ticks": 120000,
+      "events": 15000,
+      "cpp_tick_ms": 6.92896100008511,
+      "cold": {
+        "periodic": {
+          "wall_ms": 2396.9182060000094,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 2252.15,
+            "native_ms": 1429.2,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": true
+          }
+        },
+        "native": {
+          "wall_ms": 1131.6066889999092,
+          "executor": "native-tick",
+          "build_ms": 1025.449338000044,
+          "estimate": {
+            "periodic_ms": 2252.15,
+            "native_ms": 1429.2,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": true
+          }
+        },
+        "auto": {
+          "wall_ms": 984.9457790000997,
+          "executor": "native-tick",
+          "build_ms": 911.2661970000318,
+          "estimate": {
+            "periodic_ms": 2252.15,
+            "native_ms": 1429.2,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": true
+          }
+        }
+      },
+      "warm": {
+        "periodic": [
+          {
+            "wall_ms": 2059.13710599998,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 2252.15,
+              "native_ms": 1429.2,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 2161.791085999994,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 2252.15,
+              "native_ms": 1429.2,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ],
+        "native": [
+          {
+            "wall_ms": 1109.1537320000953,
+            "executor": "native-tick",
+            "build_ms": 1041.741581999986,
+            "estimate": {
+              "periodic_ms": 2252.15,
+              "native_ms": 1429.2,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 65.63769800004593,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 2252.15,
+              "native_ms": 129.2,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ],
+        "auto": [
+          {
+            "wall_ms": 1140.5307380000522,
+            "executor": "native-tick",
+            "build_ms": 1049.5293970000148,
+            "estimate": {
+              "periodic_ms": 2252.15,
+              "native_ms": 1429.2,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 66.84276999999383,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 2252.15,
+              "native_ms": 129.2,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ticks": 150000,
+      "events": 20,
+      "cpp_tick_ms": 3.3297519998995995,
+      "cold": {
+        "periodic": {
+          "wall_ms": 8.111969000083263,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 5.15,
+            "native_ms": 1310.41,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        },
+        "native": {
+          "wall_ms": 931.4531069999248,
+          "executor": "native-tick",
+          "build_ms": 927.5625769998896,
+          "estimate": {
+            "periodic_ms": 5.15,
+            "native_ms": 1310.41,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        },
+        "auto": {
+          "wall_ms": 7.055782999941584,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 5.15,
+            "native_ms": 1310.41,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        }
+      },
+      "warm": {
+        "periodic": [
+          {
+            "wall_ms": 4.160837999961586,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 5.15,
+              "native_ms": 1310.41,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 2.5683019998723466,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 5.15,
+              "native_ms": 1310.41,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ],
+        "native": [
+          {
+            "wall_ms": 3.556715999820881,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 5.15,
+              "native_ms": 10.41,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 3.924830999949336,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 5.15,
+              "native_ms": 10.41,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ],
+        "auto": [
+          {
+            "wall_ms": 6.098277000091912,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 5.15,
+              "native_ms": 10.41,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 3.1312119999711285,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 5.15,
+              "native_ms": 10.41,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ticks": 200000,
+      "events": 400,
+      "cpp_tick_ms": 4.860786000108419,
+      "cold": {
+        "periodic": {
+          "wall_ms": 79.37965200017061,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 62.15,
+            "native_ms": 1315.2,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        },
+        "native": {
+          "wall_ms": 837.6329210000222,
+          "executor": "native-tick",
+          "build_ms": 831.769740000027,
+          "estimate": {
+            "periodic_ms": 62.15,
+            "native_ms": 1315.2,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        },
+        "auto": {
+          "wall_ms": 52.23484299995107,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 62.15,
+            "native_ms": 1315.2,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        }
+      },
+      "warm": {
+        "periodic": [
+          {
+            "wall_ms": 41.9603149998693,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 62.15,
+              "native_ms": 1315.2,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 48.72721200013075,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 62.15,
+              "native_ms": 1315.2,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ],
+        "native": [
+          {
+            "wall_ms": 9.001394000051732,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 62.15,
+              "native_ms": 15.2,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 6.557751000173084,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 62.15,
+              "native_ms": 15.2,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ],
+        "auto": [
+          {
+            "wall_ms": 8.935404000112612,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 62.15,
+              "native_ms": 15.2,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 9.677545999920767,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 62.15,
+              "native_ms": 15.2,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ticks": 1000000,
+      "events": 100,
+      "cpp_tick_ms": 8.42551400000957,
+      "cold": {
+        "periodic": {
+          "wall_ms": 20.213938999859238,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 17.15,
+            "native_ms": 1340.8,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        },
+        "native": {
+          "wall_ms": 881.817958000056,
+          "executor": "native-tick",
+          "build_ms": 873.3437910000248,
+          "estimate": {
+            "periodic_ms": 17.15,
+            "native_ms": 1340.8,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        },
+        "auto": {
+          "wall_ms": 18.948806000025797,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 17.15,
+            "native_ms": 1340.8,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": false
+          }
+        }
+      },
+      "warm": {
+        "periodic": [
+          {
+            "wall_ms": 16.402490000018588,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 17.15,
+              "native_ms": 1340.8,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 11.39539199994033,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 17.15,
+              "native_ms": 1340.8,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ],
+        "native": [
+          {
+            "wall_ms": 8.450851000134207,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 17.15,
+              "native_ms": 40.8,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 8.700760000010632,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 17.15,
+              "native_ms": 40.8,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ],
+        "auto": [
+          {
+            "wall_ms": 15.592831000049046,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 17.15,
+              "native_ms": 40.8,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          },
+          {
+            "wall_ms": 12.043152000160262,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 17.15,
+              "native_ms": 40.8,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ticks": 240000,
+      "events": 40000,
+      "cpp_tick_ms": 4.286527999965983,
+      "cold": {
+        "periodic": {
+          "wall_ms": 4748.1038040000385,
+          "executor": "periodic",
+          "build_ms": 0.0,
+          "estimate": {
+            "periodic_ms": 6002.15,
+            "native_ms": 1633.4,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": true
+          }
+        },
+        "native": {
+          "wall_ms": 1109.7111770000083,
+          "executor": "native-tick",
+          "build_ms": 915.6313480000335,
+          "estimate": {
+            "periodic_ms": 6002.15,
+            "native_ms": 1633.4,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": true
+          }
+        },
+        "auto": {
+          "wall_ms": 923.2101760001115,
+          "executor": "native-tick",
+          "build_ms": 743.1801650000125,
+          "estimate": {
+            "periodic_ms": 6002.15,
+            "native_ms": 1633.4,
+            "native_ready": false,
+            "native_budget": true,
+            "prefer_native": true
+          }
+        }
+      },
+      "warm": {
+        "periodic": [
+          {
+            "wall_ms": 5301.256933000104,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 6002.15,
+              "native_ms": 1633.4,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 4489.121886000021,
+            "executor": "periodic",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 6002.15,
+              "native_ms": 1633.4,
+              "native_ready": false,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ],
+        "native": [
+          {
+            "wall_ms": 160.23181900004602,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 6002.15,
+              "native_ms": 333.4,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 170.84174800015717,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 6002.15,
+              "native_ms": 333.4,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ],
+        "auto": [
+          {
+            "wall_ms": 164.81419599995206,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 6002.15,
+              "native_ms": 333.4,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          },
+          {
+            "wall_ms": 165.05881899979613,
+            "executor": "native-tick",
+            "build_ms": 0.0,
+            "estimate": {
+              "periodic_ms": 6002.15,
+              "native_ms": 333.4,
+              "native_ready": true,
+              "native_budget": true,
+              "prefer_native": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

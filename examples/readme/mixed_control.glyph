@@ -1,0 +1,28 @@
++TimerMode=Running|Done
+*Timer(mode:TimerMode,count:u32)
+*TimerInput(enable:B,reset:B)
+>timer_step(s:Timer,x:TimerInput):Timer
+  x.reset >> Timer(Running,0)
+  s.mode==Running&s.count>=1000000 >> Timer(Done,s.count)
+  s.mode==Running&x.enable&s.count<1000000 >> Timer(Running,s.count+1)
+  _ >> s
+
+*Register(b0:B,b1:B,b2:B,b3:B)
+*RegisterInput(enable:B)
+>register_step(s:Register,x:RegisterInput):Register
+  x.enable >> Register(s.b1,s.b2,s.b3,s.b0!=s.b1)
+  _ >> s
+
++Phase=Idle|Active|Held
+*Latch(phase:Phase,latched:B)
+*LatchInput(enable:B,clear:B)
+>latch_step(s:Latch,x:LatchInput):Latch
+  x.clear >> Latch(Idle,false)
+  s.phase==Idle&x.enable >> Latch(Active,true)
+  s.phase==Active >> Latch(Held,s.latched)
+  _ >> s
+
+*State(timer:Timer,reg:Register,latch:Latch)
+*Input(timer:TimerInput,reg:RegisterInput,latch:LatchInput)
+>step(s:State,x:Input):State
+  _ >> State(timer_step(s.timer,x.timer),register_step(s.reg,x.reg),latch_step(s.latch,x.latch))

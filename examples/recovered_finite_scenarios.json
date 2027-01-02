@@ -1,0 +1,36 @@
+{
+  "format": "glyph.verified-finite.scenarios.v1",
+  "scenarios": [
+    {
+      "name": "phase",
+      "ticks": 100000000,
+      "initial_state": {
+        "a0": false,
+        "b0": false,
+        "a1": false,
+        "b1": false
+      },
+      "initial_input": {
+        "en0": true,
+        "rst0": false,
+        "en1": false,
+        "rst1": false
+      },
+      "events": [],
+      "assertions": [
+        {
+          "name": "a0 eventual",
+          "kind": "eventually",
+          "field": "a0",
+          "value": true
+        },
+        {
+          "name": "a1 never",
+          "kind": "never",
+          "field": "a1",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

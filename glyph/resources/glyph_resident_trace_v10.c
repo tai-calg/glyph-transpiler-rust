@@ -1,0 +1,114 @@
+#include "glyph_resident_trace.h"
+#include <string.h>
+#define VALID 0x47525931u
+#define MAX_WORDS 524288u
+static inline uint16_t rd16(const uint8_t *p){
+#if defined(__BYTE_ORDER__) && __BYTE_ORDER__==__ORDER_LITTLE_ENDIAN__
+ uint16_t x;memcpy(&x,p,2);return x;
+#else
+ return (uint16_t)(p[0]|(uint16_t)p[1]<<8);
+#endif
+}
+static uint32_t rd32(const uint8_t *p){return (uint32_t)p[0]|(uint32_t)p[1]<<8|(uint32_t)p[2]<<16|(uint32_t)p[3]<<24;}
+static uint64_t rd64(const uint8_t *p){return rd32(p)|((uint64_t)rd32(p+4)<<32);}
+static unsigned pc(uint64_t v){unsigned k=0;while(v){v&=v-1;++k;}return k;}
+static unsigned tz(uint64_t v){unsigned k=0;if(!v)return 0;while(!(v&1)){v>>=1;++k;}return k;}
+static uint64_t maskw(unsigned n){return n==64?UINT64_MAX:(UINT64_C(1)<<n)-1;}
+static uint64_t extract(uint64_t x,uint64_t m,unsigned shift,unsigned contiguous){if(contiguous)return (x&m)>>shift;uint64_t y=0,bit=1;while(m){uint64_t b=m&-m;if(x&b)y|=bit;m^=b;bit<<=1;}return y;}
+static uint64_t deposit(uint64_t x,uint64_t m,unsigned shift,unsigned contiguous){if(contiguous)return (x<<shift)&m;uint64_t y=0;while(m){uint64_t b=m&-m;if(x&1)y|=b;x>>=1;m^=b;}return y;}
+static uint16_t at(const glyph_resident_group*g,unsigned level,unsigned z){return rd16(g->data+2*((size_t)level*g->rows+z));}
+static unsigned jump_small(const glyph_resident_group*g,unsigned s,unsigned base,unsigned n){unsigned k=0;while(n){if(n&1)s=at(g,k,base+s);n>>=1;++k;}return s;}
+static unsigned jump(const glyph_resident_group*g,unsigned s,unsigned base,uint32_t n){unsigned z=base+s;if(n==1)return at(g,0,z);unsigned mu=at(g,g->levels,z);if(n>=mu){n-=mu;n%=at(g,g->levels+1,z);s=at(g,g->levels+2,z);}return jump_small(g,s,base,n);}
+unsigned glyph_resident_abi(void){return GLYPH_RESIDENT_ABI;}
+size_t glyph_resident_context_size(void){return sizeof(glyph_resident_ctx);}
+int glyph_resident_init(glyph_resident_ctx *ctx,const void*blob,size_t bytes){
+ if(!ctx)return 1;ctx->magic=0;if(!blob||bytes<24)return 1;const uint8_t*p=blob;
+ if(memcmp(p,"GLYMOD01",8)==0){glyph_resident_ctx c;memset(&c,0,sizeof(c));if(glyph_mod_init(&c.modular,blob,bytes))return 1;c.magic=VALID;c.kind=3;c.sm=c.modular.sm;c.im=c.modular.im;c.sample_bytes=c.modular.sample_bytes;*ctx=c;return 0;}
+ if(memcmp(p,"GLYRAF01",8)==0){glyph_resident_ctx c;memset(&c,0,sizeof(c));if(glyph_affine_init(&c.affine,blob,bytes))return 1;c.magic=VALID;c.kind=2;c.sm=c.affine.sm;c.im=c.affine.im;c.sample_bytes=c.affine.sample_bytes;*ctx=c;return 0;}
+ if(memcmp(p,"GLYRES01",8)!=0)return 1;unsigned sw=p[8],iw=p[9],pulse=p[10],ng=p[11];
+ if(!sw||sw>64||!iw||iw>64||pulse>=sw||!ng||ng>64)return 1;
+ uint64_t sm=maskw(sw),im=maskw(iw),projection=rd64(p+12);uint32_t words=rd32(p+20);size_t off=24+(size_t)32*ng;
+ if((projection&~sm)||!(projection&(UINT64_C(1)<<pulse))||words>MAX_WORDS||bytes!=off+2*(size_t)words)return 1;
+ uint64_t cover=0;uint32_t pos=0;unsigned found=0;glyph_resident_ctx c;memset(&c,0,sizeof(c));c.all_contiguous=1;
+ for(unsigned i=0;i<ng;i++){
+  const uint8_t*d=p+24+32*i;glyph_resident_group*g=&c.group[i];g->sm=rd64(d);g->im=rd64(d+8);unsigned rowoff=rd32(d+16);g->rows=rd32(d+20);g->levels=rd32(d+24);unsigned flag=rd32(d+28);
+  if(!g->sm||(g->sm&~sm)||(g->im&~im)||(g->sm&cover)||rowoff!=pos)return 1;cover|=g->sm;
+  g->sb=pc(g->sm);g->ib=pc(g->im);if(g->sb>10||g->ib>8||g->sb+g->ib>12)return 1;
+  if(g->rows!=(1u<<(g->sb+g->ib))||g->levels!=g->sb+1)return 1;g->mask=(uint16_t)maskw(g->sb);
+  unsigned size=(g->levels+4)*g->rows;if(size>words-pos)return 1;g->data=p+off+2*(size_t)pos;pos+=size;
+  g->ss=tz(g->sm);g->is=tz(g->im);g->sc=(g->sm>>g->ss)==g->mask;g->ic=(g->im>>g->is)==maskw(g->ib);c.all_contiguous&=g->sc&&g->ic;
+  unsigned has=(g->sm>>pulse)&1;if(flag!=has)return 1;if(has){c.pulse_group=i;c.pulse_local=pc(g->sm&maskw(pulse));found++;}
+  unsigned ns=1u<<g->sb;
+  /* Validate every index before using it in dependent table lookups. */
+  for(unsigned z=0;z<g->rows;z++){
+   for(unsigned k=0;k<g->levels;k++)if(at(g,k,z)>=ns)return 1;
+   unsigned mu=at(g,g->levels,z),lam=at(g,g->levels+1,z),ent=at(g,g->levels+2,z),dist=at(g,g->levels+3,z);
+   if(mu>=ns||!lam||lam>ns||mu+lam>ns||ent>=ns||dist>ns||(!has&&dist))return 1;
+  }
+  /* Independent recurrence and repeat checks: non-minimal valid periods
+   * are harmless, but table, repeat, and first-pulse semantics must hold. */
+  for(unsigned z=0;z<g->rows;z++){
+   unsigned base=z&~g->mask,s=z&g->mask;
+   for(unsigned k=1;k<g->levels;k++)if(at(g,k,z)!=at(g,k-1,base+at(g,k-1,z)))return 1;
+   unsigned mu=at(g,g->levels,z),lam=at(g,g->levels+1,z),ent=at(g,g->levels+2,z);
+   if(jump_small(g,s,base,mu)!=ent||jump_small(g,ent,base,lam)!=ent)return 1;
+   if(has){unsigned y=at(g,0,z),d=at(g,g->levels+3,base+y),expect=(y>>c.pulse_local&1)?1:d?d+1:0;if(at(g,g->levels+3,z)!=expect)return 1;}
+  }
+ }
+ if(cover!=sm||pos!=words||found!=1)return 1;c.sm=sm;c.im=im;c.projection=projection;c.projection_shift=tz(projection);c.projection_contiguous=(projection>>c.projection_shift)==maskw(pc(projection));c.ng=ng;c.pulse=pulse;c.sample_bytes=iw<=8?1:iw<=16?2:iw<=32?4:8;c.magic=VALID;c.kind=1;*ctx=c;return 0;
+}
+static int valid(const glyph_resident_ctx*c,uint64_t s,const void*x,size_t n,glyph_resident_event*e,size_t cap,uint64_t*f,size_t*w){return c&&c->magic==VALID&&!(s&~c->sm)&&(!n||x)&&(!cap||e)&&f&&w&&n<=GLYPH_RESIDENT_MAX_TICKS;}
+static unsigned local_s(const glyph_resident_group*g,uint64_t s){return (unsigned)extract(s,g->sm,g->ss,g->sc);}
+static unsigned local_u(const glyph_resident_group*g,uint64_t u){return (unsigned)extract(u,g->im,g->is,g->ic)<<g->sb;}
+static uint64_t advance(const glyph_resident_ctx*c,uint64_t s,uint64_t u,uint32_t len){uint64_t n=0;for(unsigned i=0;i<c->ng;i++){const glyph_resident_group*g=&c->group[i];unsigned y=jump(g,local_s(g,s),local_u(g,u),len);n|=deposit(y,g->sm,g->ss,g->sc);}return n;}
+static inline uint64_t contig_step(const glyph_resident_group*g,uint64_t s,uint64_t u){
+ unsigned z=(unsigned)((s&g->sm)>>g->ss)|((unsigned)((u&g->im)>>g->is)<<g->sb);
+ return (uint64_t)rd16(g->data+2*(size_t)z)<<g->ss;
+}
+static inline uint64_t step1_two(const glyph_resident_ctx*c,uint64_t s,uint64_t u){return contig_step(&c->group[0],s,u)|contig_step(&c->group[1],s,u);}
+static inline uint64_t step1_general(const glyph_resident_ctx*c,uint64_t s,uint64_t u){uint64_t n=0;
+ if(c->all_contiguous){for(unsigned i=0;i<c->ng;i++)n|=contig_step(&c->group[i],s,u);}
+ else for(unsigned i=0;i<c->ng;i++){const glyph_resident_group*g=&c->group[i];n|=deposit(at(g,0,local_s(g,s)+local_u(g,u)),g->sm,g->ss,g->sc);}return n;
+}
+static inline uint64_t step1(const glyph_resident_ctx*c,uint64_t s,uint64_t u){return c->all_contiguous&&c->ng==2?step1_two(c,s,u):step1_general(c,s,u);}
+static int emit(const glyph_resident_ctx*c,uint64_t s,uint32_t t,glyph_resident_event*e,size_t cap,size_t*got){if(*got==cap)return 2;e[*got]=(glyph_resident_event){t,extract(s,c->projection,c->projection_shift,c->projection_contiguous)};++*got;return 0;}
+static int span(const glyph_resident_ctx*c,uint64_t*s,uint64_t u,uint32_t len,uint32_t tick,glyph_resident_event*e,size_t cap,size_t*got){
+ if(len==1){*s=step1(c,*s,u);return (*s>>c->pulse&1)?emit(c,*s,tick,e,cap,got):0;}
+ const glyph_resident_group*g=&c->group[c->pulse_group];unsigned base=local_u(g,u);uint32_t used=0;
+ while(used<len){uint32_t d=at(g,g->levels+3,base+local_s(g,*s));if(!d||d>len-used){*s=advance(c,*s,u,len-used);return 0;}
+  *s=advance(c,*s,u,d);used+=d;int rc=emit(c,*s,tick+used-1,e,cap,got);if(rc)return rc;}
+ return 0;
+}
+static uint64_t sample(const glyph_resident_ctx*c,const void*v,size_t i){const uint8_t*p=(const uint8_t*)v+i*c->sample_bytes;switch(c->sample_bytes){case 1:return *p;case 2:{uint16_t x;memcpy(&x,p,2);return x;}case 4:{uint32_t x;memcpy(&x,p,4);return x;}default:{uint64_t x;memcpy(&x,p,8);return x;}}}
+/* Dispatch native sample width once; dense path avoids equal-run probes
+ * per tick and specializes contiguous two-shard state updates. */
+#define RAW(W,T) \
+static inline T load##W(const uint8_t*x,size_t i){T v;memcpy(&v,x+i*sizeof(T),sizeof(T));return v;} \
+static size_t end##W(const uint8_t*x,size_t n,size_t i,T u){ \
+ ++i;if(sizeof(T)<8){const size_t lanes=8/sizeof(T);uint64_t pat=(UINT64_MAX/(uint64_t)(T)~(T)0)*(uint64_t)u; \
+ while(n-i>=lanes){uint64_t v;memcpy(&v,x+i*sizeof(T),8);if(v!=pat)break;i+=lanes;}} \
+ while(i<n&&load##W(x,i)==u)++i;return i;} \
+static int raw##W(const glyph_resident_ctx*c,uint64_t s,const uint8_t*x,size_t n,glyph_resident_event*e,size_t cap,uint64_t*f,size_t*w){size_t got=0,i=0; \
+ while(i<n){size_t m=n-i<64?n-i:64,changes=0;for(size_t j=1;j<m;j++)changes+=load##W(x,i+j)!=load##W(x,i+j-1); \
+  if(m<=16||changes*8>=m){size_t end=n-i<1024?n:i+1024; \
+   if(c->all_contiguous&&c->ng==2){for(;i<end;i++){uint64_t u=load##W(x,i);if(u&~c->im)return 1;s=step1_two(c,s,u);if(s>>c->pulse&1){int rc=emit(c,s,(uint32_t)i,e,cap,&got);if(rc)return rc;}}} \
+   else {for(;i<end;i++){uint64_t u=load##W(x,i);if(u&~c->im)return 1;s=step1_general(c,s,u);if(s>>c->pulse&1){int rc=emit(c,s,(uint32_t)i,e,cap,&got);if(rc)return rc;}}} \
+  }else{T u=load##W(x,i);if((uint64_t)u&~c->im)return 1;size_t end=end##W(x,n,i,u);int rc=span(c,&s,u,(uint32_t)(end-i),(uint32_t)i,e,cap,&got);if(rc)return rc;i=end;} \
+ }*f=s;*w=got;return 0;}
+RAW(8,uint8_t)
+RAW(16,uint16_t)
+RAW(32,uint32_t)
+RAW(64,uint64_t)
+int glyph_resident_samples(const glyph_resident_ctx*c,uint64_t s,const void*x,size_t n,glyph_resident_event*e,size_t cap,uint64_t*f,size_t*w){if(!valid(c,s,x,n,e,cap,f,w))return 1;if(c->kind==3)return glyph_mod_samples(&c->modular,s,x,n,e,cap,f,w);if(c->kind==2)return glyph_affine_samples(&c->affine,s,x,n,e,cap,f,w);
+ switch(c->sample_bytes){case 1:return raw8(c,s,x,n,e,cap,f,w);case 2:return raw16(c,s,x,n,e,cap,f,w);case 4:return raw32(c,s,x,n,e,cap,f,w);default:return raw64(c,s,x,n,e,cap,f,w);}}
+int glyph_resident_runs(const glyph_resident_ctx*c,uint64_t s,const glyph_resident_run*x,size_t n,glyph_resident_event*e,size_t cap,uint64_t*f,size_t*w){if(!valid(c,s,x,n,e,cap,f,w))return 1;if(c->kind==3)return glyph_mod_runs(&c->modular,s,x,n,e,cap,f,w);if(c->kind==2)return glyph_affine_runs(&c->affine,s,x,n,e,cap,f,w);size_t got=0;uint32_t tick=0;
+ for(size_t i=0;i<n;i++){uint32_t len=x[i].ticks;uint64_t u=x[i].input;if(!len||len>GLYPH_RESIDENT_MAX_TICKS-tick||(u&~c->im))return 1;int rc=span(c,&s,u,len,tick,e,cap,&got);if(rc)return rc;tick+=len;}*f=s;*w=got;return 0;}
+int glyph_resident_periodic(const glyph_resident_ctx*c,uint64_t s,const void*x,size_t len,uint32_t reps,uint32_t tail,glyph_resident_event*e,size_t cap,uint64_t*f,size_t*w){
+ if(!valid(c,s,x,len,e,cap,f,w))return 1;if(c->kind==3)return glyph_mod_periodic(&c->modular,s,x,len,reps,tail,e,cap,f,w);if(c->kind==2)return glyph_affine_periodic(&c->affine,s,x,len,reps,tail,e,cap,f,w);if(!len){if(reps||tail)return 1;*f=s;*w=0;return 0;}if(tail>=len||(uint64_t)len*reps+tail>GLYPH_RESIDENT_MAX_TICKS)return 1;
+ for(size_t j=0;j<len;j++)if(sample(c,x,j)&~c->im)return 1;size_t got=0,anchor_event=0;uint32_t tick=0,i=0,anchor_rep=0,power=1;uint64_t anchor=s;int found=0;
+ while(i<reps){uint64_t next;size_t n;int rc=glyph_resident_samples(c,s,x,len,e?e+got:NULL,cap-got,&next,&n);if(rc)return rc;for(size_t j=0;j<n;j++)e[got+j].tick+=tick;got+=n;s=next;tick+=(uint32_t)len;++i;
+  if(!found){if(s==anchor){uint32_t cycle=i-anchor_rep,copies=(reps-i)/cycle,dt=(uint32_t)len*cycle;size_t events=got-anchor_event;if(events&&copies>(cap-got)/events)return 2;
+   if(events)for(uint32_t k=1;k<=copies;k++)for(size_t j=0;j<events;j++){glyph_resident_event v=e[anchor_event+j];v.tick+=k*dt;e[got++]=v;}i+=copies*cycle;tick+=copies*dt;found=1;
+  }else if(i-anchor_rep==power){anchor_rep=i;anchor_event=got;anchor=s;power=power<GLYPH_RESIDENT_MAX_TICKS/2?power*2:GLYPH_RESIDENT_MAX_TICKS;}}}
+ if(tail){uint64_t next;size_t n;int rc=glyph_resident_samples(c,s,x,tail,e?e+got:NULL,cap-got,&next,&n);if(rc)return rc;for(size_t j=0;j<n;j++)e[got+j].tick+=tick;got+=n;s=next;}*f=s;*w=got;return 0;
+}

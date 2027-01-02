@@ -1,0 +1,410 @@
+{
+  "exact": true,
+  "contract": "arbitrary initialization; after explicit source sync edge; every subsequent state and valid code",
+  "per_trial": [
+    {
+      "ticks": 1000000,
+      "clear": 3914,
+      "enable": 747792,
+      "completed_bytes": 91776,
+      "state_hash": 3943227521725418324
+    }
+  ],
+  "hardware": {
+    "area": {
+      "bits": null,
+      "encoding": "affinity-binary",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 31,
+      "raw_cells": 32,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 66,
+        "num_wire_bits": 417,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 32,
+        "num_cells_by_type": {
+          "$_AND_": 12,
+          "$_NOT_": 4,
+          "$_OR_": 2,
+          "$_SDFFE_PP0P_": 11,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 186.0284579997824,
+      "netlist_proved": true,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 85.99591300026077
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 108.10150500037707
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 101.8922620005469
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "5893b541826d12bc119cce7fbb609c786739b1d306b2e8f717014601d77b59bc",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 75.51390199932939
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 105.52311799983727
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 83.13075699970796
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "339568013590e100fce2b0001819947dcf47482e850fd33eeab9cc353a52966c",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      }
+    },
+    "depth": {
+      "bits": null,
+      "encoding": "bfs-binary",
+      "transition": "minimized",
+      "cells": 69,
+      "depth_proxy": 4,
+      "stats": {
+        "num_wires": 86,
+        "num_wire_bits": 176,
+        "num_pub_wires": 48,
+        "num_pub_wire_bits": 136,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 69,
+        "num_cells_by_type": {
+          "$_AND_": 33,
+          "$_DFF_P_": 10,
+          "$_NOT_": 10,
+          "$_OR_": 11,
+          "$_SDFFCE_PN0P_": 1,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 2,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 197.7344639999501,
+      "netlist_proved": true,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 72.05590600005962
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 85.31460300036997
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 172.56590299984964
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "8281e4f34e5af7fdd1b5e27f1b36f366e333b17308b2ab61594483d7b3c1b8dc",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 63.864310999633744
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 187.45960099931835
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 65.67659899974387
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "8d889f4d484a842d58dae6a4c9685d3213d88144ad950d4c6e1fee2f09488a35",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "register_bits": 12
+    },
+    "best_full": {
+      "strategy": "structural",
+      "cells": 42,
+      "depth_proxy": 7,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 157.2534220003945
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 292.8099139999176
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 124.4969180006592
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "ae7af26acc19b9937586852001bff0f125ba89fe6cbf6c97826cbc22d969ae85",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 122.44507700052054
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 81.92166099979659
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 154.83980499993777
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "5324c0939aacb4e795d456f23d14654b4aed122edcd87354905b297960c0ab69",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "register_bits": 17
+    },
+    "hand": {
+      "cells": 34,
+      "depth_proxy": 3,
+      "register_bits": 12,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 59.82957299966074
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 55.01782600003935
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 61.40015199980553
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "ff50ceba83b87c72d12ed64a97a8daca234d811b42e022662e3ef2a113e07387",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 54.575093000494235
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 113.27515399989352
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 115.75266300042131
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "242f69bf06fda7aaf3fb573cf313762896e328d9198e4dd93292d122fe32fc4e",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      }
+    }
+  },
+  "full_portfolio": [
+    {
+      "strategy": "structural",
+      "cells": 42,
+      "depth_proxy": 7,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 157.2534220003945
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 292.8099139999176
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 124.4969180006592
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "ae7af26acc19b9937586852001bff0f125ba89fe6cbf6c97826cbc22d969ae85",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 122.44507700052054
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 81.92166099979659
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 154.83980499993777
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "5324c0939aacb4e795d456f23d14654b4aed122edcd87354905b297960c0ab69",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      }
+    },
+    {
+      "strategy": "state-first",
+      "cells": 94,
+      "depth_proxy": 7
+    },
+    {
+      "strategy": "input-first",
+      "cells": 42,
+      "depth_proxy": 7
+    },
+    {
+      "strategy": "shared-support",
+      "cells": 92,
+      "depth_proxy": 7
+    },
+    {
+      "strategy": "term-frequency",
+      "cells": 92,
+      "depth_proxy": 7
+    },
+    {
+      "strategy": "input-reverse",
+      "cells": 92,
+      "depth_proxy": 7
+    },
+    {
+      "strategy": "state-reverse",
+      "cells": 94,
+      "depth_proxy": 7
+    }
+  ],
+  "simulation": {
+    "area": {
+      "build_ms": 13018.477084000551,
+      "raw_ms": [
+        241.94670699944254,
+        199.00171400058753,
+        230.47390100055054
+      ],
+      "median_ms": 230.47390100055054
+    },
+    "depth": {
+      "build_ms": 9565.284526999676,
+      "raw_ms": [
+        188.62204699962604,
+        160.39985600036744,
+        173.75613899912423
+      ],
+      "median_ms": 173.75613899912423
+    },
+    "best_full": {
+      "build_ms": 9825.913736000075,
+      "raw_ms": [
+        356.7070139997668,
+        273.7283150008807,
+        260.9817020002083
+      ],
+      "median_ms": 273.7283150008807
+    },
+    "hand": {
+      "build_ms": 12350.402092999502,
+      "raw_ms": [
+        112.46913500053779,
+        76.14181600001757,
+        191.7431209994902
+      ],
+      "median_ms": 112.46913500053779
+    }
+  },
+  "unit": "generic mapped cells/logic depth proxy, workstation Verilator wall time"
+}

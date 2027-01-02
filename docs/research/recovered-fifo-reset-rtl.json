@@ -1,0 +1,2130 @@
+{
+  "domain": "after a source-derived synchronizing input edge, assuming equal pre-edge noncontroller bits; equal full source-visible state and valid compact code preserved under all subsequent Boolean inputs",
+  "objective": "area",
+  "candidates_total": 54,
+  "synthesized": 54,
+  "winner": {
+    "bits": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "transition": "project-sync",
+    "cells": 139,
+    "depth_proxy": 8,
+    "stats": {
+      "num_wires": 167,
+      "num_wire_bits": 425,
+      "num_pub_wires": 123,
+      "num_pub_wire_bits": 381,
+      "num_ports": 4,
+      "num_port_bits": 61,
+      "num_memories": 0,
+      "num_memory_bits": 0,
+      "num_processes": 0,
+      "num_cells": 139,
+      "num_cells_by_type": {
+        "$_AND_": 16,
+        "$_DFFE_PP_": 40,
+        "$_MUX_": 56,
+        "$_NOT_": 10,
+        "$_OR_": 5,
+        "$_SDFFE_PP0P_": 5,
+        "$_XOR_": 6,
+        "$scopeinfo": 1
+      }
+    },
+    "synthesis_ms": 537.5804450000032,
+    "netlist_proved": true
+  },
+  "candidates": [
+    {
+      "bits": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 204,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 228,
+        "num_wire_bits": 486,
+        "num_pub_wires": 119,
+        "num_pub_wire_bits": 377,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 204,
+        "num_cells_by_type": {
+          "$_AND_": 49,
+          "$_DFFE_PP_": 44,
+          "$_DFF_P_": 1,
+          "$_MUX_": 41,
+          "$_NOT_": 17,
+          "$_OR_": 48,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 484.8287840000012,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 210,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 238,
+        "num_wire_bits": 496,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 210,
+        "num_cells_by_type": {
+          "$_AND_": 51,
+          "$_DFFE_PP_": 44,
+          "$_MUX_": 41,
+          "$_NOT_": 17,
+          "$_OR_": 51,
+          "$_SDFFCE_PP0P_": 1,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 404.8017269997217,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 174,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 202,
+        "num_wire_bits": 460,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 174,
+        "num_cells_by_type": {
+          "$_AND_": 25,
+          "$_DFFE_PP_": 43,
+          "$_DFF_P_": 1,
+          "$_MUX_": 58,
+          "$_NOT_": 15,
+          "$_OR_": 27,
+          "$_SDFFCE_PP0P_": 1,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 429.32345699955476,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 166,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 198,
+        "num_wire_bits": 456,
+        "num_pub_wires": 127,
+        "num_pub_wire_bits": 385,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 166,
+        "num_cells_by_type": {
+          "$_AND_": 23,
+          "$_DFFE_PP_": 43,
+          "$_MUX_": 57,
+          "$_NOT_": 16,
+          "$_OR_": 21,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 389.69115700001566,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 220,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 247,
+        "num_wire_bits": 505,
+        "num_pub_wires": 122,
+        "num_pub_wire_bits": 380,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 220,
+        "num_cells_by_type": {
+          "$_AND_": 62,
+          "$_DFFE_PP_": 43,
+          "$_DFF_P_": 1,
+          "$_MUX_": 36,
+          "$_NOT_": 17,
+          "$_OR_": 55,
+          "$_SDFFCE_PP0P_": 1,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 439.6294870002748,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 208,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 239,
+        "num_wire_bits": 497,
+        "num_pub_wires": 126,
+        "num_pub_wire_bits": 384,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 208,
+        "num_cells_by_type": {
+          "$_AND_": 50,
+          "$_DFFE_PP_": 43,
+          "$_MUX_": 41,
+          "$_NOT_": 18,
+          "$_OR_": 50,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 447.24519500005044,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 214,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 245,
+        "num_wire_bits": 503,
+        "num_pub_wires": 126,
+        "num_pub_wire_bits": 384,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 214,
+        "num_cells_by_type": {
+          "$_AND_": 63,
+          "$_DFFE_PP_": 42,
+          "$_DFF_P_": 1,
+          "$_MUX_": 42,
+          "$_NOT_": 17,
+          "$_OR_": 43,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 701.1867280002662,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "transition": "project",
+      "cells": 202,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 237,
+        "num_wire_bits": 495,
+        "num_pub_wires": 130,
+        "num_pub_wire_bits": 388,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 202,
+        "num_cells_by_type": {
+          "$_AND_": 57,
+          "$_DFFE_PP_": 42,
+          "$_MUX_": 42,
+          "$_NOT_": 18,
+          "$_OR_": 36,
+          "$_SDFFCE_PP0P_": 3,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 518.877509000049,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "transition": "project",
+      "cells": 209,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 236,
+        "num_wire_bits": 494,
+        "num_pub_wires": 122,
+        "num_pub_wire_bits": 380,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 209,
+        "num_cells_by_type": {
+          "$_AND_": 50,
+          "$_DFFE_PP_": 43,
+          "$_DFF_P_": 1,
+          "$_MUX_": 41,
+          "$_NOT_": 17,
+          "$_OR_": 52,
+          "$_SDFFCE_PP0P_": 1,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 545.597872000144,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "transition": "project",
+      "cells": 196,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 227,
+        "num_wire_bits": 485,
+        "num_pub_wires": 126,
+        "num_pub_wire_bits": 384,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 196,
+        "num_cells_by_type": {
+          "$_AND_": 43,
+          "$_DFFE_PP_": 43,
+          "$_MUX_": 41,
+          "$_NOT_": 16,
+          "$_OR_": 47,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 433.12929400008215,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "transition": "project",
+      "cells": 171,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 196,
+        "num_wire_bits": 454,
+        "num_pub_wires": 120,
+        "num_pub_wire_bits": 378,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 171,
+        "num_cells_by_type": {
+          "$_AND_": 26,
+          "$_DFFE_PP_": 43,
+          "$_DFF_P_": 1,
+          "$_MUX_": 57,
+          "$_NOT_": 14,
+          "$_OR_": 23,
+          "$_SDFFCE_PP0P_": 1,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 411.6636909998306,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "transition": "project",
+      "cells": 157,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 188,
+        "num_wire_bits": 446,
+        "num_pub_wires": 126,
+        "num_pub_wire_bits": 384,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 157,
+        "num_cells_by_type": {
+          "$_AND_": 20,
+          "$_DFFE_PP_": 43,
+          "$_MUX_": 56,
+          "$_NOT_": 12,
+          "$_OR_": 18,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 449.36159300004874,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "transition": "project",
+      "cells": 167,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 198,
+        "num_wire_bits": 456,
+        "num_pub_wires": 126,
+        "num_pub_wire_bits": 384,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 167,
+        "num_cells_by_type": {
+          "$_AND_": 23,
+          "$_DFFE_PP_": 42,
+          "$_DFF_P_": 1,
+          "$_MUX_": 57,
+          "$_NOT_": 16,
+          "$_OR_": 22,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 411.67602399991665,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "transition": "project",
+      "cells": 161,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 196,
+        "num_wire_bits": 454,
+        "num_pub_wires": 130,
+        "num_pub_wire_bits": 388,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 161,
+        "num_cells_by_type": {
+          "$_AND_": 18,
+          "$_DFFE_PP_": 42,
+          "$_MUX_": 57,
+          "$_NOT_": 16,
+          "$_OR_": 20,
+          "$_SDFFCE_PP0P_": 3,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 490.72152600001573,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "transition": "project",
+      "cells": 191,
+      "depth_proxy": 10,
+      "stats": {
+        "num_wires": 219,
+        "num_wire_bits": 477,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 191,
+        "num_cells_by_type": {
+          "$_AND_": 45,
+          "$_DFFE_PP_": 42,
+          "$_DFF_P_": 1,
+          "$_MUX_": 49,
+          "$_NOT_": 17,
+          "$_OR_": 31,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 349.4202550000409,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "transition": "project",
+      "cells": 165,
+      "depth_proxy": 10,
+      "stats": {
+        "num_wires": 199,
+        "num_wire_bits": 457,
+        "num_pub_wires": 129,
+        "num_pub_wire_bits": 387,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 165,
+        "num_cells_by_type": {
+          "$_AND_": 24,
+          "$_DFFE_PP_": 42,
+          "$_MUX_": 56,
+          "$_NOT_": 15,
+          "$_OR_": 21,
+          "$_SDFFCE_PP0P_": 3,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 301.3061579999885,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "transition": "project",
+      "cells": 156,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 184,
+        "num_wire_bits": 442,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 156,
+        "num_cells_by_type": {
+          "$_AND_": 20,
+          "$_DFFE_PP_": 42,
+          "$_DFF_P_": 1,
+          "$_MUX_": 56,
+          "$_NOT_": 13,
+          "$_OR_": 17,
+          "$_SDFFCE_PP0P_": 2,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 335.98353500019584,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "transition": "project",
+      "cells": 150,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 184,
+        "num_wire_bits": 442,
+        "num_pub_wires": 129,
+        "num_pub_wire_bits": 387,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 150,
+        "num_cells_by_type": {
+          "$_AND_": 16,
+          "$_DFFE_PP_": 42,
+          "$_MUX_": 56,
+          "$_NOT_": 12,
+          "$_OR_": 16,
+          "$_SDFFCE_PP0P_": 3,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 349.6426019996761,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 187,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 211,
+        "num_wire_bits": 469,
+        "num_pub_wires": 119,
+        "num_pub_wire_bits": 377,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 187,
+        "num_cells_by_type": {
+          "$_AND_": 45,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 41,
+          "$_NOT_": 12,
+          "$_OR_": 37,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 6,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 327.46465299987904,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 158,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 184,
+        "num_wire_bits": 442,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 158,
+        "num_cells_by_type": {
+          "$_AND_": 22,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 57,
+          "$_NOT_": 15,
+          "$_OR_": 13,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 426.8694389998018,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 192,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 218,
+        "num_wire_bits": 476,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 192,
+        "num_cells_by_type": {
+          "$_AND_": 45,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 41,
+          "$_NOT_": 17,
+          "$_OR_": 38,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 388.91764799973316,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 174,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 202,
+        "num_wire_bits": 460,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 174,
+        "num_cells_by_type": {
+          "$_AND_": 36,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 50,
+          "$_NOT_": 15,
+          "$_OR_": 23,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 450.19080300016867,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 196,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 220,
+        "num_wire_bits": 478,
+        "num_pub_wires": 119,
+        "num_pub_wire_bits": 377,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 196,
+        "num_cells_by_type": {
+          "$_AND_": 49,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 40,
+          "$_NOT_": 14,
+          "$_OR_": 42,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 495.91959999997925,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 164,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 190,
+        "num_wire_bits": 448,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 164,
+        "num_cells_by_type": {
+          "$_AND_": 26,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 56,
+          "$_NOT_": 14,
+          "$_OR_": 18,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 379.89479699990625,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 199,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 225,
+        "num_wire_bits": 483,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 199,
+        "num_cells_by_type": {
+          "$_AND_": 47,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 40,
+          "$_NOT_": 17,
+          "$_OR_": 45,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 588.6400040003537,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 201,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 229,
+        "num_wire_bits": 487,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 201,
+        "num_cells_by_type": {
+          "$_AND_": 63,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 32,
+          "$_NOT_": 15,
+          "$_OR_": 42,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 330.4286160000629,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 180,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 206,
+        "num_wire_bits": 464,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 180,
+        "num_cells_by_type": {
+          "$_AND_": 42,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 40,
+          "$_NOT_": 12,
+          "$_OR_": 34,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 6,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 350.35745499999393,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "transition": "project-sync",
+      "cells": 146,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 172,
+        "num_wire_bits": 430,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 146,
+        "num_cells_by_type": {
+          "$_AND_": 18,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 57,
+          "$_NOT_": 11,
+          "$_OR_": 8,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 6,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 312.12844400033646,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 191,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 219,
+        "num_wire_bits": 477,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 191,
+        "num_cells_by_type": {
+          "$_AND_": 52,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 33,
+          "$_NOT_": 13,
+          "$_OR_": 42,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 376.7248940002901,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "transition": "project-sync",
+      "cells": 180,
+      "depth_proxy": 10,
+      "stats": {
+        "num_wires": 208,
+        "num_wire_bits": 466,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 180,
+        "num_cells_by_type": {
+          "$_AND_": 47,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 44,
+          "$_NOT_": 14,
+          "$_OR_": 24,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 670.9874970001692,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 186,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 212,
+        "num_wire_bits": 470,
+        "num_pub_wires": 121,
+        "num_pub_wire_bits": 379,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 186,
+        "num_cells_by_type": {
+          "$_AND_": 43,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 41,
+          "$_NOT_": 14,
+          "$_OR_": 38,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 345.828617999814,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "transition": "project-sync",
+      "cells": 157,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 180,
+        "num_wire_bits": 438,
+        "num_pub_wires": 118,
+        "num_pub_wire_bits": 376,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 157,
+        "num_cells_by_type": {
+          "$_AND_": 25,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 57,
+          "$_NOT_": 11,
+          "$_OR_": 14,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 383.6208499997156,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "transition": "project-sync",
+      "cells": 196,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 224,
+        "num_wire_bits": 482,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 196,
+        "num_cells_by_type": {
+          "$_AND_": 54,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 33,
+          "$_NOT_": 13,
+          "$_OR_": 47,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 361.83619899975383,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "transition": "project-sync",
+      "cells": 162,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 187,
+        "num_wire_bits": 445,
+        "num_pub_wires": 120,
+        "num_pub_wire_bits": 378,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 162,
+        "num_cells_by_type": {
+          "$_AND_": 26,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 56,
+          "$_NOT_": 16,
+          "$_OR_": 15,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 493.1691199999477,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "transition": "project-sync",
+      "cells": 139,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 167,
+        "num_wire_bits": 425,
+        "num_pub_wires": 123,
+        "num_pub_wire_bits": 381,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 139,
+        "num_cells_by_type": {
+          "$_AND_": 16,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 56,
+          "$_NOT_": 10,
+          "$_OR_": 5,
+          "$_SDFFE_PP0P_": 5,
+          "$_XOR_": 6,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 537.5804450000032,
+      "netlist_proved": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "transition": "project-sync",
+      "cells": 139,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 164,
+        "num_wire_bits": 422,
+        "num_pub_wires": 120,
+        "num_pub_wire_bits": 378,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 139,
+        "num_cells_by_type": {
+          "$_AND_": 15,
+          "$_DFFE_PP_": 40,
+          "$_MUX_": 56,
+          "$_NOT_": 11,
+          "$_OR_": 6,
+          "$_SDFFE_PP0P_": 4,
+          "$_SDFF_PP1_": 1,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 507.25010399992243,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 192,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 214,
+        "num_wire_bits": 476,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 192,
+        "num_cells_by_type": {
+          "$_AND_": 56,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 46,
+          "$_NOT_": 14,
+          "$_OR_": 25,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 330.8033869998326,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 204,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 226,
+        "num_wire_bits": 488,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 204,
+        "num_cells_by_type": {
+          "$_AND_": 56,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 41,
+          "$_NOT_": 16,
+          "$_OR_": 41,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 673.340387999815,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 230,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 252,
+        "num_wire_bits": 514,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 230,
+        "num_cells_by_type": {
+          "$_AND_": 79,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 33,
+          "$_NOT_": 16,
+          "$_OR_": 51,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 573.1294769998385,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 170,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 192,
+        "num_wire_bits": 454,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 170,
+        "num_cells_by_type": {
+          "$_AND_": 34,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 58,
+          "$_NOT_": 14,
+          "$_OR_": 14,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 494.26825499995175,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 197,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 219,
+        "num_wire_bits": 481,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 197,
+        "num_cells_by_type": {
+          "$_AND_": 53,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 46,
+          "$_NOT_": 17,
+          "$_OR_": 31,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 329.67004500005714,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 184,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 206,
+        "num_wire_bits": 468,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 184,
+        "num_cells_by_type": {
+          "$_AND_": 37,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 58,
+          "$_NOT_": 18,
+          "$_OR_": 22,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 414.83303499990143,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 164,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 186,
+        "num_wire_bits": 448,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 164,
+        "num_cells_by_type": {
+          "$_AND_": 28,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 58,
+          "$_NOT_": 13,
+          "$_OR_": 14,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 434.1101869999875,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 244,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 266,
+        "num_wire_bits": 528,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 244,
+        "num_cells_by_type": {
+          "$_AND_": 86,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 28,
+          "$_NOT_": 18,
+          "$_OR_": 61,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 440.4719510002906,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 176,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 198,
+        "num_wire_bits": 460,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 176,
+        "num_cells_by_type": {
+          "$_AND_": 31,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 57,
+          "$_NOT_": 16,
+          "$_OR_": 21,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 355.65432800012786,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 203,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 225,
+        "num_wire_bits": 487,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 203,
+        "num_cells_by_type": {
+          "$_AND_": 54,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 40,
+          "$_NOT_": 14,
+          "$_OR_": 45,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 310.9292300000561,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "transition": "minimized",
+      "cells": 251,
+      "depth_proxy": 9,
+      "stats": {
+        "num_wires": 273,
+        "num_wire_bits": 535,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 251,
+        "num_cells_by_type": {
+          "$_AND_": 97,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 25,
+          "$_NOT_": 16,
+          "$_OR_": 63,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 333.1326320003427,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 182,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 204,
+        "num_wire_bits": 466,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 182,
+        "num_cells_by_type": {
+          "$_AND_": 37,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 57,
+          "$_NOT_": 17,
+          "$_OR_": 22,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 376.7282209996665,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "transition": "minimized",
+      "cells": 183,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 205,
+        "num_wire_bits": 467,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 183,
+        "num_cells_by_type": {
+          "$_AND_": 34,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 57,
+          "$_NOT_": 18,
+          "$_OR_": 25,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 380.61902399977043,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "transition": "minimized",
+      "cells": 206,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 228,
+        "num_wire_bits": 490,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 206,
+        "num_cells_by_type": {
+          "$_AND_": 51,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 41,
+          "$_NOT_": 16,
+          "$_OR_": 47,
+          "$_XOR_": 5,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 393.7345589997676,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "transition": "minimized",
+      "cells": 183,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 205,
+        "num_wire_bits": 467,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 183,
+        "num_cells_by_type": {
+          "$_AND_": 37,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 57,
+          "$_NOT_": 15,
+          "$_OR_": 24,
+          "$_XOR_": 4,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 415.6184779999421,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "transition": "minimized",
+      "cells": 200,
+      "depth_proxy": 7,
+      "stats": {
+        "num_wires": 222,
+        "num_wire_bits": 484,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 200,
+        "num_cells_by_type": {
+          "$_AND_": 43,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 58,
+          "$_NOT_": 18,
+          "$_OR_": 32,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 449.7446560003482,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "transition": "minimized",
+      "cells": 197,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 219,
+        "num_wire_bits": 481,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 197,
+        "num_cells_by_type": {
+          "$_AND_": 56,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 42,
+          "$_NOT_": 15,
+          "$_OR_": 35,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 368.95775499988304,
+      "netlist_proved": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "transition": "minimized",
+      "cells": 178,
+      "depth_proxy": 8,
+      "stats": {
+        "num_wires": 200,
+        "num_wire_bits": 462,
+        "num_pub_wires": 116,
+        "num_pub_wire_bits": 374,
+        "num_ports": 4,
+        "num_port_bits": 61,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 178,
+        "num_cells_by_type": {
+          "$_AND_": 36,
+          "$_DFFE_PP_": 40,
+          "$_DFF_P_": 5,
+          "$_MUX_": 58,
+          "$_NOT_": 13,
+          "$_OR_": 22,
+          "$_XOR_": 3,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 387.08766399986416,
+      "netlist_proved": false
+    }
+  ],
+  "reject": [],
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 1953.3244469998863
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 2994.7512879998612
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 2771.7969330001324
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "0c803d55fe002dbf7694b59d478a26f6622653c6427312328e34a1b27596287f",
+    "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 2019.9897760003296
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 2271.0997909998696
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 2546.507401999861
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "5f289721331ac4fa40ec3b5ce8e861b3ac8b420e5df72d3c87974dda69bbc23f",
+    "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "baseline": {
+    "rtl_proof": {
+      "proved": true,
+      "cases": [
+        {
+          "case": "reset_base_witness",
+          "proved": true,
+          "elapsed_ms": 1764.5091490003324
+        },
+        {
+          "case": "reset_base",
+          "proved": true,
+          "elapsed_ms": 2132.719226000063
+        },
+        {
+          "case": "reset_induction",
+          "proved": true,
+          "elapsed_ms": 3302.571253000224
+        }
+      ],
+      "initial_data": "equal-data",
+      "rtl_sha256": "3a42f3b67f6013d91033bdf5ee9cd09e1029e18144fce966af3ac3d9c2f47f4a",
+      "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+      "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+    },
+    "stats": {
+      "num_wires": 279,
+      "num_wire_bits": 486,
+      "num_pub_wires": 126,
+      "num_pub_wire_bits": 333,
+      "num_ports": 4,
+      "num_port_bits": 61,
+      "num_memories": 0,
+      "num_memory_bits": 0,
+      "num_processes": 0,
+      "num_cells": 251,
+      "num_cells_by_type": {
+        "$_AND_": 82,
+        "$_DFFE_PP_": 44,
+        "$_DFF_P_": 1,
+        "$_MUX_": 34,
+        "$_NOT_": 21,
+        "$_OR_": 61,
+        "$_SDFFCE_PP0P_": 3,
+        "$_XOR_": 4,
+        "$scopeinfo": 1
+      }
+    },
+    "logic_depth_proxy": 8,
+    "synthesis_ms": 353.84642999997595,
+    "netlist_proof": {
+      "proved": true,
+      "cases": [
+        {
+          "case": "reset_base_witness",
+          "proved": true,
+          "elapsed_ms": 1516.3191629999346
+        },
+        {
+          "case": "reset_base",
+          "proved": true,
+          "elapsed_ms": 1843.3104840000851
+        },
+        {
+          "case": "reset_induction",
+          "proved": true,
+          "elapsed_ms": 2395.554159000312
+        }
+      ],
+      "initial_data": "equal-data",
+      "rtl_sha256": "8671a2e608e718edeecef9c878265c5adb882378af378d12aa189e0db4ecd182",
+      "reference_sha256": "c2f25262f1bfd6e028dde4cbad198e52ff39bd93d197428099f21f4cc2a0774f",
+      "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+    }
+  },
+  "warning": "generic mapped cells/depth, not silicon area or timing"
+}

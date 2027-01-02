@@ -1,0 +1,4 @@
+glyph-fifo-ice40-auto parallel generic 210 9 fabric 101 45 0
+glyph-fifo-ice40-auto hold generic 147 7 fabric 46 45 0
+glyph-fifo-residual-auto parallel generic 221 9 fabric 108 45 0
+glyph-fifo-residual-auto hold generic 119 7 fabric 57 45 0

@@ -1,0 +1,32 @@
+{
+  "full": {
+    "build_ms": 10771.853033998923,
+    "run_ms": 110.27153099894349,
+    "check": {
+      "ticks": 1000000,
+      "writes": 496133,
+      "reads0": 496797,
+      "both_reads": 248960,
+      "reads1": 496482,
+      "simultaneous_read_write": 372414,
+      "same_address_old_reads": 248447,
+      "resets": 7876,
+      "hash": "bf0f50546195dd9f"
+    }
+  },
+  "mapped": {
+    "build_ms": 7831.43600099902,
+    "run_ms": 173.93889900085924,
+    "check": {
+      "ticks": 1000000,
+      "writes": 496133,
+      "reads0": 496797,
+      "both_reads": 248960,
+      "reads1": 496482,
+      "simultaneous_read_write": 372414,
+      "same_address_old_reads": 248447,
+      "resets": 7876,
+      "hash": "f7da211754352428"
+    }
+  }
+}

@@ -1,0 +1,12 @@
++Mode=Idle|Work|Pause|Done
+*State(mode:Mode,total:u32,phase:u32)
+*Input(reset:B,start:B,enable:B)
+>step(s:State,x:Input):State
+  x.reset >> State(Idle,0,0)
+  s.mode==Idle&x.start >> State(Work,0,0)
+  s.mode==Work&s.total>=50000000 >> State(Done,s.total,s.phase)
+  s.mode==Work&s.phase>=5 >> State(Pause,s.total,0)
+  s.mode==Work&x.enable&s.total<50000000&s.phase<5 >> State(Work,s.total+1,s.phase+1)
+  s.mode==Pause&s.phase>=3 >> State(Work,s.total,0)
+  s.mode==Pause&x.enable&s.phase<3 >> State(Pause,s.total,s.phase+1)
+  _ >> s

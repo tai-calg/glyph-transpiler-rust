@@ -1,0 +1,119 @@
+{
+  "exact": true,
+  "cases": 64,
+  "ticks_range": [
+    99999937,
+    100000000
+  ],
+  "period_range": [
+    7,
+    19
+  ],
+  "observe_bits": [
+    0,
+    7,
+    15,
+    23,
+    31,
+    32
+  ],
+  "cold_ms": {
+    "reference": [
+      {
+        "wall_ms": 497.5505910006177,
+        "prepare_ms": 169.86813500079734,
+        "build_ms": 0.0,
+        "execution_ms": 62.25168800119718,
+        "orbit_steps": 1527,
+        "native": false
+      },
+      {
+        "wall_ms": 458.6489560006157,
+        "prepare_ms": 145.2332649987511,
+        "build_ms": 0.0,
+        "execution_ms": 62.04769000032684,
+        "orbit_steps": 1527,
+        "native": false
+      },
+      {
+        "wall_ms": 450.0935060004849,
+        "prepare_ms": 149.89762299956055,
+        "build_ms": 0.0,
+        "execution_ms": 60.378664999007015,
+        "orbit_steps": 1527,
+        "native": false
+      }
+    ],
+    "native": [
+      {
+        "wall_ms": 822.1736579998833,
+        "prepare_ms": 449.04137199955585,
+        "build_ms": 106.57908500070334,
+        "execution_ms": 18.00433100106602,
+        "orbit_steps": 1527,
+        "native": true
+      },
+      {
+        "wall_ms": 475.91390300112835,
+        "prepare_ms": 138.66952799980936,
+        "build_ms": 88.22553599929961,
+        "execution_ms": 13.39923400155385,
+        "orbit_steps": 1527,
+        "native": true
+      },
+      {
+        "wall_ms": 460.2440980015672,
+        "prepare_ms": 139.41095900008804,
+        "build_ms": 86.19272299984004,
+        "execution_ms": 13.658014999236912,
+        "orbit_steps": 1527,
+        "native": true
+      }
+    ],
+    "auto": [
+      {
+        "wall_ms": 425.85558199971274,
+        "prepare_ms": 140.5413860011322,
+        "build_ms": 0.0,
+        "execution_ms": 57.88576600025408,
+        "orbit_steps": 1527,
+        "native": false
+      },
+      {
+        "wall_ms": 626.9724989997485,
+        "prepare_ms": 240.49170599937497,
+        "build_ms": 0.0,
+        "execution_ms": 94.44488200097112,
+        "orbit_steps": 1527,
+        "native": false
+      },
+      {
+        "wall_ms": 497.81260800045857,
+        "prepare_ms": 156.578886000716,
+        "build_ms": 0.0,
+        "execution_ms": 59.78122999840707,
+        "orbit_steps": 1527,
+        "native": false
+      }
+    ],
+    "hand": 22.40713399987726,
+    "seq": 70241.79485199966
+  },
+  "glyph_cold_median_ms": {
+    "reference": 458.6489560006157,
+    "native": 475.91390300112835,
+    "auto": 497.81260800045857
+  },
+  "cpp_compile_ms": 1190.0795950004976,
+  "cold_vs_prebuilt_seq": {
+    "reference": 153.14936169157085,
+    "native": 147.59349203511948,
+    "auto": 141.10087555664109
+  },
+  "cold_vs_prebuilt_hand": {
+    "reference": 0.0488546495238227,
+    "native": 0.047082326989350706,
+    "auto": 0.045011182199420345
+  },
+  "scope": "dense periodic held inputs, exact all selected counts/earliest and final, full CLI including source proof/input/output; no general application or machine-code proof claim"
+}

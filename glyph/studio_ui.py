@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 
-STUDIO_HTML = r'''<!doctype html>
+_BASE_STUDIO_HTML = r'''<!doctype html>
 <html lang="ja" data-theme="dark">
 <head>
 <meta charset="utf-8">
@@ -139,3 +139,9 @@ const storedWidth=Number(localStorage.getItem('glyphStudio.editorWidth'));if(sto
 </script>
 </body>
 </html>'''
+
+# Compose the one authoritative UI in its owning module, independent of
+# Studio server import order. Headless callers never import this module.
+from .studio_type_algebra import extend_studio_html as _extend
+from .studio_locale import enhance_studio_locale_html as _localize
+STUDIO_HTML=_localize(_extend(_BASE_STUDIO_HTML))

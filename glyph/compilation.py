@@ -423,3 +423,9 @@ def write_diagram_bundle(
     for name, content in bundle.files.items():
         (destination / name).write_text(content, encoding="utf-8")
     return bundle
+
+
+# Tooling enhancement belongs to diagram compilation, not package import.
+from .tooling_delivery_v2 import install_tooling_delivery_v2 as _install_tooling_delivery_v2
+_install_tooling_delivery_v2()
+del _install_tooling_delivery_v2

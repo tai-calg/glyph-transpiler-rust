@@ -1,0 +1,741 @@
+{
+  "fabric": "ice40-bram-replicated-versioned-row",
+  "stats": {
+    "num_wires": 598,
+    "num_wire_bits": 13113,
+    "num_pub_wires": 598,
+    "num_pub_wire_bits": 13113,
+    "num_ports": 4,
+    "num_port_bits": 31,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 27,
+    "num_cells_by_type": {
+      "$scopeinfo": 2,
+      "SB_CARRY": 1,
+      "SB_DFFE": 4,
+      "SB_DFFESR": 2,
+      "SB_LUT4": 16,
+      "SB_RAM40_4K": 2
+    }
+  },
+  "mapping_ms": 1699.179331000778,
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 1230.943450000268
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 933.1010170008085
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 1161.9360840013542
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "ecc1956d0c897f854a5d8089e8524fdce9f8d9e987f2673934cdeeaba20efa97",
+    "reference_sha256": "24f06de5c98b24bfb31b7420b4d589dcbbb9467b091d36f19e9fcb06355379cb",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "physical_slot_collision_free": true,
+    "physical_row_collision_free": true,
+    "replica_coherence_inductively_proved": true,
+    "active_slots_only": true,
+    "relation": {
+      "mode": "actual_bram_versioned_replica_relation_v1",
+      "replicas": [
+        {
+          "bank_index": 0,
+          "read_port": 0,
+          "cell": "u.bank_0_words.1.0",
+          "depth": 8,
+          "width": 8,
+          "locations": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              14
+            ]
+          ],
+          "actual_write_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_read_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_write_address_bits": [
+            "55",
+            "37",
+            "41",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "logical_depth": 4,
+          "actual_slot_bit": "55"
+        },
+        {
+          "bank_index": 0,
+          "read_port": 1,
+          "cell": "u.bank_0_words.0.0",
+          "depth": 8,
+          "width": 8,
+          "locations": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              14
+            ]
+          ],
+          "actual_write_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_read_lanes": [
+            0,
+            8,
+            4,
+            12,
+            2,
+            10,
+            6,
+            14
+          ],
+          "actual_write_address_bits": [
+            "55",
+            "37",
+            "41",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "logical_depth": 4,
+          "actual_slot_bit": "55"
+        }
+      ],
+      "mapped_netlist_sha256": "9c9d44ac3117b7658afc585b865ba3ab20ed8f20a6b1ae98dd691069ab9a5003",
+      "same_source_clock": true,
+      "initial_data_scope": "equal source data and active slots coherent at synchronization; inactive slots arbitrary and independent"
+    },
+    "cases": [
+      {
+        "case": "base_witness",
+        "proved": true,
+        "elapsed_ms": 217.24548199927085
+      },
+      {
+        "case": "arbitrary_incoherent_prior_witness",
+        "proved": true,
+        "elapsed_ms": 179.4013509988872
+      },
+      {
+        "case": "coherent_active_incoherent_inactive_prior_witness",
+        "proved": true,
+        "elapsed_ms": 142.53206200010027
+      },
+      {
+        "case": "base",
+        "proved": true,
+        "elapsed_ms": 460.9689810004056
+      },
+      {
+        "case": "induction",
+        "proved": true,
+        "elapsed_ms": 901.1997079996945
+      },
+      {
+        "case": "collision_reset",
+        "proved": true,
+        "elapsed_ms": 173.9870300007169
+      },
+      {
+        "case": "collision_qualified",
+        "proved": true,
+        "elapsed_ms": 174.04575900036434
+      },
+      {
+        "case": "row_collision_reset",
+        "proved": true,
+        "elapsed_ms": 181.7717720005021
+      },
+      {
+        "case": "row_collision_qualified",
+        "proved": true,
+        "elapsed_ms": 148.85602700087475
+      }
+    ],
+    "preparation_ms": 5306.5141280003445,
+    "proof_miter_sha256": "5d4a63a1c418625ecf99b1467993c581e8254801ba3e435a6441e8ec255c0949",
+    "instrumented_model_sha256": "e687094efa0613eb5744aa5e8a2cbe1dd5354801d7999b7f6dc6ad9c674036dd",
+    "reference_sha256": "b955ef7179e7dd4db19b59032959b756015e048adb02252dbdaafcb5c30a1a6f",
+    "primitive_library": {
+      "source_sha256": "b5b2bcd86c0d6eea269015aaebff1d5fb66e7ec3f7eded0bde07406e5ac99527",
+      "proof_library_sha256": "3bdfa6b1267ae0dfbca1830c8f4723bb5e09bbf711855620f4a1ad8385042823",
+      "allowed_primitives": [
+        "SB_LUT4",
+        "SB_CARRY",
+        "SB_DFF",
+        "SB_DFFE",
+        "SB_DFFSR",
+        "SB_DFFSS",
+        "SB_DFFESR",
+        "SB_DFFESS"
+      ],
+      "initialization_abstraction": "SB_DFF_INIT initial Q=0 removed; all pre-edge states arbitrary",
+      "block_model_sha256": "dc5ab894bceaf3aa77160401889a581e99e14f0f36e071f4c1373fd544a5b7f4",
+      "instrumented_block_models_sha256": [
+        "da58f75b4ad8de9ccd380d7d71e41997ce081814f049cd83abc2f3e09bbc5366",
+        "84b2f0203eabd1254fcd263d9efc50c684fb503bdad803559fc55004c04f6a3e"
+      ]
+    },
+    "scope": "actual functional model and complete source state/coherent replicas after qualified equal logical data reset; no physical timing claim"
+  },
+  "lut4": 16,
+  "flip_flops": 6,
+  "carry": 1,
+  "bram": 2,
+  "source_width": 51,
+  "observed_width": 16
+}

@@ -1,0 +1,4 @@
+project (0, 1, 2, 3, 4)
+{'num_wires': 164, 'num_wire_bits': 422, 'num_pub_wires': 120, 'num_pub_wire_bits': 378, 'num_ports': 4, 'num_port_bits': 61, 'num_memories': 0, 'num_memory_bits': 0, 'num_processes': 0, 'num_cells': 139, 'num_cells_by_type': {'$_AND_': 15, '$_DFFE_PP_': 40, '$_MUX_': 56, '$_NOT_': 11, '$_OR_': 6, '$_SDFFE_PP0P_': 4, '$_SDFF_PP1_': 1, '$_XOR_': 5, '$scopeinfo': 1}} 8
+minimized (0, 3, 4, 6, 7)
+{'num_wires': 192, 'num_wire_bits': 454, 'num_pub_wires': 116, 'num_pub_wire_bits': 374, 'num_ports': 4, 'num_port_bits': 61, 'num_memories': 0, 'num_memory_bits': 0, 'num_processes': 0, 'num_cells': 170, 'num_cells_by_type': {'$_AND_': 34, '$_DFFE_PP_': 40, '$_MUX_': 58, '$_NOT_': 14, '$_OR_': 14, '$_SDFF_PP0_': 4, '$_SDFF_PP1_': 1, '$_XOR_': 4, '$scopeinfo': 1}} 7

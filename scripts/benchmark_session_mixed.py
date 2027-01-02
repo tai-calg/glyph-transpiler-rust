@@ -1,0 +1,59 @@
+"""One real source with independent modulo timer and GPIO debouncer.
+Compare complete event/final output through unified session and pipe.
+No physical hardware or board timing is involved.
+"""
+import ctypes as C,json,os,random,statistics,subprocess,sys,tempfile,time
+from pathlib import Path
+from glyph.verified_trace_session import Runtime,Program,Batch,EventBuffer
+ROOT=Path(__file__).resolve().parents[1]
+CPP=r'''
+#include <cstdint>
+#include <cstddef>
+struct Run{uint32_t ticks;uint64_t input;};struct Event{uint32_t tick;uint64_t state;};
+extern "C" int execute(uint64_t initial,const Run*r,size_t n,Event*ev,size_t cap,uint64_t*f,size_t*w,int fast){
+ uint32_t timer=initial,s=initial>>32&1,k=initial>>33&31,p=initial>>38&1,t=0;size_t got=0;
+ for(size_t i=0;i<n;i++){unsigned a=r[i].input&7,b=r[i].input>>3&3;uint32_t count=r[i].ticks;
+  if(!fast)for(uint32_t j=0;j<count;j++){if(a&4)timer=0;else if(a&1)timer+=a&2?uint32_t(-1):1;p=0;if(b&2)s=k=0;else if(b==s)k=0;else if(++k==32){s=b;k=0;p=1;if(got==cap)return 2;ev[got++]={t,s|64};}t++;}
+  else{if(a&4)timer=0;else if(a&1)timer+=a&2?-count:count;p=0;if(b&2)s=k=0;else if(b==s)k=0;else if(count>=32-k){unsigned dt=32-k;s=b;k=0;p=dt==count;if(got==cap)return 2;ev[got++]={t+dt-1,s|64};}else k+=count;t+=count;}
+ }
+ *f=(uint64_t(p)<<38)|(uint64_t(k)<<33)|(uint64_t(s)<<32)|timer;*w=got;return 0;
+}
+'''
+def run():
+ rng=random.Random(11818);src=ROOT/'examples/verified_debounce_timer_composite.glyph';rows=[];cases=[]
+ for i in range(16):
+  left=100_000_000 if i<8 else 1_000_000;initial=rng.getrandbits(39);runs=[]
+  while left:
+   n=min(left,rng.randrange(1,2_000_001) if i<8 else rng.randrange(1,301));u=rng.randrange(32);runs.append([n,u]);left-=n
+  rows.append((initial,Batch.runs(8,runs)));cases.append(dict(mode='runs',state=initial,values=runs,event_capacity=len(runs)+1))
+ with tempfile.TemporaryDirectory() as tmp:
+  d=Path(tmp);(d/'ref.cpp').write_text(CPP);subprocess.run(['c++','-O3','-std=c++17','-shared','-fPIC',str(d/'ref.cpp'),'-o',str(d/'ref.so')],check=True)
+  ref=C.CDLL(str(d/'ref.so'));ref.execute.argtypes=[C.c_uint64,C.c_void_p,C.c_size_t,C.c_void_p,C.c_size_t,C.POINTER(C.c_uint64),C.POINTER(C.c_size_t),C.c_int];ref.execute.restype=C.c_int
+  bufs=[EventBuffer(q['event_capacity']) for q in cases]
+  def cpp(fast):
+   t=time.perf_counter_ns();out=[]
+   for (s,b),buf in zip(rows,bufs):
+    f=C.c_uint64();w=C.c_size_t();assert ref.execute(s,C.c_char_p(b.data),b.n,buf._data,buf.capacity,C.byref(f),C.byref(w),fast)==0;buf._written=w.value;out.append((f.value,buf.events()))
+   return (time.perf_counter_ns()-t)/1e6,out
+  ms,gold=cpp(0);strong,check=cpp(1);assert check==gold
+  with Runtime() as runtime:
+   t=time.perf_counter_ns()
+   with Program(runtime,src,'step','deb.pulse',['deb.stable']) as p:
+    prep=(time.perf_counter_ns()-t)/1e6;engine=p.preferred;reason=p.resident_rejection
+    samples=[]
+    for _ in range(9):
+     t=time.perf_counter_ns();actual=[]
+     for (s,b),buf in zip(rows,bufs):z=p.execute_into(s,b,buf);actual.append((z.final_state,buf.events()))
+     assert actual==gold;samples.append((time.perf_counter_ns()-t)/1e6)
+  mf=d/'cases.json';mf.write_text(json.dumps(dict(cases=cases)))
+  cmd=[sys.executable,'-m','glyph.verified_trace_session_cli',str(src),'--function','step','--pulse','deb.pulse','--project-field','deb.stable','--stream-dir',str(d)]
+  env=dict(os.environ,PYTHONPATH=str(ROOT));wire=json.dumps(dict(cases=cases),separators=(',',':'))+'\n'
+  # JSON input size is intentionally included, mixed long and fragmented spans.
+  t=time.perf_counter_ns();wire_samples=[]
+  with subprocess.Popen(cmd,env=env,cwd=d,text=True,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+   ready=json.loads(p.stdout.readline());assert ready['format']=='glyph.trace-stream-ready.v1';startup=(time.perf_counter_ns()-t)/1e6
+   for i in range(9):
+    t=time.perf_counter_ns();p.stdin.write(wire);p.stdin.flush();r=json.loads(p.stdout.readline());actual=[(c['final_state'],tuple(tuple(e) for e in c['events'])) for c in r['cases']];assert actual==gold;wire_samples.append((time.perf_counter_ns()-t)/1e6)
+   p.stdin.close();assert p.wait(timeout=30)==0
+  print(json.dumps(dict(exact=True,ticks=sum(b.ticks for _,b in rows),runs=sum(b.n for _,b in rows),events=sum(len(e) for _,e in gold),input_bytes=len(wire.encode()),engine=engine,resident_rejection=reason,cpp_tick_one_ms=ms,cpp_strong_one_ms=strong,source_session_prepare_ms=prep,warm_session_median_ms=statistics.median(samples),warm_session_samples_ms=samples,stream_ready_ms=startup,stream_warm_median_ms=statistics.median(wire_samples),stream_samples_ms=wire_samples),indent=2))
+if __name__=='__main__':run()

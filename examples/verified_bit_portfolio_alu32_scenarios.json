@@ -1,0 +1,157 @@
+{
+  "format": "glyph.verified-bit.scenarios.v1",
+  "observe": [
+    "word.p0.q0",
+    "word.p0.q7",
+    "word.p0.q15",
+    "word.p1.q7",
+    "word.p1.q15",
+    "flag"
+  ],
+  "scenarios": [
+    {
+      "name": "add-sub-100M",
+      "ticks": 100000000,
+      "initial_state": {
+        "word": {
+          "p0": {
+            "q0": false,
+            "q1": false,
+            "q2": false,
+            "q3": true,
+            "q4": true,
+            "q5": true,
+            "q6": true,
+            "q7": false,
+            "q8": false,
+            "q9": true,
+            "q10": true,
+            "q11": false,
+            "q12": true,
+            "q13": false,
+            "q14": true,
+            "q15": false
+          },
+          "p1": {
+            "q0": false,
+            "q1": false,
+            "q2": true,
+            "q3": false,
+            "q4": true,
+            "q5": true,
+            "q6": false,
+            "q7": false,
+            "q8": false,
+            "q9": true,
+            "q10": false,
+            "q11": false,
+            "q12": true,
+            "q13": false,
+            "q14": false,
+            "q15": false
+          }
+        },
+        "flag": false
+      },
+      "initial_input": {
+        "arg": {
+          "p0": {
+            "q0": true,
+            "q1": false,
+            "q2": false,
+            "q3": false,
+            "q4": true,
+            "q5": false,
+            "q6": false,
+            "q7": false,
+            "q8": false,
+            "q9": false,
+            "q10": false,
+            "q11": false,
+            "q12": false,
+            "q13": false,
+            "q14": false,
+            "q15": false
+          },
+          "p1": {
+            "q0": false,
+            "q1": false,
+            "q2": false,
+            "q3": false,
+            "q4": false,
+            "q5": false,
+            "q6": false,
+            "q7": false,
+            "q8": false,
+            "q9": false,
+            "q10": false,
+            "q11": false,
+            "q12": false,
+            "q13": false,
+            "q14": false,
+            "q15": false
+          }
+        },
+        "sel": false,
+        "keep": false,
+        "marker": false
+      },
+      "events": [
+        {
+          "tick": 45000000,
+          "input": {
+            "arg": {
+              "p0": {
+                "q0": true,
+                "q1": true,
+                "q2": false,
+                "q3": false,
+                "q4": true,
+                "q5": false,
+                "q6": false,
+                "q7": false,
+                "q8": false,
+                "q9": false,
+                "q10": false,
+                "q11": false,
+                "q12": false,
+                "q13": false,
+                "q14": false,
+                "q15": false
+              },
+              "p1": {
+                "q0": false,
+                "q1": false,
+                "q2": false,
+                "q3": false,
+                "q4": false,
+                "q5": false,
+                "q6": false,
+                "q7": false,
+                "q8": false,
+                "q9": false,
+                "q10": false,
+                "q11": false,
+                "q12": false,
+                "q13": false,
+                "q14": false,
+                "q15": false
+              }
+            },
+            "sel": true,
+            "keep": false,
+            "marker": false
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "name": "low-bit-eventually",
+          "kind": "eventually",
+          "field": "word.p0.q0",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "exact": true,
+  "profile": "dense",
+  "cases": 8,
+  "events": 40000,
+  "ticks_range": [
+    10000,
+    10007
+  ],
+  "observed_bits": [
+    0,
+    7,
+    15,
+    23,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "typed_json_bytes": 21427552,
+  "packed_input_bytes": 735867,
+  "glyph_compile_ms": [
+    692.3001949999161,
+    594.1759659999661,
+    610.1300089994766
+  ],
+  "glyph_compile_median_ms": 610.1300089994766,
+  "cpp_compile_ms": 2114.1150600014953,
+  "runtime_ms": {
+    "glyph": [
+      16.384806000132812,
+      16.043000001445762,
+      15.990881000107038,
+      16.326488001141115,
+      16.16778800052998,
+      15.991152000424336,
+      15.900215001238394,
+      15.855937999731395,
+      16.34046999970451
+    ],
+    "hand": [
+      25.72667200001888,
+      25.73011700042116,
+      25.57862799949362,
+      25.49501199973747,
+      25.48681900043448,
+      25.478876999841304,
+      25.571186999513884,
+      25.214818999302224,
+      25.49642399935692
+    ],
+    "split": [
+      16.45595400077582,
+      16.886213999896427,
+      16.50813299966103,
+      16.602915999101242,
+      16.279847999612684,
+      16.51592500093102,
+      16.47326000056637,
+      16.447340998638538,
+      16.39909899859049
+    ],
+    "fused": [
+      15.996639998775208,
+      15.581722998831538,
+      15.554482000879943,
+      15.938982998704887,
+      15.50923400100146,
+      15.637317001164774,
+      15.45556199926068,
+      15.72119400043448,
+      15.400350001073093
+    ]
+  },
+  "runtime_median_ms": {
+    "glyph": 16.043000001445762,
+    "hand": 25.49642399935692,
+    "split": 16.47326000056637,
+    "fused": 15.581722998831538
+  },
+  "typed_cold_ms": {
+    "auto": [
+      {
+        "wall_ms": 4924.609839001278,
+        "prepare_ms": 336.7986570010544,
+        "build_ms": 0.0,
+        "execution_ms": 2921.656983000503,
+        "execution_plan": "reference-shards",
+        "native_stats": null
+      },
+      {
+        "wall_ms": 4991.274611998961,
+        "prepare_ms": 347.6231309996365,
+        "build_ms": 0.0,
+        "execution_ms": 2737.61180099973,
+        "execution_plan": "reference-shards",
+        "native_stats": null
+      },
+      {
+        "wall_ms": 4610.925082999529,
+        "prepare_ms": 259.81310199858854,
+        "build_ms": 0.0,
+        "execution_ms": 2758.4631009995064,
+        "execution_plan": "reference-shards",
+        "native_stats": null
+      }
+    ],
+    "compiled": [
+      {
+        "wall_ms": 2146.3451459985663,
+        "prepare_ms": 288.50281899940455,
+        "build_ms": 323.7565179988451,
+        "execution_ms": 26.521104999119416,
+        "execution_plan": "glyph_native_partitioned_events_v1",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      },
+      {
+        "wall_ms": 2360.411429999658,
+        "prepare_ms": 284.60494199862296,
+        "build_ms": 438.5853990006581,
+        "execution_ms": 26.83578800133546,
+        "execution_plan": "glyph_native_partitioned_events_v1",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      },
+      {
+        "wall_ms": 2209.615368001323,
+        "prepare_ms": 265.62257400109957,
+        "build_ms": 343.3154939993983,
+        "execution_ms": 26.832904000912094,
+        "execution_plan": "glyph_native_partitioned_events_v1",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      }
+    ]
+  },
+  "typed_cold_median_ms": {
+    "auto": 4924.609839001278,
+    "compiled": 2209.615368001323
+  },
+  "seq_baseline_ms": 15.581722998831538,
+  "typed_cold_vs_fastest_prebuilt_seq": {
+    "auto": 0.0031640522819553047,
+    "compiled": 0.007051780696531709
+  },
+  "compiled_cold_vs_fastest_prebuilt_seq": 0.02488405404712771,
+  "prebuilt_vs_fastest_seq": 0.9712474597910207,
+  "prebuilt_vs_hand": 1.5892553759932204,
+  "measured_coalescing": {
+    "finite_transition_steps": 133735,
+    "finite_spans": 30052,
+    "modular_spans": 10077,
+    "finite_events_coalesced": 89972,
+    "modular_events_coalesced": 29931
+  },
+  "scope": "arbitrary held input events, mixed 47 state bits, 41 input bits; exact all 20 observations/final; independent fused/split -O3 and strong closed-form/orbit C++; dense short workload deliberately retained even if slower"
+}

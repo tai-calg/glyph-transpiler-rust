@@ -1,0 +1,46 @@
+{
+  "exact": true,
+  "raw_scc_state_bits": 128,
+  "semantic_blocks": [
+    32,
+    32,
+    32,
+    32
+  ],
+  "workload": "2 scenarios x100M ticks; 8 parity observations; cross-lane old-state alias terms cancel",
+  "cpp_compile_ms": 923.4873820005305,
+  "glyph_prepare_ms": 89.73713600062183,
+  "raw_ms": {
+    "cpp_tick": [
+      2733.721714999774,
+      2953.6239239996576,
+      2379.0618170005473
+    ],
+    "cpp_hand": [
+      11.054837000301632,
+      3.3466579998275847,
+      3.5541209999792045
+    ],
+    "glyph_session": [
+      16.47131299978355,
+      7.252670999150723,
+      5.3019730003143195
+    ],
+    "glyph_cli": [
+      407.94773800007533,
+      396.15186599985464,
+      520.8026010004687
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 2733.721714999774,
+    "cpp_hand": 3.5541209999792045,
+    "glyph_session": 7.252670999150723,
+    "glyph_cli": 407.94773800007533
+  },
+  "speedup_vs_tick": {
+    "glyph_session": 376.9261993712232,
+    "glyph_cli": 6.7011566932607165
+  },
+  "speedup_vs_hand": 0.49004304764346635
+}

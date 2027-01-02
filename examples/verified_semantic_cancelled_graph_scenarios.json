@@ -1,0 +1,469 @@
+{
+  "format": "glyph.verified-semantic-affine.scenarios.v1",
+  "components": {
+    "d0": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "head",
+          "fields": [
+            "a0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity",
+          "fields": [
+            "a0",
+            "a31"
+          ],
+          "value": false
+        }
+      ]
+    },
+    "d1": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "head",
+          "fields": [
+            "a0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity",
+          "fields": [
+            "a0",
+            "a31"
+          ],
+          "value": false
+        }
+      ]
+    },
+    "d2": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "head",
+          "fields": [
+            "a0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity",
+          "fields": [
+            "a0",
+            "a31"
+          ],
+          "value": false
+        }
+      ]
+    },
+    "d3": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "head",
+          "fields": [
+            "a0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity",
+          "fields": [
+            "a0",
+            "a31"
+          ],
+          "value": false
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "cancelled-0",
+      "ticks": 100000000,
+      "initial_state": {
+        "d0": {
+          "a0": true,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        },
+        "d1": {
+          "a0": false,
+          "a1": true,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        },
+        "d2": {
+          "a0": false,
+          "a1": false,
+          "a2": true,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        },
+        "d3": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": true,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        }
+      },
+      "initial_input": {
+        "e0": {
+          "inject": false
+        },
+        "e1": {
+          "inject": true
+        }
+      },
+      "events": [],
+      "assertions": {
+        "d0": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ],
+        "d1": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ],
+        "d2": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ],
+        "d3": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cancelled-1",
+      "ticks": 100000000,
+      "initial_state": {
+        "d0": {
+          "a0": true,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        },
+        "d1": {
+          "a0": false,
+          "a1": true,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        },
+        "d2": {
+          "a0": false,
+          "a1": false,
+          "a2": true,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        },
+        "d3": {
+          "a0": false,
+          "a1": false,
+          "a2": false,
+          "a3": true,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false
+        }
+      },
+      "initial_input": {
+        "e0": {
+          "inject": false
+        },
+        "e1": {
+          "inject": true
+        }
+      },
+      "events": [
+        {
+          "tick": 1003,
+          "set": {
+            "e0": {
+              "inject": true
+            },
+            "e1": {
+              "inject": false
+            }
+          }
+        },
+        {
+          "tick": 50000003,
+          "set": {
+            "e1": {
+              "inject": true
+            }
+          }
+        }
+      ],
+      "assertions": {
+        "d0": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ],
+        "d1": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ],
+        "d2": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ],
+        "d3": [
+          {
+            "name": "head seen",
+            "kind": "query_eventually",
+            "query": "head"
+          }
+        ]
+      }
+    }
+  ]
+}

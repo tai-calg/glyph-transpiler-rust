@@ -1,0 +1,41 @@
+{
+  "full": {
+    "build_ms": 7734.8385390005205,
+    "run_ms": 139.34972400056722,
+    "check": {
+      "ticks": 1000000,
+      "both_bank_writes": 187625,
+      "same_address_old_reads": 436175,
+      "simultaneous_dual_reads": 248503,
+      "invalid_three_word_address_holds": 181890,
+      "resets": 7876,
+      "hash": "8dde6fae905c8f2d"
+    }
+  },
+  "observed": {
+    "build_ms": 8666.095684000538,
+    "run_ms": 259.81310499992105,
+    "check": {
+      "ticks": 1000000,
+      "both_bank_writes": 187625,
+      "same_address_old_reads": 436175,
+      "simultaneous_dual_reads": 248503,
+      "invalid_three_word_address_holds": 181890,
+      "resets": 7876,
+      "hash": "e13daf3446e00129"
+    }
+  },
+  "hand": {
+    "build_ms": 7966.735713999697,
+    "run_ms": 80.53835300052015,
+    "check": {
+      "ticks": 1000000,
+      "both_bank_writes": 187625,
+      "same_address_old_reads": 436175,
+      "simultaneous_dual_reads": 248503,
+      "invalid_three_word_address_holds": 181890,
+      "resets": 7876,
+      "hash": "8dde6fae905c8f2d"
+    }
+  }
+}

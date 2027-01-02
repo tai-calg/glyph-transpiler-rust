@@ -10,3 +10,6 @@ desktop/src-tauri/binaries/
 desktop/.tauri/
 **/.glyph/
 .venv/
+
+# Explicit local native-observer build cache
+.glyph-native-cache/

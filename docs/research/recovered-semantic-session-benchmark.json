@@ -1,0 +1,73 @@
+{
+  "exact": true,
+  "workload": "128-bit raw SCC cancellation to 4x32, two 100M-tick scenarios, 8 parity observations",
+  "cpp_compile_ms": 1119.160522999664,
+  "glyph_prepare_ms": 107.29545499998494,
+  "native_multi_build_ms": 4541.83037599978,
+  "raw_ms": {
+    "cpp_tick": [
+      2659.425075999934,
+      2730.957053999191,
+      2815.525940999578,
+      2561.957171999893,
+      3243.9849110005525
+    ],
+    "cpp_hand": [
+      11.922077999770408,
+      10.198202999163186,
+      14.606601000195951,
+      8.736138999665854,
+      5.118846999721427
+    ],
+    "glyph_reference": [
+      20.85337399967102,
+      7.419503999699373,
+      8.416085000135354,
+      5.8501830008026445,
+      4.432640000231913
+    ],
+    "glyph_native_multi": [
+      11.51553799991234,
+      7.836128999770153,
+      13.468737000039255,
+      7.51819200013415,
+      6.668357999842556
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 2730.957053999191,
+    "cpp_hand": 10.198202999163186,
+    "glyph_reference": 7.419503999699373,
+    "glyph_native_multi": 7.836128999770153
+  },
+  "native_metrics": [
+    {
+      "payload_bytes": 1040,
+      "native_wall_ms": 9.321382000052836
+    },
+    {
+      "payload_bytes": 1040,
+      "native_wall_ms": 6.77798999913648
+    },
+    {
+      "payload_bytes": 1040,
+      "native_wall_ms": 8.706219000487181
+    },
+    {
+      "payload_bytes": 1040,
+      "native_wall_ms": 6.2173360001906985
+    },
+    {
+      "payload_bytes": 1040,
+      "native_wall_ms": 5.171947000235377
+    }
+  ],
+  "speedup_vs_tick": {
+    "glyph_reference": 368.07811601824665,
+    "glyph_native_multi": 348.50843497845614
+  },
+  "speedup_vs_hand": {
+    "glyph_reference": 1.3745127706079008,
+    "glyph_native_multi": 1.3014337818407937
+  }
+}

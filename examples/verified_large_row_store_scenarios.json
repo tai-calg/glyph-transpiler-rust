@@ -1,0 +1,12 @@
+{
+  "components": {
+    "control": {
+      "backend": "finite",
+      "queries": []
+    },
+    "data": {
+      "backend": "rtl",
+      "queries": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+*QueueState(lo:B,hi:B,busy:B,ack:B,drop:B,accepted:B,phase:B)
+*QueueInput(req:B,service:B,reset:B)
+>deq(s:QueueState,x:QueueInput):B
+  _ >> ((!s.busy)&x.service)&(s.lo|s.hi)
+>inc(s:QueueState,x:QueueInput):B
+  _ >> x.req&((!(s.lo&s.hi))|deq(s,x))
+>only_inc(s:QueueState,x:QueueInput):B
+  _ >> inc(s,x)&(!deq(s,x))
+>only_dec(s:QueueState,x:QueueInput):B
+  _ >> deq(s,x)&(!inc(s,x))
+>next_lo(s:QueueState,x:QueueInput):B
+  (inc(s,x)!=deq(s,x)) >> !s.lo
+  _ >> s.lo
+>next_hi(s:QueueState,x:QueueInput):B
+  (only_inc(s,x)&s.lo)|(only_dec(s,x)&(!s.lo)) >> !s.hi
+  _ >> s.hi
+>complete(s:QueueState,x:QueueInput):B
+  _ >> s.busy&x.service
+>queue_step(s:QueueState,x:QueueInput):QueueState
+  x.reset >> QueueState(false,false,false,false,false,false,false)
+  _ >> QueueState(next_lo(s,x),next_hi(s,x),(s.busy&(!x.service))|deq(s,x),complete(s,x),x.req&(!inc(s,x)),inc(s,x),(s.phase!=complete(s,x)))
+
+*DebState(stable:B,k0:B,k1:B,k2:B,k3:B,k4:B,pulse:B)
+*DebInput(sample:B,reset:B)
+>threshold(s:DebState,x:DebInput):B
+  _ >> (s.stable!=x.sample)&(s.k0&s.k1&s.k2&s.k3&s.k4)&(!x.reset)
+>pending(s:DebState,x:DebInput):B
+  _ >> (s.stable!=x.sample)&(!threshold(s,x))&(!x.reset)
+>deb_step(s:DebState,x:DebInput):DebState
+  x.reset >> DebState(false,false,false,false,false,false,false)
+  _ >> DebState((s.stable!=threshold(s,x)),pending(s,x)&(!s.k0),pending(s,x)&((s.k1!=(s.k0))),pending(s,x)&((s.k2!=(s.k0&s.k1))),pending(s,x)&((s.k3!=(s.k0&s.k1&s.k2))),pending(s,x)&((s.k4!=(s.k0&s.k1&s.k2&s.k3))),threshold(s,x))
+
+*Combined(queue:QueueState,deb:DebState)
+*CombinedInput(queue:QueueInput,deb:DebInput)
+>step(s:Combined,x:CombinedInput):Combined
+  _ >> Combined(queue_step(s.queue,x.queue),deb_step(s.deb,x.deb))

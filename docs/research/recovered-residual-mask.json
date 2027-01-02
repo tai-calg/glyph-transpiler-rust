@@ -1,0 +1,29 @@
+{
+  "verified_serial_receiver": {
+    "rows": 272,
+    "outputs": 9,
+    "old_partition_ms": 2.2672969998893677,
+    "new_partition_ms": 1.0390699999334174,
+    "old_whole_ms": 556.5676784999596,
+    "new_whole_ms": 491.40477950004424,
+    "byte_identical": true
+  },
+  "verified_fifo": {
+    "rows": 208,
+    "outputs": 40,
+    "old_partition_ms": 19.839502999275282,
+    "new_partition_ms": 3.499520000332268,
+    "old_whole_ms": 873.3325860002878,
+    "new_whole_ms": 579.1698465000081,
+    "byte_identical": true
+  },
+  "verified_large_row_store": {
+    "rows": 256,
+    "outputs": 136,
+    "old_partition_ms": 226.3035050000326,
+    "new_partition_ms": 13.61025099959079,
+    "old_whole_ms": 4987.412836000203,
+    "new_whole_ms": 4927.8589025002475,
+    "byte_identical": true
+  }
+}

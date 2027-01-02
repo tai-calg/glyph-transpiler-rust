@@ -1,0 +1,74 @@
+{
+  "exact": true,
+  "ticks": 808000000,
+  "runs": 54025,
+  "events": 12097,
+  "input_bytes": {
+    "runs": 453954,
+    "packed-runs-base64": 865726,
+    "packed-runs-zlib-base64": 242502
+  },
+  "client_encode_ms": {
+    "runs": 16.468193,
+    "packed-runs-base64": 23.339452,
+    "packed-runs-zlib-base64": 32.423842
+  },
+  "engine": "compiled",
+  "resident_rejection": "resident finite local support budget; no direct affine or literal root; no complete canonical variable modular word for wide pulse",
+  "cpp_tick_one_ms": 436.007637,
+  "cpp_strong_one_ms": 14.877901,
+  "source_session_prepare_ms": 1241.481824,
+  "warm_session_median_ms": 11.100446,
+  "warm_session_samples_ms": [
+    7.927604,
+    45.838664,
+    5.718297,
+    11.278285,
+    11.946755,
+    8.631226,
+    12.091994,
+    7.662814,
+    11.100446
+  ],
+  "stream_ready_ms": 902.084908,
+  "stream_warm_median_ms": {
+    "runs": 123.215869,
+    "packed-runs-base64": 17.102511,
+    "packed-runs-zlib-base64": 14.717614
+  },
+  "stream_samples_ms": {
+    "runs": [
+      99.065647,
+      80.128305,
+      95.961119,
+      84.912291,
+      274.017589,
+      177.288726,
+      195.390125,
+      131.23689,
+      123.215869
+    ],
+    "packed-runs-base64": [
+      13.699791,
+      12.640503,
+      22.580876,
+      12.616176,
+      16.28763,
+      17.102511,
+      28.915895,
+      37.885642,
+      19.441074
+    ],
+    "packed-runs-zlib-base64": [
+      10.954456,
+      11.370063,
+      11.538418,
+      11.074285,
+      14.717614,
+      14.830946,
+      20.217957,
+      18.299068,
+      18.014003
+    ]
+  }
+}

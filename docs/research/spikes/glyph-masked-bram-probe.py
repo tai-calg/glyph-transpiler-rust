@@ -1,0 +1,13 @@
+from pathlib import Path
+import json,time,os,subprocess,re
+from scripts.generate_verified_masked_store_offset import generate
+from glyph.assembly_frontend import parse_compilation_model
+from glyph.verified_rtl_reset import _components,render_reset,verify_reset,sat_reset
+from glyph.verified_rtl_observed import projected_rtl,projected_reference
+m=parse_compilation_model(generate(1));spec={'control':{'backend':'finite','queries':[]},'data':{'backend':'rtl','queries':[]}};g,d,b,r,c0=_components(m,'step',spec,'structural');rtl,ref,c=render_reset(b,r,c0,d,d.subsets[0],transition='request-mux',datapath='memory-masked');c.update(graph_certificate=g.certificate(),observation_contract=json.loads(g.specs_json),function='step',strategy='structural');verify_reset(m,c,rtl,ref);o={'fields':[['data',f'q{i}'] for i in range(8)]};w=c['memory_witness'];assert not any(int(a['write_enable_qualified_mask'],16)&int(b['read_enable_qualified_mask'],16) for a,b in zip(w['words'],w['reads']));print('source mask and logical collision free',flush=True)
+y=str(Path('../hdl-tools/extracted/usr/bin/yosys').resolve());proof=projected_rtl(c,rtl,o,proof=True);p=sat_reset(y,proof,projected_reference(c,ref,o),'equal-data');print('source SAT',p['proved'],flush=True)
+s=projected_rtl(c,rtl,o);s,n=re.subn(r'(?m)^(logic \[7:0\] mem_words \[0:\d+\];)',r'(* ram_style="block", no_rw_check *) \1',s);assert n==1
+q=Path('../glyph-masked-bram-probe');q.mkdir(exist_ok=False);(q/'impl.sv').write_text(s);(q/'full.sv').write_text(rtl);(q/'full-ref.sv').write_text(ref);(q/'source-certificate.json').write_text(json.dumps(c));(q/'observation.json').write_text(json.dumps(o));(q/'source.glyph').write_text(generate(1));env=dict(os.environ);env['PATH']=str(Path(y).parent)+os.pathsep+env.get('PATH','');rr=subprocess.run([y,'-Q','-T','-p','read_verilog -sv impl.sv; synth_ice40 -top glyph_observed; tee -o stat.json stat -json; write_verilog -noattr netlist.v'],cwd=q,capture_output=True,text=True,env=env,timeout=120);(q/'map.log').write_text(rr.stdout+rr.stderr);print('map return',rr.returncode,flush=True)
+if rr.returncode:print(rr.stderr[-1500:],flush=True)
+else:
+ stat=json.loads((q/'stat.json').read_text())['design']['num_cells_by_type'];print(stat,flush=True);rr=subprocess.run([y,'-Q','-T','-p','read_verilog -lib +/ice40/cells_sim.v; read_verilog -sv netlist.v; hierarchy -check -top glyph_observed; proc; write_json design.json'],cwd=q,capture_output=True,text=True,timeout=120);assert rr.returncode==0;m=json.loads((q/'design.json').read_text())['modules']['glyph_observed'];print([(n,c['parameters']['READ_MODE'],c['parameters']['WRITE_MODE'],c['connections']['MASK']) for n,c in m['cells'].items() if c['type']=='SB_RAM40_4K'],flush=True)

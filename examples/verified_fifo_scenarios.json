@@ -1,0 +1,375 @@
+{
+  "format": "glyph.verified-graph.scenarios.v1",
+  "components": {
+    "control": {
+      "backend": "finite",
+      "queries": [
+        {
+          "name": "impossible_flags",
+          "terms": [
+            {
+              "field": "empty",
+              "value": true
+            },
+            {
+              "field": "full",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "data": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "outbit0",
+          "fields": [
+            "out0"
+          ],
+          "value": true
+        },
+        {
+          "name": "memory_parity",
+          "fields": [
+            "m0b0",
+            "m1b0",
+            "m2b0",
+            "m3b0"
+          ],
+          "value": true
+        },
+        {
+          "name": "out_parity",
+          "fields": [
+            "out0",
+            "out1",
+            "out2",
+            "out3",
+            "out4",
+            "out5",
+            "out6",
+            "out7"
+          ],
+          "value": true
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "fill-stall-transfer-drain",
+      "ticks": 100000000,
+      "initial_state": {
+        "control": {
+          "w0": false,
+          "w1": false,
+          "r0": false,
+          "r1": false,
+          "empty": true,
+          "full": false,
+          "mid0": false,
+          "mid1": false
+        },
+        "data": {
+          "m0b0": false,
+          "m0b1": false,
+          "m0b2": false,
+          "m0b3": false,
+          "m0b4": false,
+          "m0b5": false,
+          "m0b6": false,
+          "m0b7": false,
+          "m1b0": false,
+          "m1b1": false,
+          "m1b2": false,
+          "m1b3": false,
+          "m1b4": false,
+          "m1b5": false,
+          "m1b6": false,
+          "m1b7": false,
+          "m2b0": false,
+          "m2b1": false,
+          "m2b2": false,
+          "m2b3": false,
+          "m2b4": false,
+          "m2b5": false,
+          "m2b6": false,
+          "m2b7": false,
+          "m3b0": false,
+          "m3b1": false,
+          "m3b2": false,
+          "m3b3": false,
+          "m3b4": false,
+          "m3b5": false,
+          "m3b6": false,
+          "m3b7": false,
+          "out0": false,
+          "out1": false,
+          "out2": false,
+          "out3": false,
+          "out4": false,
+          "out5": false,
+          "out6": false,
+          "out7": false
+        }
+      },
+      "initial_input": {
+        "req": {
+          "reset": false,
+          "push": true,
+          "pop": false
+        },
+        "payload": {
+          "b0": true,
+          "b1": false,
+          "b2": true,
+          "b3": false,
+          "b4": false,
+          "b5": true,
+          "b6": false,
+          "b7": true
+        }
+      },
+      "events": [
+        {
+          "tick": 1003,
+          "set": {
+            "req": {
+              "reset": false,
+              "push": true,
+              "pop": true
+            },
+            "payload": {
+              "b0": true,
+              "b1": true,
+              "b2": true,
+              "b3": false,
+              "b4": true,
+              "b5": true,
+              "b6": false,
+              "b7": false
+            }
+          }
+        },
+        {
+          "tick": 50000003,
+          "set": {
+            "req": {
+              "reset": false,
+              "push": false,
+              "pop": true
+            },
+            "payload": {
+              "b0": false,
+              "b1": false,
+              "b2": false,
+              "b3": false,
+              "b4": false,
+              "b5": false,
+              "b6": false,
+              "b7": false
+            }
+          }
+        },
+        {
+          "tick": 80000000,
+          "set": {
+            "req": {
+              "reset": false,
+              "push": false,
+              "pop": false
+            },
+            "payload": {
+              "b0": false,
+              "b1": false,
+              "b2": false,
+              "b3": false,
+              "b4": false,
+              "b5": false,
+              "b6": false,
+              "b7": false
+            }
+          }
+        }
+      ],
+      "assertions": {
+        "control": [
+          {
+            "name": "flags_never_both",
+            "kind": "query_never",
+            "query": "impossible_flags"
+          }
+        ],
+        "data": []
+      }
+    },
+    {
+      "name": "wrap-reset-and-full-duplex",
+      "ticks": 100000000,
+      "initial_state": {
+        "control": {
+          "w0": false,
+          "w1": true,
+          "r0": false,
+          "r1": true,
+          "empty": false,
+          "full": true,
+          "mid0": false,
+          "mid1": false
+        },
+        "data": {
+          "m0b0": true,
+          "m0b1": false,
+          "m0b2": false,
+          "m0b3": false,
+          "m0b4": true,
+          "m0b5": false,
+          "m0b6": false,
+          "m0b7": false,
+          "m1b0": false,
+          "m1b1": true,
+          "m1b2": false,
+          "m1b3": false,
+          "m1b4": false,
+          "m1b5": true,
+          "m1b6": false,
+          "m1b7": false,
+          "m2b0": true,
+          "m2b1": true,
+          "m2b2": false,
+          "m2b3": false,
+          "m2b4": true,
+          "m2b5": true,
+          "m2b6": false,
+          "m2b7": false,
+          "m3b0": false,
+          "m3b1": false,
+          "m3b2": true,
+          "m3b3": false,
+          "m3b4": false,
+          "m3b5": false,
+          "m3b6": true,
+          "m3b7": false,
+          "out0": false,
+          "out1": false,
+          "out2": false,
+          "out3": true,
+          "out4": false,
+          "out5": false,
+          "out6": false,
+          "out7": true
+        }
+      },
+      "initial_input": {
+        "req": {
+          "reset": false,
+          "push": true,
+          "pop": true
+        },
+        "payload": {
+          "b0": false,
+          "b1": true,
+          "b2": true,
+          "b3": true,
+          "b4": true,
+          "b5": true,
+          "b6": true,
+          "b7": true
+        }
+      },
+      "events": [
+        {
+          "tick": 98765,
+          "set": {
+            "req": {
+              "reset": false,
+              "push": true,
+              "pop": false
+            },
+            "payload": {
+              "b0": true,
+              "b1": false,
+              "b2": false,
+              "b3": true,
+              "b4": false,
+              "b5": true,
+              "b6": false,
+              "b7": true
+            }
+          }
+        },
+        {
+          "tick": 29000000,
+          "set": {
+            "req": {
+              "reset": true,
+              "push": true,
+              "pop": true
+            },
+            "payload": {
+              "b0": false,
+              "b1": false,
+              "b2": false,
+              "b3": false,
+              "b4": false,
+              "b5": false,
+              "b6": false,
+              "b7": false
+            }
+          }
+        },
+        {
+          "tick": 29000001,
+          "set": {
+            "req": {
+              "reset": false,
+              "push": true,
+              "pop": false
+            },
+            "payload": {
+              "b0": false,
+              "b1": true,
+              "b2": false,
+              "b3": true,
+              "b4": true,
+              "b5": false,
+              "b6": true,
+              "b7": false
+            }
+          }
+        },
+        {
+          "tick": 30000007,
+          "set": {
+            "req": {
+              "reset": false,
+              "push": true,
+              "pop": true
+            },
+            "payload": {
+              "b0": true,
+              "b1": true,
+              "b2": false,
+              "b3": false,
+              "b4": false,
+              "b5": false,
+              "b6": true,
+              "b7": true
+            }
+          }
+        }
+      ],
+      "assertions": {
+        "control": [
+          {
+            "name": "flags_never_both",
+            "kind": "query_never",
+            "query": "impossible_flags"
+          }
+        ],
+        "data": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+source mask and logical collision free
+source SAT True
+map return 0
+{'$scopeinfo': 2, 'SB_DFFESR': 2, 'SB_LUT4': 10, 'SB_RAM40_4K': 1}
+[('u.mem_words.0.0', '01', '00', [32, 31, 30, 29, 32, 31, 30, 29, 32, 31, 30, 29, 32, 31, 30, 29])]

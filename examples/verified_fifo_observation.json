@@ -1,0 +1,44 @@
+{
+  "fields": [
+    [
+      "control",
+      "empty"
+    ],
+    [
+      "control",
+      "full"
+    ],
+    [
+      "data",
+      "out0"
+    ],
+    [
+      "data",
+      "out1"
+    ],
+    [
+      "data",
+      "out2"
+    ],
+    [
+      "data",
+      "out3"
+    ],
+    [
+      "data",
+      "out4"
+    ],
+    [
+      "data",
+      "out5"
+    ],
+    [
+      "data",
+      "out6"
+    ],
+    [
+      "data",
+      "out7"
+    ]
+  ]
+}

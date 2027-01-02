@@ -1,0 +1,38 @@
+*Chunk(p0:B,p1:B,p2:B,p3:B,p4:B,p5:B,p6:B,p7:B)
+*State(data:Chunk,flag:B)
+*Request(word:Chunk,gate:B,marker:B)
+>carry(a:B,b:B,c:B):B
+  _ >> (a&b)|((a!=b)&c)
+>r0(s:Chunk,x:Chunk):B
+  _ >> (s.p0!=x.p0)
+>c1(s:Chunk,x:Chunk):B
+  _ >> carry(s.p0,x.p0,false)
+>r1(s:Chunk,x:Chunk):B
+  _ >> ((s.p1!=x.p1)!=c1(s,x))
+>c2(s:Chunk,x:Chunk):B
+  _ >> carry(s.p1,x.p1,c1(s,x))
+>r2(s:Chunk,x:Chunk):B
+  _ >> ((s.p2!=x.p2)!=c2(s,x))
+>c3(s:Chunk,x:Chunk):B
+  _ >> carry(s.p2,x.p2,c2(s,x))
+>r3(s:Chunk,x:Chunk):B
+  _ >> ((s.p3!=x.p3)!=c3(s,x))
+>c4(s:Chunk,x:Chunk):B
+  _ >> carry(s.p3,x.p3,c3(s,x))
+>r4(s:Chunk,x:Chunk):B
+  _ >> ((s.p4!=x.p4)!=c4(s,x))
+>c5(s:Chunk,x:Chunk):B
+  _ >> carry(s.p4,x.p4,c4(s,x))
+>r5(s:Chunk,x:Chunk):B
+  _ >> ((s.p5!=x.p5)!=c5(s,x))
+>c6(s:Chunk,x:Chunk):B
+  _ >> carry(s.p5,x.p5,c5(s,x))
+>r6(s:Chunk,x:Chunk):B
+  _ >> ((s.p6!=x.p6)!=c6(s,x))
+>c7(s:Chunk,x:Chunk):B
+  _ >> carry(s.p6,x.p6,c6(s,x))
+>r7(s:Chunk,x:Chunk):B
+  _ >> ((s.p7!=x.p7)!=c7(s,x))
+>step(s:State,x:Request):State
+  x.gate >> State(Chunk(r0(s.data,x.word),r1(s.data,x.word),r2(s.data,x.word),r3(s.data,x.word),r4(s.data,x.word),r5(s.data,x.word),r6(s.data,x.word),r7(s.data,x.word)),x.marker)
+  _ >> State(s.data,x.marker)

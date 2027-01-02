@@ -1,0 +1,286 @@
+{
+  "periods": [
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    4,
+    6
+  ],
+  "state_bits": 40,
+  "factors": 8,
+  "global_period": 1041872676,
+  "global_state_input_combinations": 72057594037927936,
+  "local_transitions": 1024,
+  "prepare_ms": 718.0549419999807,
+  "queries": [
+    {
+      "name": "overlap0",
+      "terms": [
+        {
+          "field": "c0b3",
+          "value": true
+        },
+        {
+          "field": "c3b4",
+          "value": true
+        }
+      ]
+    },
+    {
+      "name": "overlap1",
+      "terms": [
+        {
+          "field": "c1b2",
+          "value": true
+        },
+        {
+          "field": "c4b1",
+          "value": false
+        }
+      ]
+    },
+    {
+      "name": "overlap2",
+      "terms": [
+        {
+          "field": "c2b4",
+          "value": true
+        },
+        {
+          "field": "c5b4",
+          "value": true
+        }
+      ]
+    },
+    {
+      "name": "overlap3",
+      "terms": [
+        {
+          "field": "c6b0",
+          "value": true
+        },
+        {
+          "field": "c7b1",
+          "value": true
+        }
+      ]
+    },
+    {
+      "name": "overlap4",
+      "terms": [
+        {
+          "field": "c2b0",
+          "value": true
+        },
+        {
+          "field": "c2b4",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "workloads": {
+    "constant100M": {
+      "ticks": 100000000,
+      "events": 0,
+      "observed": {
+        "overlap0": {
+          "count": 11705682,
+          "first_tick": 21
+        },
+        "overlap1": {
+          "count": 24340771,
+          "first_tick": 4
+        },
+        "overlap2": {
+          "count": 7640068,
+          "first_tick": 16
+        },
+        "overlap3": {
+          "count": 16666667,
+          "first_tick": 3
+        },
+        "overlap4": {
+          "count": 5263158,
+          "first_tick": 17
+        }
+      },
+      "full_bytes": 168,
+      "sparse_bytes": 168,
+      "output_sha256": "a932edfb04a14aafd9ea91a535e81e35278cc5e1c757a859f5a7d4cc29252af1",
+      "median_ms": {
+        "glyph-sparse": 4.596127000013439,
+        "glyph-full": 4.423947000077533,
+        "cpp-tick": 5745.420641999999,
+        "cpp-hand-routed": 5.546954000010373
+      },
+      "raw_ms": {
+        "glyph-sparse": [
+          3.2390860000077737,
+          5.4494459999432365,
+          4.596127000013439,
+          5.719525000017711,
+          3.7125310000192258
+        ],
+        "glyph-full": [
+          2.654551999967225,
+          6.6450729999587566,
+          4.423947000077533,
+          4.442390000008345,
+          3.1887190000361443
+        ],
+        "cpp-tick": [
+          5416.028220000044,
+          5623.833629000046,
+          6190.795570999967,
+          5745.420641999999,
+          6520.166162999999
+        ],
+        "cpp-hand-routed": [
+          5.546954000010373,
+          8.312283999998726,
+          14.014722000069924,
+          3.983880999953726,
+          3.3293019999973694
+        ]
+      }
+    },
+    "sparse100M": {
+      "ticks": 100000000,
+      "events": 1000,
+      "observed": {
+        "overlap0": {
+          "count": 10536757,
+          "first_tick": 21
+        },
+        "overlap1": {
+          "count": 26011567,
+          "first_tick": 200004
+        },
+        "overlap2": {
+          "count": 7297613,
+          "first_tick": 16
+        },
+        "overlap3": {
+          "count": 8766664,
+          "first_tick": 3
+        },
+        "overlap4": {
+          "count": 5078944,
+          "first_tick": 17
+        }
+      },
+      "full_bytes": 40168,
+      "sparse_bytes": 14840,
+      "output_sha256": "ce63b04b71ae9614fb2b765463a39199acff2eb7d157c684136a5ab22d94aea8",
+      "median_ms": {
+        "glyph-sparse": 5.1688619998913055,
+        "glyph-full": 3.6567469999226887,
+        "cpp-tick": 5262.437748000025,
+        "cpp-hand-routed": 5.52310699993086
+      },
+      "raw_ms": {
+        "glyph-sparse": [
+          3.4317170000122132,
+          5.826054999943153,
+          5.1688619998913055,
+          3.286126999910266,
+          5.925626000021111
+        ],
+        "glyph-full": [
+          3.3583450000378434,
+          5.181946999982756,
+          4.6134220000340065,
+          3.6490049999429175,
+          3.6567469999226887
+        ],
+        "cpp-tick": [
+          5819.681895000031,
+          5381.504194000058,
+          4261.939709999979,
+          4383.344717,
+          5262.437748000025
+        ],
+        "cpp-hand-routed": [
+          7.327024000005622,
+          5.52310699993086,
+          6.0477800000171555,
+          4.690209000045797,
+          4.505378999965615
+        ]
+      }
+    },
+    "dense1M": {
+      "ticks": 1000000,
+      "events": 100000,
+      "observed": {
+        "overlap0": {
+          "count": 92253,
+          "first_tick": 21
+        },
+        "overlap1": {
+          "count": 232631,
+          "first_tick": 4
+        },
+        "overlap2": {
+          "count": 57648,
+          "first_tick": 55
+        },
+        "overlap3": {
+          "count": 67943,
+          "first_tick": 343
+        },
+        "overlap4": {
+          "count": 43941,
+          "first_tick": 37
+        }
+      },
+      "full_bytes": 4000168,
+      "sparse_bytes": 1456784,
+      "output_sha256": "e830599c321c54b2e448677623963ec171fff85e124862843e288ecd622dddda",
+      "median_ms": {
+        "glyph-sparse": 74.1987369999606,
+        "glyph-full": 100.7444880001458,
+        "cpp-tick": 110.87677199998325,
+        "cpp-hand-routed": 58.07962299991232
+      },
+      "raw_ms": {
+        "glyph-sparse": [
+          49.665099000094415,
+          74.1987369999606,
+          62.85352899999452,
+          82.72332100000312,
+          76.6282689999116
+        ],
+        "glyph-full": [
+          100.7444880001458,
+          93.87362300003588,
+          97.75563099992723,
+          106.9327309999153,
+          110.26243399987834
+        ],
+        "cpp-tick": [
+          115.37722499997471,
+          106.20685399999275,
+          81.19133500008502,
+          110.87677199998325,
+          157.25659200006703
+        ],
+        "cpp-hand-routed": [
+          65.5336699999225,
+          58.07962299991232,
+          43.03823999998713,
+          57.34867799992571,
+          66.94438699992133
+        ]
+      }
+    }
+  },
+  "glyph_build_ms": 7727.618858999904,
+  "glyph_binary_bytes": 137840,
+  "cpp_build_ms": 1301.7887409999958,
+  "cpp_binary_bytes": 27104
+}

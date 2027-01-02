@@ -1,0 +1,82 @@
+{
+  "mode": "glyph_ice40_load_portfolio_v1",
+  "objective": "lut",
+  "source_precluded": {},
+  "accepted": [
+    {
+      "strategy": "structural",
+      "lut4": 27,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "47e193bc1aa96da1a9949c9f684b3b23529fae303295108b85d1f1415a604490",
+      "source_certificate_sha256": "0e388da9425d31b8019d1bae0980bf1e17954030ae7f6fcc67f4506feb4c6d27",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "state-first",
+      "lut4": 372,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "cf9dfcb81e6e3339da0897e377a55507f33582106114ec86c57a0558b7e1dbc1",
+      "source_certificate_sha256": "f1f7ccf3cbf8bc50cd92ccacab1c648f829ca5fe6b099c7c4c33a091da54fef7",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "input-first",
+      "lut4": 470,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "6833b97d968d1c537c410c741cadd42957ff28e11627fa7485f79c463810a907",
+      "source_certificate_sha256": "bb20e347880dbe5a95d304bfb2359c3f08ef9d05c335826752318c5a0fcecb3d",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "shared-support",
+      "lut4": 28,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "e9d2aeecb7582fbae6c1edd228af611fcb71a0f1786bfd252b895a42b3da518e",
+      "source_certificate_sha256": "86f2a7fb81cc17618a7dc08bf5c6a8dfd52730369530b9d20ef430c4007833f4",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "term-frequency",
+      "lut4": 28,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "e9d2aeecb7582fbae6c1edd228af611fcb71a0f1786bfd252b895a42b3da518e",
+      "source_certificate_sha256": "fd72473981aaa237b5cbeaba2c8d7befbea4d331c01390190b1cf0f8e836950e",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "input-reverse",
+      "lut4": 237,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "64a30cbe83cda28e25f778f3b0dec09054a47208be2a3155c5ec317867c96dd5",
+      "source_certificate_sha256": "ead179e3b42e2418cca2989f44efc8c2cc593927322b7f722ebb9f76378a6c43",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "state-reverse",
+      "lut4": 80,
+      "flip_flops": 9,
+      "carry": 0,
+      "actual_netlist_sha256": "421dd57a05dd6cc199bb162f3b5fb15744f0b2449d2d6af6c36ebc6a36387c80",
+      "source_certificate_sha256": "7d20a981d6e0fbdefa441c50f2bb44d7346e8beaaf1396af84b1a9a13b3d89c1",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "modular-add",
+      "lut4": 18,
+      "flip_flops": 9,
+      "carry": 7,
+      "actual_netlist_sha256": "3a54c0b7bf4a154e1d91bfcbafbe2d7d08adada64757d44151f8d1997580fc6d",
+      "source_certificate_sha256": "22c5dff714870aadefef2de87ea3457bcf7e8097e463d6f7448341e22e050117",
+      "source_and_mapped_proof": true
+    }
+  ],
+  "selected": "modular-add",
+  "scope": "actual mapped LUT/FF/carry counts; no physical timing, area or power guarantee",
+  "function": "step"
+}

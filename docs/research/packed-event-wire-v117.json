@@ -1,0 +1,47 @@
+{
+  "exact": true,
+  "ticks": 1600000000,
+  "events": 24415,
+  "input_bytes": 1484,
+  "startup_ms": {
+    "json": 119.594789,
+    "packed-base64": 125.123184
+  },
+  "median_ms": {
+    "json": 45.898305,
+    "packed-base64": 16.610123
+  },
+  "samples_ms": {
+    "json": [
+      46.817266,
+      44.210946,
+      47.894754,
+      143.046394,
+      27.468844,
+      29.53815,
+      35.103131,
+      40.135026,
+      45.898305,
+      68.232864,
+      65.662059
+    ],
+    "packed-base64": [
+      45.704974,
+      16.610123,
+      20.022109,
+      16.410001,
+      8.962795,
+      6.877153,
+      8.688942,
+      7.852688,
+      21.523057,
+      25.886296,
+      18.988949
+    ]
+  },
+  "median_output_bytes": {
+    "json": 431049,
+    "packed-base64": 393386
+  },
+  "scope": "actual warmed pipe roundtrip including complete client decoding to same event tuples; preinstalled trusted plan and runtime"
+}

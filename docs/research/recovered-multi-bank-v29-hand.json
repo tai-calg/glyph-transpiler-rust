@@ -1,0 +1,75 @@
+{
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 457.1012799997334
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 390.5690730007336
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 420.322075000513
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "80b7e2e05bb91878dd0af6a7a290a1e71e54376935c2213ef74c5116c3c60b0f",
+    "reference_sha256": "2e476623a8b0fc9b6203d60e2382647c64c0982f007f49bac018a21150a220fb",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "stats": {
+    "num_wires": 108,
+    "num_wire_bits": 198,
+    "num_pub_wires": 16,
+    "num_pub_wire_bits": 96,
+    "num_ports": 4,
+    "num_port_bits": 55,
+    "num_memories": 0,
+    "num_memory_bits": 0,
+    "num_processes": 0,
+    "num_cells": 141,
+    "num_cells_by_type": {
+      "$_AND_": 62,
+      "$_DFFE_PP_": 39,
+      "$_NOT_": 4,
+      "$_OR_": 34,
+      "$_SDFFE_PP0P_": 2
+    }
+  },
+  "logic_depth_proxy": 5,
+  "synthesis_ms": 166.99596300077246,
+  "netlist_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 279.7142069994152
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 422.0253280000179
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 683.7867360000018
+      }
+    ],
+    "initial_data": "equal-data",
+    "rtl_sha256": "04df9389a696f63b1694f4b812f8c18d20bb76ea93ecd4f1751998600c4222fd",
+    "reference_sha256": "2e476623a8b0fc9b6203d60e2382647c64c0982f007f49bac018a21150a220fb",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "raw_cells": 141,
+  "metadata_cells": 0,
+  "logic_cells": 141,
+  "mapped_register_cells": 41
+}

@@ -1,0 +1,99 @@
+{
+  "exact": true,
+  "cases": 64,
+  "ticks_range": [
+    99999937,
+    100000000
+  ],
+  "period_range": [
+    7,
+    19
+  ],
+  "observations": [
+    "lo",
+    "hi",
+    "busy",
+    "ack",
+    "drop",
+    "accepted",
+    "phase"
+  ],
+  "glyph_cold_ms": [
+    {
+      "wall_ms": 250.16581700037932,
+      "prepare_ms": 10.393935999672976,
+      "execution_ms": 16.846214999532094,
+      "orbit_steps": 3192
+    },
+    {
+      "wall_ms": 247.12782700044045,
+      "prepare_ms": 11.897547001353814,
+      "execution_ms": 17.41247899917653,
+      "orbit_steps": 3192
+    },
+    {
+      "wall_ms": 298.4511560007377,
+      "prepare_ms": 18.764082000416238,
+      "execution_ms": 21.586836999631487,
+      "orbit_steps": 3192
+    }
+  ],
+  "glyph_cold_median_ms": 250.16581700037932,
+  "cpp_compile_ms": 1436.1341829990124,
+  "cpp_prebuilt_ms": {
+    "hand": 3.717547999258386,
+    "seq": 84397.74238999962
+  },
+  "cold_vs_prebuilt_sequential": 337.36720468836734,
+  "cold_vs_prebuilt_hand": 0.014860335611930342,
+  "source_partition": {
+    "mode": "glyph_source_bit_partition_v1",
+    "modular_vectors": [],
+    "orbit_shards": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "state_support": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        6
+      ]
+    ]
+  },
+  "scope": "nonarithmetic queue/service handshake virtual state transition, all seven bits, exact independent C++ assertions; not real I/O or general application"
+}

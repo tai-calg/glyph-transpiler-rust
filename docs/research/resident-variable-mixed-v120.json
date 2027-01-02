@@ -1,0 +1,85 @@
+{
+  "exact": true,
+  "scope": "same full 47-bit events and final state, preinstalled ABI13; ordinary tick one sample and strong same algorithm repeated; runtime build separate; full-field compiled comparison deferred after lengthy preparation attempt",
+  "runtime_build_ms": 4635.415991,
+  "prepare_medians_ms": {
+    "resident": 234.909761
+  },
+  "prepare_samples_ms": {
+    "resident": [
+      342.282365,
+      234.909761,
+      189.845155,
+      238.506748,
+      228.01429
+    ]
+  },
+  "workloads": {
+    "sparse": {
+      "ticks": 800000000,
+      "runs": 807,
+      "events": 159,
+      "median_ms": {
+        "tick_cpp": 7262.096907,
+        "strong_cpp": 0.136286,
+        "resident": 0.141794
+      },
+      "samples": {
+        "tick_cpp": [
+          7262.096907
+        ],
+        "strong_cpp": [
+          0.332943,
+          0.17223,
+          0.169205,
+          0.136286,
+          0.13226,
+          0.113121,
+          0.109115
+        ],
+        "resident": [
+          0.933881,
+          0.141794,
+          0.142115,
+          0.135925,
+          0.130558,
+          0.163197,
+          0.138709
+        ]
+      }
+    },
+    "fragmented": {
+      "ticks": 800000,
+      "runs": 5255,
+      "events": 48603,
+      "median_ms": {
+        "tick_cpp": 26.194277,
+        "strong_cpp": 17.936508,
+        "resident": 43.025555
+      },
+      "samples": {
+        "tick_cpp": [
+          26.194277
+        ],
+        "strong_cpp": [
+          52.728188,
+          42.951783,
+          16.689783,
+          17.936508,
+          49.567311,
+          17.667681,
+          17.804188
+        ],
+        "resident": [
+          31.483612,
+          43.66439,
+          43.025555,
+          44.153099,
+          18.34249,
+          42.497947,
+          43.595937
+        ]
+      }
+    }
+  }
+}

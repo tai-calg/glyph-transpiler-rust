@@ -1,0 +1,101 @@
+{
+  "exact": true,
+  "workload": "two independent 2/3-period finite roots drive 63-bit data; two 100M ticks; 11 exact observations",
+  "cpp_compile_ms": 1034.7501590003958,
+  "glyph_prepare_ms": 44.4748449999679,
+  "raw_ms": {
+    "cpp_tick": [
+      1202.268643000025,
+      1251.19369299955,
+      1621.1039669997263
+    ],
+    "cpp_hand": [
+      4.670053000154439,
+      5.0990859999728855,
+      13.105045999509457
+    ],
+    "glyph_session": [
+      15.640726999663457,
+      3.531436999764992,
+      50.73640299997351
+    ],
+    "glyph_cli": [
+      481.35493000063434,
+      347.63795800063235,
+      684.7657420003088
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 1251.19369299955,
+    "cpp_hand": 5.0990859999728855,
+    "glyph_session": 15.640726999663457,
+    "glyph_cli": 481.35493000063434
+  },
+  "speedup_vs_tick": {
+    "glyph_session": 79.99587826233858,
+    "glyph_cli": 2.5993162529734577
+  },
+  "speedup_vs_hand": 0.326013362427629,
+  "diagnostic": [
+    [
+      {
+        "segments": 1,
+        "root_orbits": 2,
+        "roots": 2,
+        "data_children": 1,
+        "max_projected_period": 6,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0
+      },
+      {
+        "segments": 3,
+        "root_orbits": 4,
+        "roots": 2,
+        "data_children": 1,
+        "max_projected_period": 6,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "root_orbits": 0,
+        "roots": 2,
+        "data_children": 1,
+        "max_projected_period": 6,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0
+      },
+      {
+        "segments": 3,
+        "root_orbits": 0,
+        "roots": 2,
+        "data_children": 1,
+        "max_projected_period": 6,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "root_orbits": 0,
+        "roots": 2,
+        "data_children": 1,
+        "max_projected_period": 6,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0
+      },
+      {
+        "segments": 3,
+        "root_orbits": 0,
+        "roots": 2,
+        "data_children": 1,
+        "max_projected_period": 6,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0
+      }
+    ]
+  ]
+}

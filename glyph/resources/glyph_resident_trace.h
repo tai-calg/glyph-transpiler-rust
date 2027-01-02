@@ -1,0 +1,32 @@
+#ifndef GLYPH_RESIDENT_TRACE_H
+#define GLYPH_RESIDENT_TRACE_H
+#include <stdint.h>
+#include <stddef.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+#define GLYPH_RESIDENT_MAX_TICKS 100000000u
+#define GLYPH_RESIDENT_MAX_GROUPS 64u
+#define GLYPH_RESIDENT_ABI 1u
+/* Plan blob must remain immutable, readable and alive until all calls end.
+ * The source proof checker must establish plan provenance independently.
+ * Native init checks structural limits and exact internal recurrences,
+ * not equality to a source file. Context may be shared read-only.
+ */
+typedef struct {uint64_t sm,im;const uint8_t *data;uint32_t rows,levels;uint16_t mask;uint8_t sb,ib,ss,is,sc,ic;} glyph_resident_group;
+typedef struct {uint64_t sm,im,projection;uint32_t magic,ng,pulse_group;uint8_t pulse,pulse_local,sample_bytes;glyph_resident_group group[GLYPH_RESIDENT_MAX_GROUPS];} glyph_resident_ctx;
+typedef struct {uint32_t ticks;uint64_t input;} glyph_resident_run;
+typedef struct {uint32_t tick;uint64_t state;} glyph_resident_event;
+unsigned glyph_resident_abi(void);
+size_t glyph_resident_context_size(void);
+int glyph_resident_init(glyph_resident_ctx *ctx,const void *blob,size_t bytes);
+/* samples/pattern are native unsigned elements of width ctx->sample_bytes.
+ * Input, ctx, plan, scratch, outputs disjoint. Errors leave final/written
+ * unchanged; scratch can be partial and must be discarded. */
+int glyph_resident_samples(const glyph_resident_ctx*,uint64_t,const void*,size_t,glyph_resident_event*,size_t,uint64_t*,size_t*);
+int glyph_resident_runs(const glyph_resident_ctx*,uint64_t,const glyph_resident_run*,size_t,glyph_resident_event*,size_t,uint64_t*,size_t*);
+int glyph_resident_periodic(const glyph_resident_ctx*,uint64_t,const void*,size_t,uint32_t,uint32_t,glyph_resident_event*,size_t,uint64_t*,size_t*);
+#ifdef __cplusplus
+}
+#endif
+#endif

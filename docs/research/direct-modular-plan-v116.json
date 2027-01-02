@@ -1,0 +1,141 @@
+{
+  "exact": true,
+  "ticks": 1600000000,
+  "events": 24415,
+  "cpp_tick_one_ms": 3271.639519,
+  "cpp_strong_one_ms": 20.169061,
+  "scopes": {
+    "canonical": "glyph_boolean_rtl_source_bdd_v1",
+    "direct": "glyph.typed-modular-dag-source-v1",
+    "cross_checked": "glyph.typed-modular-dag-source-v1"
+  },
+  "prepared_samples": {
+    "canonical": [
+      {
+        "prepare_ms": 210.454211,
+        "prepare_and_result_ms": 221.956684
+      },
+      {
+        "prepare_ms": 130.511597,
+        "prepare_and_result_ms": 142.126641
+      },
+      {
+        "prepare_ms": 132.040838,
+        "prepare_and_result_ms": 155.543527
+      },
+      {
+        "prepare_ms": 144.670504,
+        "prepare_and_result_ms": 157.752615
+      },
+      {
+        "prepare_ms": 139.979145,
+        "prepare_and_result_ms": 165.078597
+      },
+      {
+        "prepare_ms": 131.522304,
+        "prepare_and_result_ms": 144.189898
+      },
+      {
+        "prepare_ms": 132.244005,
+        "prepare_and_result_ms": 145.10396
+      }
+    ],
+    "direct": [
+      {
+        "prepare_ms": 47.763954,
+        "prepare_and_result_ms": 68.699032
+      },
+      {
+        "prepare_ms": 55.756282,
+        "prepare_and_result_ms": 67.669957
+      },
+      {
+        "prepare_ms": 46.065978,
+        "prepare_and_result_ms": 58.720703
+      },
+      {
+        "prepare_ms": 44.695997,
+        "prepare_and_result_ms": 57.769144
+      },
+      {
+        "prepare_ms": 45.420922,
+        "prepare_and_result_ms": 58.270742
+      },
+      {
+        "prepare_ms": 46.271729,
+        "prepare_and_result_ms": 70.141962
+      },
+      {
+        "prepare_ms": 60.389905,
+        "prepare_and_result_ms": 72.999481
+      }
+    ],
+    "cross_checked": [
+      {
+        "prepare_ms": 144.781182,
+        "prepare_and_result_ms": 157.438761
+      },
+      {
+        "prepare_ms": 144.514669,
+        "prepare_and_result_ms": 166.975383
+      },
+      {
+        "prepare_ms": 161.00502,
+        "prepare_and_result_ms": 173.772765
+      },
+      {
+        "prepare_ms": 158.021051,
+        "prepare_and_result_ms": 171.921157
+      },
+      {
+        "prepare_ms": 155.027557,
+        "prepare_and_result_ms": 169.019401
+      },
+      {
+        "prepare_ms": 181.427764,
+        "prepare_and_result_ms": 207.185852
+      },
+      {
+        "prepare_ms": 144.284802,
+        "prepare_and_result_ms": 170.706852
+      }
+    ]
+  },
+  "prepared_medians": {
+    "canonical": {
+      "prepare_ms": 132.244005,
+      "prepare_and_result_ms": 155.543527
+    },
+    "direct": {
+      "prepare_ms": 46.271729,
+      "prepare_and_result_ms": 67.669957
+    },
+    "cross_checked": {
+      "prepare_ms": 155.027557,
+      "prepare_and_result_ms": 170.706852
+    }
+  },
+  "cli_samples_ms": {
+    "canonical": [
+      530.042476,
+      706.332351,
+      642.002509
+    ],
+    "direct": [
+      531.956203,
+      397.768371,
+      369.726835
+    ],
+    "cross_checked": [
+      594.190286,
+      591.666932,
+      917.497559
+    ]
+  },
+  "cli_medians_ms": {
+    "canonical": 642.002509,
+    "direct": 397.768371,
+    "cross_checked": 594.190286
+  },
+  "scope": "explicit direct typed DAG proof vs canonical BDD and crosschecked; full output of 16 independent cases, actual CLI includes startup and JSON; runtime preinstalled"
+}

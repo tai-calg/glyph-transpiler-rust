@@ -1,0 +1,17 @@
+*Phase(p0:B,p1:B,p2:B,p3:B,p4:B,p5:B,p6:B,p7:B)
+*Request(clear:B,enable:B)
+>phase(s:Phase,x:Request):Phase
+  x.clear >> Phase(true,false,false,false,false,false,false,false)
+  x.enable >> Phase(s.p7,s.p0,s.p1,s.p2,s.p3,s.p4,s.p5,s.p6)
+  _ >> s
+*Data(b0:B,b1:B,b2:B,b3:B,b4:B,b5:B,b6:B,b7:B,ready:B)
+*Drive(clear:B,enable:B,bit:B,finish:B)
+>shift(s:Data,x:Drive):Data
+  x.clear >> Data(false,false,false,false,false,false,false,false,false)
+  x.enable >> Data(x.bit,s.b0,s.b1,s.b2,s.b3,s.b4,s.b5,s.b6,x.finish)
+  _ >> Data(s.b0,s.b1,s.b2,s.b3,s.b4,s.b5,s.b6,s.b7,false)
+*Serial(bit:B)
+*Top(control:Phase,data:Data)
+*Input(req:Request,serial:Serial)
+>step(s:Top,x:Input):Top
+  _ >> Top(phase(s.control,x.req),shift(s.data,Drive(x.req.clear,x.req.enable,x.serial.bit,s.control.p7)))

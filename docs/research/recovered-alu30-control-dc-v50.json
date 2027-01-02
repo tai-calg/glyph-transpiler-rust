@@ -1,0 +1,50 @@
+{
+  "mode": "glyph_ice40_load_portfolio_v1",
+  "objective": "lut",
+  "source_precluded": {
+    "unpartitioned-source": "ANF term budget",
+    "partitioned-source": "ANF term budget",
+    "source-inline-budget": "conservative source inline occurrence estimate 15899 > 12000; use shared structural gate lowering"
+  },
+  "accepted": [
+    {
+      "strategy": "bdd-dag-structural",
+      "lut4": 175,
+      "flip_flops": 31,
+      "carry": 0,
+      "actual_netlist_sha256": "d39f0316f377ff4ab4c8e66b562910f509e6eec105abc99063ec2928068209b3",
+      "source_certificate_sha256": "4ec7a985295e7fa1e155c95ed1bf023205d0fe4873e0212acfb4087194938d92",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "bdd-dag-alu",
+      "lut4": 152,
+      "flip_flops": 31,
+      "carry": 58,
+      "actual_netlist_sha256": "2329a3e26896a9f32918bfd8f47f1654ac3e0623086ed5255e3028bd6e2762f0",
+      "source_certificate_sha256": "cb93d59ea47e05e75f50c10025ac7f1c08b1c1eb13a23fa38ec639c0c3e9958a",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "bdd-dag-alu-shared",
+      "lut4": 92,
+      "flip_flops": 31,
+      "carry": 29,
+      "actual_netlist_sha256": "ccf95d8b1815d02e06dd8c8ef3c3a03ebd6d515080ecc82978aa74f6c4f49ca4",
+      "source_certificate_sha256": "4209cee39884f66a0ed99854bb68788e2cd7b77b5d3b49002e42ca6e3926b054",
+      "source_and_mapped_proof": true
+    },
+    {
+      "strategy": "bdd-dag-alu-shared-dc",
+      "lut4": 91,
+      "flip_flops": 31,
+      "carry": 29,
+      "actual_netlist_sha256": "4b0f100a6c10e3124abaaa87e717c907caa6a35ae8f29b45357b512a6f8e64d7",
+      "source_certificate_sha256": "a444875b47699cbeeb4b1c44d6b0d3981f6e15cd952605f3aa54840550df6b2c",
+      "source_and_mapped_proof": true
+    }
+  ],
+  "selected": "bdd-dag-alu-shared-dc",
+  "scope": "actual mapped LUT/FF/carry counts; no physical timing, area or power guarantee",
+  "function": "step"
+}

@@ -341,3 +341,8 @@ def enhance_editor_completion_html(html: str) -> str:
 
 
 __all__ = ["enhance_editor_completion_html"]
+
+# Install the production enhancement before any consumer receives this module.
+from .editor_completion_fast_publication import install_exact_completion_fast_publication as _install
+_install()
+del _install

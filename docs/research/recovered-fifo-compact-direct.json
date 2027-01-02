@@ -1,0 +1,528 @@
+{
+  "qualified": true,
+  "transition_strategy": "minimized",
+  "controller_original_bits": 8,
+  "controller_compact_bits": 5,
+  "reachable_controller_states": 20,
+  "total_register_bits": 45,
+  "synchronizing_inputs": 4,
+  "preparation_ms": 3169.4923720001498,
+  "candidates": [
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoder_cost_proxy": 74,
+      "transition_cost_proxy": 136,
+      "cells": 280,
+      "cells_by_type": {
+        "$_AND_": 73,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 81,
+        "$_NOT_": 23,
+        "$_OR_": 48,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 379.5966689999659,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "decoder_cost_proxy": 74,
+      "transition_cost_proxy": 140,
+      "cells": 281,
+      "cells_by_type": {
+        "$_AND_": 74,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 82,
+        "$_NOT_": 20,
+        "$_OR_": 49,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 365.39935800010426,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 150,
+      "cells": 283,
+      "cells_by_type": {
+        "$_AND_": 65,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 82,
+        "$_NOT_": 20,
+        "$_OR_": 61,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 341.2176809997618,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 134,
+      "cells": 289,
+      "cells_by_type": {
+        "$_AND_": 70,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 83,
+        "$_NOT_": 18,
+        "$_OR_": 63,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 368.30912999994325,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 172,
+      "cells": 256,
+      "cells_by_type": {
+        "$_AND_": 46,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 97,
+        "$_NOT_": 19,
+        "$_OR_": 38,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 365.76407999973526,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 146,
+      "cells": 258,
+      "cells_by_type": {
+        "$_AND_": 49,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 98,
+        "$_NOT_": 18,
+        "$_OR_": 38,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 339.42105599999195,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 130,
+      "cells": 277,
+      "cells_by_type": {
+        "$_AND_": 66,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 82,
+        "$_NOT_": 17,
+        "$_OR_": 56,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 329.8637529996995,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 114,
+      "cells": 278,
+      "cells_by_type": {
+        "$_AND_": 64,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 84,
+        "$_NOT_": 19,
+        "$_OR_": 54,
+        "$_XOR_": 11,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 309.0285949997451,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 132,
+      "cells": 255,
+      "cells_by_type": {
+        "$_AND_": 41,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 98,
+        "$_NOT_": 19,
+        "$_OR_": 42,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 334.22799800018765,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 140,
+      "cells": 254,
+      "cells_by_type": {
+        "$_AND_": 44,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 96,
+        "$_NOT_": 19,
+        "$_OR_": 39,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 446.0308369998529,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 123,
+      "cells": 246,
+      "cells_by_type": {
+        "$_AND_": 46,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 96,
+        "$_NOT_": 15,
+        "$_OR_": 33,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 8,
+      "synthesis_ms": 370.4400550000173,
+      "netlist_sat_not_run": false,
+      "netlist_equivalent_qualified": true
+    },
+    {
+      "bits": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 126,
+      "cells": 254,
+      "cells_by_type": {
+        "$_AND_": 43,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 101,
+        "$_NOT_": 18,
+        "$_OR_": 37,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 8,
+      "synthesis_ms": 361.5586330001861,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 134,
+      "cells": 281,
+      "cells_by_type": {
+        "$_AND_": 73,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 84,
+        "$_NOT_": 20,
+        "$_OR_": 48,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 8,
+      "synthesis_ms": 414.5097169998735,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "decoder_cost_proxy": 62,
+      "transition_cost_proxy": 175,
+      "cells": 271,
+      "cells_by_type": {
+        "$_AND_": 53,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 100,
+        "$_NOT_": 21,
+        "$_OR_": 43,
+        "$_XOR_": 8,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 9,
+      "synthesis_ms": 443.34375500011447,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 122,
+      "cells": 287,
+      "cells_by_type": {
+        "$_AND_": 68,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 81,
+        "$_NOT_": 21,
+        "$_OR_": 61,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 8,
+      "synthesis_ms": 456.48570599996674,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 131,
+      "cells": 282,
+      "cells_by_type": {
+        "$_AND_": 67,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 83,
+        "$_NOT_": 20,
+        "$_OR_": 56,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 8,
+      "synthesis_ms": 489.6934829998827,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 97,
+      "cells": 265,
+      "cells_by_type": {
+        "$_AND_": 63,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 88,
+        "$_NOT_": 21,
+        "$_OR_": 37,
+        "$_XOR_": 10,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 394.8025699996833,
+      "netlist_sat_not_run": true
+    },
+    {
+      "bits": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "decoder_cost_proxy": 51,
+      "transition_cost_proxy": 125,
+      "cells": 274,
+      "cells_by_type": {
+        "$_AND_": 64,
+        "$_DFFE_PP_": 45,
+        "$_MUX_": 90,
+        "$_NOT_": 20,
+        "$_OR_": 45,
+        "$_XOR_": 9,
+        "$scopeinfo": 1
+      },
+      "depth_proxy": 10,
+      "synthesis_ms": 411.68096700039314,
+      "netlist_sat_not_run": true
+    }
+  ],
+  "winner": {
+    "bits": [
+      0,
+      3,
+      4,
+      6,
+      7
+    ],
+    "decoder_cost_proxy": 51,
+    "transition_cost_proxy": 123,
+    "cells": 246,
+    "cells_by_type": {
+      "$_AND_": 46,
+      "$_DFFE_PP_": 45,
+      "$_MUX_": 96,
+      "$_NOT_": 15,
+      "$_OR_": 33,
+      "$_XOR_": 10,
+      "$scopeinfo": 1
+    },
+    "depth_proxy": 8,
+    "synthesis_ms": 370.4400550000173,
+    "netlist_sat_not_run": false,
+    "netlist_equivalent_qualified": true
+  },
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "load_membership",
+        "proved": true,
+        "elapsed_ms": 1609.9541439998575
+      },
+      {
+        "case": "valid_load_base",
+        "proved": true,
+        "elapsed_ms": 1912.2481429999425
+      },
+      {
+        "case": "valid_code_induction",
+        "proved": true,
+        "elapsed_ms": 2341.167732000031
+      },
+      {
+        "case": "invalid_load_hold",
+        "proved": true,
+        "elapsed_ms": 2010.3882769999473
+      }
+    ],
+    "rtl_sha256": "372fa65bed70d1b1eb0c8bbcae54a63e827ea959beca507bd00d6baa7b2ec0a4",
+    "reference_sha256": "54b28e694925ce1c0712b172e934bd63306a054aa9e25e2cfc4e1fdcd678bdf7",
+    "scope": "conditional valid load and valid-code induction, not arbitrary invalid state equivalence"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "load_membership",
+        "proved": true,
+        "elapsed_ms": 1175.202057000206
+      },
+      {
+        "case": "valid_load_base",
+        "proved": true,
+        "elapsed_ms": 1746.654952999961
+      },
+      {
+        "case": "valid_code_induction",
+        "proved": true,
+        "elapsed_ms": 1908.5583839996616
+      },
+      {
+        "case": "invalid_load_hold",
+        "proved": true,
+        "elapsed_ms": 1527.6025080002
+      }
+    ],
+    "rtl_sha256": "6f74820bfff224c4a43ca1ac5a4b14ccb77c86aa5bc61a102b8a17048aec5512",
+    "reference_sha256": "54b28e694925ce1c0712b172e934bd63306a054aa9e25e2cfc4e1fdcd678bdf7",
+    "scope": "conditional valid load and valid-code induction, not arbitrary invalid state equivalence"
+  },
+  "domain": "valid initial load; equal source-visible state and valid code preserved under non-load or valid load",
+  "warning": "qualified valid-load domain only; generic cells/depth not technology area/timing"
+}

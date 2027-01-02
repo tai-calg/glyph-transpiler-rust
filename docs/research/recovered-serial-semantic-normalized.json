@@ -1,0 +1,563 @@
+{
+  "domain": "after a source-derived synchronizing input edge, with independently arbitrary pre-edge states; equal full source-visible state and valid compact code preserved under all subsequent Boolean inputs",
+  "objective": "area",
+  "encoding_selector": "dense",
+  "datapath_selector": "source",
+  "strategy_selector": "structural",
+  "candidates_total": 6,
+  "synthesized": 6,
+  "winner": {
+    "bits": null,
+    "encoding": "affinity-binary",
+    "strategy": "structural",
+    "transition": "request-mux",
+    "datapath": "source",
+    "register_bits": 12,
+    "cells": 31,
+    "raw_cells": 32,
+    "metadata_cells": 1,
+    "mapped_register_cells": 12,
+    "depth_proxy": 3,
+    "stats": {
+      "num_wires": 66,
+      "num_wire_bits": 417,
+      "num_pub_wires": 57,
+      "num_pub_wire_bits": 406,
+      "num_ports": 4,
+      "num_port_bits": 22,
+      "num_memories": 0,
+      "num_memory_bits": 0,
+      "num_processes": 0,
+      "num_cells": 32,
+      "num_cells_by_type": {
+        "$_AND_": 12,
+        "$_NOT_": 4,
+        "$_OR_": 2,
+        "$_SDFFE_PP0P_": 11,
+        "$_SDFF_PP0_": 1,
+        "$_XOR_": 1,
+        "$scopeinfo": 1
+      }
+    },
+    "synthesis_ms": 186.0284579997824,
+    "netlist_proved": true
+  },
+  "candidates": [
+    {
+      "bits": null,
+      "encoding": "affinity-binary",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 31,
+      "raw_cells": 32,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 66,
+        "num_wire_bits": 417,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 32,
+        "num_cells_by_type": {
+          "$_AND_": 12,
+          "$_NOT_": 4,
+          "$_OR_": 2,
+          "$_SDFFE_PP0P_": 11,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 186.0284579997824,
+      "netlist_proved": true
+    },
+    {
+      "bits": null,
+      "encoding": "affinity-gray",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 35,
+      "raw_cells": 36,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 72,
+        "num_wire_bits": 421,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 36,
+        "num_cells_by_type": {
+          "$_AND_": 11,
+          "$_MUX_": 2,
+          "$_NOT_": 6,
+          "$_OR_": 3,
+          "$_SDFFE_PP0P_": 11,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 211.45446399987122,
+      "netlist_proved": false
+    },
+    {
+      "bits": null,
+      "encoding": "bfs-binary",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 33,
+      "raw_cells": 34,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 69,
+        "num_wire_bits": 422,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 34,
+        "num_cells_by_type": {
+          "$_AND_": 10,
+          "$_NOT_": 6,
+          "$_OR_": 4,
+          "$_SDFFE_PP0P_": 11,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 194.06200400044327,
+      "netlist_proved": false
+    },
+    {
+      "bits": null,
+      "encoding": "bfs-gray",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 35,
+      "raw_cells": 36,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 72,
+        "num_wire_bits": 421,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 36,
+        "num_cells_by_type": {
+          "$_AND_": 11,
+          "$_MUX_": 2,
+          "$_NOT_": 6,
+          "$_OR_": 3,
+          "$_SDFFE_PP0P_": 11,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 244.93322400030593,
+      "netlist_proved": false
+    },
+    {
+      "bits": null,
+      "encoding": "lex-binary",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 31,
+      "raw_cells": 32,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 66,
+        "num_wire_bits": 417,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 32,
+        "num_cells_by_type": {
+          "$_AND_": 12,
+          "$_NOT_": 4,
+          "$_OR_": 2,
+          "$_SDFFE_PP0P_": 8,
+          "$_SDFFE_PP1P_": 3,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 150.04528800000116,
+      "netlist_proved": false
+    },
+    {
+      "bits": null,
+      "encoding": "lex-gray",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 35,
+      "raw_cells": 36,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 72,
+        "num_wire_bits": 421,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 36,
+        "num_cells_by_type": {
+          "$_AND_": 11,
+          "$_MUX_": 2,
+          "$_NOT_": 6,
+          "$_OR_": 3,
+          "$_SDFFE_PP0P_": 10,
+          "$_SDFFE_PP1P_": 1,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 175.1410950000718,
+      "netlist_proved": false
+    }
+  ],
+  "reject": [],
+  "rtl_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 112.02226000023074
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 210.41256499938754
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 110.25892500038026
+      }
+    ],
+    "initial_data": "arbitrary",
+    "rtl_sha256": "5893b541826d12bc119cce7fbb609c786739b1d306b2e8f717014601d77b59bc",
+    "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "netlist_proof": {
+    "proved": true,
+    "cases": [
+      {
+        "case": "reset_base_witness",
+        "proved": true,
+        "elapsed_ms": 74.74890100002085
+      },
+      {
+        "case": "reset_base",
+        "proved": true,
+        "elapsed_ms": 190.16084400027466
+      },
+      {
+        "case": "reset_induction",
+        "proved": true,
+        "elapsed_ms": 102.51047000019753
+      }
+    ],
+    "initial_data": "arbitrary",
+    "rtl_sha256": "339568013590e100fce2b0001819947dcf47482e850fd33eeab9cc353a52966c",
+    "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+    "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+  },
+  "baseline": {
+    "strategy": "structural",
+    "cells": 41,
+    "depth_proxy": 7,
+    "register_bits": 17,
+    "rtl_proof": {
+      "proved": true,
+      "cases": [
+        {
+          "case": "reset_base_witness",
+          "proved": true,
+          "elapsed_ms": 212.86760000020877
+        },
+        {
+          "case": "reset_base",
+          "proved": true,
+          "elapsed_ms": 91.03789199980383
+        },
+        {
+          "case": "reset_induction",
+          "proved": true,
+          "elapsed_ms": 185.08213899986004
+        }
+      ],
+      "initial_data": "arbitrary",
+      "rtl_sha256": "ae7af26acc19b9937586852001bff0f125ba89fe6cbf6c97826cbc22d969ae85",
+      "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+      "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+    },
+    "stats": {
+      "num_wires": 76,
+      "num_wire_bits": 411,
+      "num_pub_wires": 53,
+      "num_pub_wire_bits": 388,
+      "num_ports": 4,
+      "num_port_bits": 22,
+      "num_memories": 0,
+      "num_memory_bits": 0,
+      "num_processes": 0,
+      "num_cells": 42,
+      "num_cells_by_type": {
+        "$_AND_": 6,
+        "$_NOT_": 3,
+        "$_OR_": 13,
+        "$_SDFFE_PP0P_": 15,
+        "$_SDFFE_PP1P_": 1,
+        "$_SDFF_PP0_": 1,
+        "$_XOR_": 2,
+        "$scopeinfo": 1
+      }
+    },
+    "logic_depth_proxy": 7,
+    "synthesis_ms": 144.3121850006719,
+    "netlist_proof": {
+      "proved": true,
+      "cases": [
+        {
+          "case": "reset_base_witness",
+          "proved": true,
+          "elapsed_ms": 85.25417099917831
+        },
+        {
+          "case": "reset_base",
+          "proved": true,
+          "elapsed_ms": 218.9479990001928
+        },
+        {
+          "case": "reset_induction",
+          "proved": true,
+          "elapsed_ms": 113.10158699961903
+        }
+      ],
+      "initial_data": "arbitrary",
+      "rtl_sha256": "5324c0939aacb4e795d456f23d14654b4aed122edcd87354905b297960c0ab69",
+      "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+      "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+    },
+    "raw_cells": 42,
+    "metadata_cells": 1,
+    "logic_cells": 41,
+    "mapped_register_cells": 17
+  },
+  "baseline_candidates": [
+    {
+      "strategy": "structural",
+      "cells": 41,
+      "depth_proxy": 7,
+      "register_bits": 17,
+      "rtl_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 212.86760000020877
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 91.03789199980383
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 185.08213899986004
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "ae7af26acc19b9937586852001bff0f125ba89fe6cbf6c97826cbc22d969ae85",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "stats": {
+        "num_wires": 76,
+        "num_wire_bits": 411,
+        "num_pub_wires": 53,
+        "num_pub_wire_bits": 388,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 42,
+        "num_cells_by_type": {
+          "$_AND_": 6,
+          "$_NOT_": 3,
+          "$_OR_": 13,
+          "$_SDFFE_PP0P_": 15,
+          "$_SDFFE_PP1P_": 1,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 2,
+          "$scopeinfo": 1
+        }
+      },
+      "logic_depth_proxy": 7,
+      "synthesis_ms": 144.3121850006719,
+      "netlist_proof": {
+        "proved": true,
+        "cases": [
+          {
+            "case": "reset_base_witness",
+            "proved": true,
+            "elapsed_ms": 85.25417099917831
+          },
+          {
+            "case": "reset_base",
+            "proved": true,
+            "elapsed_ms": 218.9479990001928
+          },
+          {
+            "case": "reset_induction",
+            "proved": true,
+            "elapsed_ms": 113.10158699961903
+          }
+        ],
+        "initial_data": "arbitrary",
+        "rtl_sha256": "5324c0939aacb4e795d456f23d14654b4aed122edcd87354905b297960c0ab69",
+        "reference_sha256": "370c42e63a8d1889ca37cd2eb063fa4f9f060afc2fcea25dbd14b0b840c704a7",
+        "scope": "qualified synchronous reset and induction; not arbitrary pre-reset behavior"
+      },
+      "raw_cells": 42,
+      "metadata_cells": 1,
+      "logic_cells": 41,
+      "mapped_register_cells": 17
+    }
+  ],
+  "measured_pareto_unqualified_except_winner": [
+    {
+      "bits": null,
+      "encoding": "affinity-binary",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 31,
+      "raw_cells": 32,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 66,
+        "num_wire_bits": 417,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 32,
+        "num_cells_by_type": {
+          "$_AND_": 12,
+          "$_NOT_": 4,
+          "$_OR_": 2,
+          "$_SDFFE_PP0P_": 11,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 186.0284579997824,
+      "netlist_proved": true
+    },
+    {
+      "bits": null,
+      "encoding": "lex-binary",
+      "strategy": "structural",
+      "transition": "request-mux",
+      "datapath": "source",
+      "register_bits": 12,
+      "cells": 31,
+      "raw_cells": 32,
+      "metadata_cells": 1,
+      "mapped_register_cells": 12,
+      "depth_proxy": 3,
+      "stats": {
+        "num_wires": 66,
+        "num_wire_bits": 417,
+        "num_pub_wires": 57,
+        "num_pub_wire_bits": 406,
+        "num_ports": 4,
+        "num_port_bits": 22,
+        "num_memories": 0,
+        "num_memory_bits": 0,
+        "num_processes": 0,
+        "num_cells": 32,
+        "num_cells_by_type": {
+          "$_AND_": 12,
+          "$_NOT_": 4,
+          "$_OR_": 2,
+          "$_SDFFE_PP0P_": 8,
+          "$_SDFFE_PP1P_": 3,
+          "$_SDFF_PP0_": 1,
+          "$_XOR_": 1,
+          "$scopeinfo": 1
+        }
+      },
+      "synthesis_ms": 150.04528800000116,
+      "netlist_proved": false
+    }
+  ],
+  "baseline_wall_ms": 1304.916707999837,
+  "preparation_ms": 135.4595850007172,
+  "synthesis_wall_ms": 1169.0111959997012,
+  "end_to_end_ms": 3615.769258999535,
+  "warning": "generic mapped logic cells (scope metadata excluded; raw Yosys stat retained)/depth and code register bits, not silicon area or timing; only winner fully qualified"
+}

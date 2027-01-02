@@ -1,0 +1,112 @@
+{
+  "cold_build_ms": {
+    "auto": 505.8036999998876
+  },
+  "hand_build_ms": 0.078459,
+  "exact": true,
+  "workloads": {
+    "7": {
+      "cases": 8,
+      "ticks": 799999976,
+      "pattern_samples": 56,
+      "events": 0,
+      "samples": {
+        "tick_table_crc_cpp": [
+          2314.447941,
+          2161.468322,
+          1918.13643,
+          2357.678533,
+          2252.492042
+        ],
+        "hand_crc_period_affine_cpp": [
+          0.442649,
+          0.010787,
+          0.087502,
+          0.087142,
+          0.017196
+        ],
+        "auto_periodic": [
+          0.151049,
+          0.133452,
+          0.149215,
+          0.151229,
+          0.135474
+        ]
+      },
+      "median_ms": {
+        "tick_table_crc_cpp": 2252.492042,
+        "hand_crc_period_affine_cpp": 0.087142,
+        "auto_periodic": 0.149215
+      }
+    },
+    "64": {
+      "cases": 8,
+      "ticks": 799999739,
+      "pattern_samples": 512,
+      "events": 0,
+      "samples": {
+        "tick_table_crc_cpp": [
+          2014.80136,
+          2063.681867,
+          2110.1014,
+          2988.971141,
+          2835.756444
+        ],
+        "hand_crc_period_affine_cpp": [
+          0.031578,
+          0.005739,
+          0.323749,
+          0.046461,
+          0.009504
+        ],
+        "auto_periodic": [
+          0.219222,
+          0.187353,
+          0.253503,
+          0.440947,
+          0.197749
+        ]
+      },
+      "median_ms": {
+        "tick_table_crc_cpp": 2110.1014,
+        "hand_crc_period_affine_cpp": 0.031578,
+        "auto_periodic": 0.219222
+      }
+    },
+    "256": {
+      "cases": 8,
+      "ticks": 799998851,
+      "pattern_samples": 2048,
+      "events": 0,
+      "samples": {
+        "tick_table_crc_cpp": [
+          2753.581166,
+          2276.971965,
+          2006.57344,
+          2041.366399,
+          2146.560822
+        ],
+        "hand_crc_period_affine_cpp": [
+          0.110247,
+          0.214364,
+          0.0463,
+          0.034001,
+          0.009264
+        ],
+        "auto_periodic": [
+          0.980722,
+          0.616011,
+          0.692506,
+          0.530441,
+          0.466796
+        ]
+      },
+      "median_ms": {
+        "tick_table_crc_cpp": 2146.560822,
+        "hand_crc_period_affine_cpp": 0.0463,
+        "auto_periodic": 0.616011
+      }
+    }
+  },
+  "cold_note": "old process boundary differs if paired"
+}

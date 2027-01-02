@@ -4,7 +4,6 @@ import json
 from types import SimpleNamespace
 from typing import Any, Callable
 
-from . import compilation as _compilation
 from .machine_coverage_witness import build_machine_witnesses, machine_witness_payload
 from .machine_scenario_witness import build_machine_scenarios, machine_scenario_payload
 from .mermaid import DiagramBundle
@@ -171,6 +170,7 @@ def install_tooling_delivery_v2() -> None:
     global _INSTALLED
     if _INSTALLED:
         return
+    from . import compilation as _compilation
     current = _compilation.build_diagram_bundle
     if not getattr(current, "_glyph_tooling_delivery_v2", False):
         _compilation.build_diagram_bundle = _wrap_build_diagram_bundle(current)

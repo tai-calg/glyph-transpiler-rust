@@ -1,0 +1,9 @@
+# V112: resident private process stream
+The verified source, projection, runtime ABI, plan and authorization checks are unchanged. --stream-dir chooses a bounded stdin/stdout JSON-lines interface with a single source-certified Program and runtime, no server and no network listener. The same manifest parser, native execution, event limits and path confinement as one-shot CLI are used. Each request explicitly supplies its own state; no prior-result state is silently injected. Errors in individual input manifests return an error message and leave the verified session intact; proof/internal failures are not silently suppressed. Oversized line is rejected and process stops. Runtime/plan pins authenticate prior source proof; they are not fresh proofs. New tests confirm request error recovery (duplicate JSON key, directory escape, capacity) and exact result after retry; regular CLI tests remain passing (3/3 total).
+Paired same packed 16-case 1.6B CRC transitions, independent ordinary and strong C++ reference, all final states and 16 chronological events match. Median (5 samples each):
+- C++ -O3 sequential prepared packed buffers 4133.60ms
+- strong same algorithm C++ 0.524ms
+- separately authenticated runtime/plan CLI fresh process 117.53ms
+- warmed private pipe request/response (15,790-byte input, parsing, native execution, complete result decoding) 5.486ms: 21.42x previous fresh process, 753.5x ordinary C++ prepared comparator; strong hand remains ~10.5x faster.
+- process launch to authenticated ready 78.93ms; first request including ready+median ~84.42ms (~49x ordinary), not 100x. Initial runtime install build4903.19ms and independent rebuild3989.81ms separate. In-process native, process with request transport, and initial proof/build have distinct costs.
+Do not generalize this to all apps, uncompressed dense streams or same-algorithm hand superiority.

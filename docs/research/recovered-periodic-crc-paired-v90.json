@@ -1,0 +1,137 @@
+{
+  "cold_build_ms": {
+    "old": 763.839038000242,
+    "auto": 558.1267370002934
+  },
+  "hand_build_ms": 0.109226,
+  "exact": true,
+  "workloads": {
+    "7": {
+      "cases": 8,
+      "ticks": 799999976,
+      "pattern_samples": 56,
+      "events": 0,
+      "samples": {
+        "tick_table_crc_cpp": [
+          2057.279009,
+          1911.152173,
+          1942.944601,
+          1976.453972,
+          1959.667875
+        ],
+        "hand_crc_period_affine_cpp": [
+          0.454577,
+          0.035784,
+          0.131549,
+          0.093922,
+          0.488428
+        ],
+        "old_periodic": [
+          1.465915,
+          0.138599,
+          0.141875,
+          0.401216,
+          0.352042
+        ],
+        "auto_periodic": [
+          0.14537,
+          0.008854,
+          0.095745,
+          0.087072,
+          0.192511
+        ]
+      },
+      "median_ms": {
+        "tick_table_crc_cpp": 1959.667875,
+        "hand_crc_period_affine_cpp": 0.131549,
+        "old_periodic": 0.352042,
+        "auto_periodic": 0.095745
+      }
+    },
+    "64": {
+      "cases": 8,
+      "ticks": 799999739,
+      "pattern_samples": 512,
+      "events": 0,
+      "samples": {
+        "tick_table_crc_cpp": [
+          2270.516111,
+          2072.027458,
+          2308.667038,
+          1999.2194,
+          2136.099972
+        ],
+        "hand_crc_period_affine_cpp": [
+          0.269187,
+          0.009705,
+          3.765101,
+          0.063115,
+          0.045769
+        ],
+        "old_periodic": [
+          0.361306,
+          0.23787,
+          1.362439,
+          0.260795,
+          0.257789
+        ],
+        "auto_periodic": [
+          0.336589,
+          0.008774,
+          0.746018,
+          0.675311,
+          0.049525
+        ]
+      },
+      "median_ms": {
+        "tick_table_crc_cpp": 2136.099972,
+        "hand_crc_period_affine_cpp": 0.063115,
+        "old_periodic": 0.260795,
+        "auto_periodic": 0.336589
+      }
+    },
+    "256": {
+      "cases": 8,
+      "ticks": 799998851,
+      "pattern_samples": 2048,
+      "events": 0,
+      "samples": {
+        "tick_table_crc_cpp": [
+          1963.942732,
+          2283.257494,
+          1990.785353,
+          2137.874967,
+          1933.482904
+        ],
+        "hand_crc_period_affine_cpp": [
+          0.045569,
+          0.01368,
+          0.047151,
+          0.044207,
+          0.047642
+        ],
+        "old_periodic": [
+          0.67475,
+          0.633067,
+          0.934813,
+          0.666788,
+          0.708611
+        ],
+        "auto_periodic": [
+          0.05315,
+          0.017717,
+          0.687869,
+          0.05272,
+          0.055174
+        ]
+      },
+      "median_ms": {
+        "tick_table_crc_cpp": 1990.785353,
+        "hand_crc_period_affine_cpp": 0.045569,
+        "old_periodic": 0.67475,
+        "auto_periodic": 0.05315
+      }
+    }
+  },
+  "cold_note": "old process boundary differs if paired"
+}

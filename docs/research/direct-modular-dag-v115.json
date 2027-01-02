@@ -1,0 +1,154 @@
+{
+  "hold16": {
+    "exact_case_identity": true,
+    "cases": 8,
+    "dag_nodes": 490,
+    "median_ms": {
+      "dag": 14.470842,
+      "bdd": 96.798728
+    },
+    "samples_ms": {
+      "dag": [
+        14.470842,
+        14.801832,
+        14.063636,
+        13.131689,
+        15.709204,
+        15.5546,
+        13.481448,
+        15.270661,
+        13.296398,
+        16.989577,
+        13.915039
+      ],
+      "bdd": [
+        99.218157,
+        96.399734,
+        101.982965,
+        91.511205,
+        93.862436,
+        189.491511,
+        95.736999,
+        94.444846,
+        97.317175,
+        96.798728,
+        110.688462
+      ]
+    },
+    "scope": "direct DAG cofactor probe only; BDD full resident plan; not a qualified faster runtime plan"
+  },
+  "reset16": {
+    "exact_case_identity": true,
+    "cases": 8,
+    "dag_nodes": 490,
+    "median_ms": {
+      "dag": 14.907349,
+      "bdd": 97.636707
+    },
+    "samples_ms": {
+      "dag": [
+        10.449412,
+        15.469018,
+        15.300333,
+        14.694558,
+        14.907349,
+        14.636151,
+        15.325581,
+        14.954281,
+        15.677443,
+        14.198768,
+        14.452823
+      ],
+      "bdd": [
+        92.911417,
+        100.421225,
+        113.560403,
+        97.636707,
+        93.762007,
+        104.940755,
+        94.451404,
+        97.510365,
+        95.279555,
+        99.838495,
+        120.8696
+      ]
+    },
+    "scope": "direct DAG cofactor probe only; BDD full resident plan; not a qualified faster runtime plan"
+  },
+  "hold_negative1": {
+    "exact_case_identity": true,
+    "cases": 8,
+    "dag_nodes": 475,
+    "median_ms": {
+      "dag": 13.334092,
+      "bdd": 101.021182
+    },
+    "samples_ms": {
+      "dag": [
+        14.032717,
+        13.949181,
+        11.894466,
+        13.413381,
+        11.508273,
+        13.334092,
+        11.554522,
+        14.685534,
+        12.143172,
+        13.960588,
+        12.002589
+      ],
+      "bdd": [
+        92.507987,
+        195.800405,
+        98.913287,
+        110.233725,
+        98.740745,
+        102.244441,
+        95.774774,
+        92.201784,
+        104.320708,
+        103.429391,
+        101.021182
+      ]
+    },
+    "scope": "direct DAG cofactor probe only; BDD full resident plan; not a qualified faster runtime plan"
+  },
+  "reset_positive1": {
+    "exact_case_identity": true,
+    "cases": 8,
+    "dag_nodes": 475,
+    "median_ms": {
+      "dag": 14.915351,
+      "bdd": 98.706334
+    },
+    "samples_ms": {
+      "dag": [
+        34.455681,
+        14.915351,
+        13.750943,
+        15.876815,
+        13.097625,
+        15.217788,
+        12.806584,
+        44.718712,
+        12.100138,
+        14.975102,
+        12.75718
+      ],
+      "bdd": [
+        102.060823,
+        98.510318,
+        119.758399,
+        103.33607,
+        97.755708,
+        101.848283,
+        98.437958,
+        109.68131,
+        96.184463,
+        98.706334,
+        98.291076
+      ]
+    },
+    "scope": "direct DAG cofactor probe only; BDD full resident plan; not a qualified faster runtime plan"
+  }
+}

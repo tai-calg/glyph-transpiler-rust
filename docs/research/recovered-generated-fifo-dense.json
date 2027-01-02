@@ -1,0 +1,61 @@
+{
+  "exact": true,
+  "generated_rtl_file": "structural",
+  "ticks_per_scenario": 500000,
+  "input_events_per_scenario": 50000,
+  "source_prepare_ms": 1415.8103349996054,
+  "cpp_compile_ms": 921.8356840001434,
+  "verilator_build_ms": 13867.579263999687,
+  "raw_ms": {
+    "cpp_tick": [
+      101.85910999962289,
+      105.5453869998928
+    ],
+    "generated_rtl": [
+      1301.7330150000817,
+      1247.9321330001767
+    ],
+    "glyph_auto": [
+      618.9436849999765,
+      671.6823729998396
+    ],
+    "glyph_native": [
+      581.7424670003675,
+      723.2420139998794
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 103.70224849975784,
+    "generated_rtl": 1274.8325740001292,
+    "glyph_auto": 645.313028999908,
+    "glyph_native": 652.4922405001234
+  },
+  "glyph_native_builds": [
+    {
+      "executor": "glyph_auto",
+      "build_ms": 1530.5962490001548,
+      "selected": "native-tick"
+    },
+    {
+      "executor": "glyph_native",
+      "build_ms": 1577.1650269998645,
+      "selected": "native-tick"
+    },
+    {
+      "executor": "glyph_auto",
+      "build_ms": 0.0,
+      "selected": "native-tick"
+    },
+    {
+      "executor": "glyph_native",
+      "build_ms": 0.0,
+      "selected": "native-tick"
+    }
+  ],
+  "packet_bytes": [
+    700096,
+    700096,
+    700096,
+    700096
+  ]
+}

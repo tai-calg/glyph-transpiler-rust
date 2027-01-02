@@ -1,0 +1,30 @@
+E...
+======================================================================
+ERROR: test_actual_16bit_and_wrong_shared_carry (test_verified_rtl_source_bdd.SourceBDD.test_actual_16bit_and_wrong_shared_carry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<research-workspace>/glyph-source-bdd-v47/tests/test_verified_rtl_source_bdd.py", line 53, in test_actual_16bit_and_wrong_shared_carry
+    _,z=synth(YOSYS,CELLS,rtl,ref,c)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<research-workspace>/glyph-source-bdd-v47/glyph/verified_rtl_load_fabric.py", line 50, in synth
+    proof=sat_verify(y,rtl,ref)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "<research-workspace>/glyph-source-bdd-v47/glyph/verified_rtl.py", line 359, in sat_verify
+    begin=time.perf_counter();r=subprocess.run(cmd,cwd=d,capture_output=True,text=True,timeout=120);elapsed=(time.perf_counter()-begin)*1000
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['<research-workspace>/hdl-tools/extracted/usr/bin/yosys', '-Q', '-T', '-p', 'read_verilog -sv impl.sv ref.sv; hierarchy -check -top glyph_miter; proc; flatten; opt -keepdc; sat -verify -prove mismatch 0 -show-inputs -show-outputs']' timed out after 120 seconds
+
+----------------------------------------------------------------------
+Ran 4 tests in 127.481s
+
+FAILED (errors=1)

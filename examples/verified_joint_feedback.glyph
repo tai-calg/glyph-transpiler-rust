@@ -1,0 +1,11 @@
+*State(a0:B,a1:B,a2:B,a3:B,a4:B,a5:B,a6:B,a7:B,a8:B,a9:B,a10:B,a11:B,a12:B,a13:B,a14:B,a15:B,a16:B,a17:B,a18:B,a19:B,a20:B,a21:B,a22:B,a23:B,a24:B,a25:B,a26:B,a27:B,a28:B,a29:B,a30:B)
+*Drive(reset:B,enable:B,cross:B,inject:B)
+*Ext(reset:B,enable:B,inject:B)
+>step_lane(s:State,x:Drive):State
+  x.reset >> State(false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false)
+  x.enable >> State(s.a1,s.a2,s.a3,s.a4,s.a5,s.a6,s.a7,s.a8,s.a9,s.a10,s.a11,s.a12,s.a13,s.a14,s.a15,s.a16,s.a17,s.a18,s.a19,s.a20,s.a21,s.a22,s.a23,s.a24,s.a25,s.a26,s.a27,s.a28,s.a29,s.a30,(((s.a0!=s.a15)!=x.cross)!=x.inject))
+  _ >> s
+*System(left:State,right:State)
+*Input(left:Ext,right:Ext)
+>step(s:System,x:Input):System
+  _ >> System(step_lane(s.left,Drive(x.left.reset,x.left.enable,s.right.a0,x.left.inject)),step_lane(s.right,Drive(x.right.reset,x.right.enable,s.left.a0,x.right.inject)))

@@ -1,0 +1,5 @@
+# Affine invariant zero-pulse specialist v84
+
+The chronological pulse rows r_j = e_p A^(j+1) are iterated until the first linear dependence. The span of preceding rows is invariant under right multiplication by A: each original row maps to its successor, and the last successor already lies in the span. The implementation checks that multiplying every basis element by A leaves the span unchanged. Since at most d+1 rows are required in dimension d<=64, and held acceleration only applies for n>=1024, a nonzero basis parity implies at least one actual pulse in this run. Conversely all zero basis parities imply there is no pulse indefinitely while input is held. Check the invariant once, not per power. No skip under any other condition; complete BDD fallback preserves all events.
+
+The final-state matrix power uses a precomputed nibble XOR lookup (four input bits per lookup) when total tables are within 1 MiB; otherwise bounded row-parity tables. This computes exactly the GF(2) matrix product under the source-derived proof. No heap. The auto v3 certificate records the basis, horizon and matrix lowering; historical auto v1/v2 retain original selection/reconstruction.

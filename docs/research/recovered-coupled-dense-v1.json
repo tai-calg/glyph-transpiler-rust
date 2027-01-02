@@ -1,0 +1,37 @@
+{
+  "exact": true,
+  "ticks": 100000,
+  "events": 9999,
+  "cpp_compile_ms": 998.3969840004647,
+  "cpp_tick_process_ms": [
+    3.2803040003273054,
+    7.548698999926273,
+    6.540274999679241
+  ],
+  "glyph_session_ms": [
+    1996.4762499994322,
+    2239.2543760006447,
+    2132.6891150001757
+  ],
+  "median_speedup": 0.003066679973972063,
+  "diagnostics": [
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 8457,
+      "checked_periods": 36811
+    },
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 8457,
+      "checked_periods": 36811
+    },
+    {
+      "segments": 10000,
+      "memoized_controller_orbits": 7,
+      "verified_absence_rows": 8457,
+      "checked_periods": 36811
+    }
+  ]
+}

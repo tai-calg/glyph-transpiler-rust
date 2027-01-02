@@ -1,0 +1,42 @@
+{
+   "creator": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\glyph_observed": {
+         "num_wires":         460,
+         "num_wire_bits":     8455,
+         "num_pub_wires":     460,
+         "num_pub_wire_bits": 8455,
+         "num_ports":         4,
+         "num_port_bits":     23,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         15,
+         "num_cells_by_type": {
+            "$scopeinfo": 2,
+            "SB_DFFESR": 2,
+            "SB_LUT4": 10,
+            "SB_RAM40_4K": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         460,
+         "num_wire_bits":     8455,
+         "num_pub_wires":     460,
+         "num_pub_wire_bits": 8455,
+         "num_ports":         4,
+         "num_port_bits":     23,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         15,
+         "num_cells_by_type": {
+            "$scopeinfo": 2,
+            "SB_DFFESR": 2,
+            "SB_LUT4": 10,
+            "SB_RAM40_4K": 1
+         }
+      }
+}

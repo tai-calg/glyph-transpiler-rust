@@ -1,0 +1,36 @@
+{
+  "source": "fifo",
+  "proof_scope": "independent deterministic reference per cycle after known memory fill; formal arbitrary equal-data reset separate",
+  "results": {
+    "full": {
+      "build_ms": 8017.756803999873,
+      "run_ms": [
+        317.27092300025106
+      ],
+      "median_ms": 317.27092300025106,
+      "check": {
+        "ticks": 1000000,
+        "resets": 7875,
+        "reads": 428671,
+        "writes": 446271,
+        "read_write_same_address": 48593,
+        "hash": "750a1d3e375144d7"
+      }
+    },
+    "observed": {
+      "build_ms": 6905.939549000323,
+      "run_ms": [
+        310.90790199959883
+      ],
+      "median_ms": 310.90790199959883,
+      "check": {
+        "ticks": 1000000,
+        "resets": 7875,
+        "reads": 428671,
+        "writes": 446271,
+        "read_write_same_address": 48593,
+        "hash": "9a5bd1de0c495250"
+      }
+    }
+  }
+}

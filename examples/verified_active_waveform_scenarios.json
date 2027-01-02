@@ -1,0 +1,241 @@
+{
+  "format": "glyph.verified-multi-control.scenarios.v1",
+  "components": {
+    "a": {
+      "backend": "finite",
+      "queries": []
+    },
+    "b": {
+      "backend": "finite",
+      "queries": []
+    },
+    "data": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "head",
+          "fields": [
+            "a0"
+          ],
+          "value": true
+        },
+        {
+          "name": "tail",
+          "fields": [
+            "a62"
+          ],
+          "value": false
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "prime-0",
+      "ticks": 100000000,
+      "initial_state": {
+        "a": {
+          "phase": "AP0",
+          "gate": true
+        },
+        "b": {
+          "phase": "BPhaseP0",
+          "gate": true
+        },
+        "data": {
+          "a0": true,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": false,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false,
+          "a32": false,
+          "a33": false,
+          "a34": false,
+          "a35": false,
+          "a36": false,
+          "a37": false,
+          "a38": false,
+          "a39": false,
+          "a40": false,
+          "a41": false,
+          "a42": false,
+          "a43": false,
+          "a44": false,
+          "a45": false,
+          "a46": false,
+          "a47": false,
+          "a48": false,
+          "a49": false,
+          "a50": false,
+          "a51": false,
+          "a52": false,
+          "a53": false,
+          "a54": false,
+          "a55": false,
+          "a56": false,
+          "a57": false,
+          "a58": false,
+          "a59": false,
+          "a60": false,
+          "a61": false,
+          "a62": false
+        }
+      },
+      "initial_input": {
+        "control": {
+          "reset": false,
+          "hold": false
+        },
+        "ext": {
+          "inject": false,
+          "mix": false
+        }
+      },
+      "events": [],
+      "assertions": {
+        "a": [],
+        "b": [],
+        "data": []
+      }
+    },
+    {
+      "name": "prime-1",
+      "ticks": 100000000,
+      "initial_state": {
+        "a": {
+          "phase": "AP18",
+          "gate": false
+        },
+        "b": {
+          "phase": "BPhaseP7",
+          "gate": false
+        },
+        "data": {
+          "a0": true,
+          "a1": false,
+          "a2": false,
+          "a3": false,
+          "a4": false,
+          "a5": false,
+          "a6": false,
+          "a7": false,
+          "a8": false,
+          "a9": false,
+          "a10": false,
+          "a11": false,
+          "a12": false,
+          "a13": false,
+          "a14": false,
+          "a15": true,
+          "a16": false,
+          "a17": false,
+          "a18": false,
+          "a19": false,
+          "a20": false,
+          "a21": false,
+          "a22": false,
+          "a23": false,
+          "a24": false,
+          "a25": false,
+          "a26": false,
+          "a27": false,
+          "a28": false,
+          "a29": false,
+          "a30": false,
+          "a31": false,
+          "a32": false,
+          "a33": false,
+          "a34": false,
+          "a35": false,
+          "a36": false,
+          "a37": false,
+          "a38": false,
+          "a39": false,
+          "a40": false,
+          "a41": false,
+          "a42": false,
+          "a43": false,
+          "a44": false,
+          "a45": false,
+          "a46": false,
+          "a47": false,
+          "a48": false,
+          "a49": false,
+          "a50": false,
+          "a51": false,
+          "a52": false,
+          "a53": false,
+          "a54": false,
+          "a55": false,
+          "a56": false,
+          "a57": false,
+          "a58": false,
+          "a59": false,
+          "a60": false,
+          "a61": false,
+          "a62": false
+        }
+      },
+      "initial_input": {
+        "control": {
+          "reset": false,
+          "hold": false
+        },
+        "ext": {
+          "inject": false,
+          "mix": false
+        }
+      },
+      "events": [
+        {
+          "tick": 1003,
+          "set": {
+            "ext": {
+              "inject": true
+            }
+          }
+        },
+        {
+          "tick": 50000003,
+          "set": {
+            "ext": {
+              "mix": true
+            }
+          }
+        }
+      ],
+      "assertions": {
+        "a": [],
+        "b": [],
+        "data": []
+      }
+    }
+  ]
+}

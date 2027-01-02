@@ -1,0 +1,168 @@
+{
+  "verilator": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1+b2)",
+  "repetitions": 5,
+  "prepare_ms": 651.8240190000597,
+  "workloads": {
+    "constant100M": {
+      "ticks": 100000000,
+      "events": 0,
+      "observed": {
+        "overlap0": {
+          "count": 11705682,
+          "first_tick": 21
+        },
+        "overlap1": {
+          "count": 24340771,
+          "first_tick": 4
+        },
+        "overlap2": {
+          "count": 7640068,
+          "first_tick": 16
+        },
+        "overlap3": {
+          "count": 16666667,
+          "first_tick": 3
+        },
+        "overlap4": {
+          "count": 5263158,
+          "first_tick": 17
+        }
+      },
+      "output_sha256": "a932edfb04a14aafd9ea91a535e81e35278cc5e1c757a859f5a7d4cc29252af1",
+      "median_ms": {
+        "glyph": 5.068030000074941,
+        "verilator": 15450.428961999933
+      },
+      "raw_ms": {
+        "glyph": [
+          5.068030000074941,
+          5.6369509998148715,
+          4.461514000013267,
+          7.146491999947102,
+          3.6045279998688784
+        ],
+        "verilator": [
+          16124.102192999999,
+          18492.502965000087,
+          15450.428961999933,
+          14869.172103999972,
+          13746.266348000063
+        ]
+      }
+    },
+    "sparse100M": {
+      "ticks": 100000000,
+      "events": 1000,
+      "observed": {
+        "overlap0": {
+          "count": 10536757,
+          "first_tick": 21
+        },
+        "overlap1": {
+          "count": 26011567,
+          "first_tick": 200004
+        },
+        "overlap2": {
+          "count": 7297613,
+          "first_tick": 16
+        },
+        "overlap3": {
+          "count": 8766664,
+          "first_tick": 3
+        },
+        "overlap4": {
+          "count": 5078944,
+          "first_tick": 17
+        }
+      },
+      "output_sha256": "ce63b04b71ae9614fb2b765463a39199acff2eb7d157c684136a5ab22d94aea8",
+      "median_ms": {
+        "glyph": 5.3426659999331605,
+        "verilator": 11075.030151000192
+      },
+      "raw_ms": {
+        "glyph": [
+          16.63318100008837,
+          5.3426659999331605,
+          3.9061939999101014,
+          6.483919999936916,
+          3.026554999905784
+        ],
+        "verilator": [
+          10051.707840000063,
+          9548.141291999855,
+          11075.030151000192,
+          11843.077499000174,
+          12150.816048000024
+        ]
+      }
+    },
+    "dense1M": {
+      "ticks": 1000000,
+      "events": 100000,
+      "observed": {
+        "overlap0": {
+          "count": 92253,
+          "first_tick": 21
+        },
+        "overlap1": {
+          "count": 232631,
+          "first_tick": 4
+        },
+        "overlap2": {
+          "count": 57648,
+          "first_tick": 55
+        },
+        "overlap3": {
+          "count": 67943,
+          "first_tick": 343
+        },
+        "overlap4": {
+          "count": 43941,
+          "first_tick": 37
+        }
+      },
+      "output_sha256": "e830599c321c54b2e448677623963ec171fff85e124862843e288ecd622dddda",
+      "median_ms": {
+        "glyph": 51.89969299999575,
+        "verilator": 157.53199000005225
+      },
+      "raw_ms": {
+        "glyph": [
+          51.89969299999575,
+          56.788933999996516,
+          51.256499999908556,
+          62.87062199999127,
+          46.57437900004879
+        ],
+        "verilator": [
+          141.88451700010773,
+          143.99401500008935,
+          157.53199000005225,
+          184.03138300004684,
+          188.31430599993837
+        ]
+      }
+    }
+  },
+  "periods": [
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    4,
+    6
+  ],
+  "query_count": 5,
+  "cpu_affinity": [
+    0
+  ],
+  "glyph_build_ms": 6570.007991000011,
+  "verilator_build_ms": 13817.320503000019,
+  "binary_bytes": {
+    "glyph": 137840,
+    "verilator": 274976
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "mode": "qualified_ice40_resource_portfolio_v1",
+  "objective": "lut",
+  "bram_budget": 2,
+  "selected": "ice40-bram-replicated-row",
+  "accepted": [
+    {
+      "fabric": "ice40",
+      "metrics": {
+        "lut4": 59,
+        "flip_flops": 50,
+        "carry": 0,
+        "bram": 0,
+        "physical_rows_used": 0
+      },
+      "elapsed_ms": 7391.271504000542,
+      "source_and_mapped_proof": true,
+      "actual_netlist_sha256": "43c0612bcecbe4e40f4e047035d6c92dd72825dca923fc65a20ade15773e7a8e"
+    },
+    {
+      "fabric": "ice40-bram-replicated-row",
+      "metrics": {
+        "lut4": 7,
+        "flip_flops": 2,
+        "carry": 0,
+        "bram": 2,
+        "physical_rows_used": 8
+      },
+      "elapsed_ms": 10515.937588999805,
+      "source_and_mapped_proof": true,
+      "actual_netlist_sha256": "ac7d8b90a40b51b0a0bd34f7e1b6ca71e53eaa68b1642d8b3bb33c46a082fbbb"
+    }
+  ],
+  "rejected": [],
+  "source_precluded": {},
+  "scope": "actual functional mapping; selected objective among measured qualified candidates only; no timing/placement/area claim"
+}

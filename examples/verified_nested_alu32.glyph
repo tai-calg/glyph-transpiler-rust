@@ -1,0 +1,93 @@
+*Part(q0:B,q1:B,q2:B,q3:B,q4:B,q5:B,q6:B,q7:B,q8:B,q9:B,q10:B,q11:B,q12:B,q13:B,q14:B,q15:B)
+*Word(p0:Part,p1:Part)
+*Block(word:Part,carry:B)
+*State(word:Word,flag:B)
+*Input(arg:Word,sel:B,keep:B,marker:B)
+>carry(a:B,b:B,c:B):B
+  _ >> (a&b)|((a!=b)&c)
+>borrow(a:B,b:B,c:B):B
+  _ >> ((!a)&b)|((a==b)&c)
+>ac1(s:Part,x:Part,c:B):B
+  _ >> carry(s.q0,x.q0,c)
+>ac2(s:Part,x:Part,c:B):B
+  _ >> carry(s.q1,x.q1,ac1(s,x,c))
+>ac3(s:Part,x:Part,c:B):B
+  _ >> carry(s.q2,x.q2,ac2(s,x,c))
+>ac4(s:Part,x:Part,c:B):B
+  _ >> carry(s.q3,x.q3,ac3(s,x,c))
+>ac5(s:Part,x:Part,c:B):B
+  _ >> carry(s.q4,x.q4,ac4(s,x,c))
+>ac6(s:Part,x:Part,c:B):B
+  _ >> carry(s.q5,x.q5,ac5(s,x,c))
+>ac7(s:Part,x:Part,c:B):B
+  _ >> carry(s.q6,x.q6,ac6(s,x,c))
+>ac8(s:Part,x:Part,c:B):B
+  _ >> carry(s.q7,x.q7,ac7(s,x,c))
+>ac9(s:Part,x:Part,c:B):B
+  _ >> carry(s.q8,x.q8,ac8(s,x,c))
+>ac10(s:Part,x:Part,c:B):B
+  _ >> carry(s.q9,x.q9,ac9(s,x,c))
+>ac11(s:Part,x:Part,c:B):B
+  _ >> carry(s.q10,x.q10,ac10(s,x,c))
+>ac12(s:Part,x:Part,c:B):B
+  _ >> carry(s.q11,x.q11,ac11(s,x,c))
+>ac13(s:Part,x:Part,c:B):B
+  _ >> carry(s.q12,x.q12,ac12(s,x,c))
+>ac14(s:Part,x:Part,c:B):B
+  _ >> carry(s.q13,x.q13,ac13(s,x,c))
+>ac15(s:Part,x:Part,c:B):B
+  _ >> carry(s.q14,x.q14,ac14(s,x,c))
+>ac16(s:Part,x:Part,c:B):B
+  _ >> carry(s.q15,x.q15,ac15(s,x,c))
+>ablock(s:Part,x:Part,c:B):Block
+  _ >> Block(Part(((s.q0!=x.q0)!=c),((s.q1!=x.q1)!=ac1(s,x,c)),((s.q2!=x.q2)!=ac2(s,x,c)),((s.q3!=x.q3)!=ac3(s,x,c)),((s.q4!=x.q4)!=ac4(s,x,c)),((s.q5!=x.q5)!=ac5(s,x,c)),((s.q6!=x.q6)!=ac6(s,x,c)),((s.q7!=x.q7)!=ac7(s,x,c)),((s.q8!=x.q8)!=ac8(s,x,c)),((s.q9!=x.q9)!=ac9(s,x,c)),((s.q10!=x.q10)!=ac10(s,x,c)),((s.q11!=x.q11)!=ac11(s,x,c)),((s.q12!=x.q12)!=ac12(s,x,c)),((s.q13!=x.q13)!=ac13(s,x,c)),((s.q14!=x.q14)!=ac14(s,x,c)),((s.q15!=x.q15)!=ac15(s,x,c))),ac16(s,x,c))
+>apart0(s:Word,x:Word):Block
+  _ >> ablock(s.p0,x.p0,false)
+>apart1(s:Word,x:Word):Block
+  _ >> ablock(s.p1,x.p1,apart0(s,x).carry)
+>aword(s:Word,x:Word):Word
+  _ >> Word(apart0(s,x).word,apart1(s,x).word)
+>sc1(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q0,x.q0,c)
+>sc2(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q1,x.q1,sc1(s,x,c))
+>sc3(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q2,x.q2,sc2(s,x,c))
+>sc4(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q3,x.q3,sc3(s,x,c))
+>sc5(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q4,x.q4,sc4(s,x,c))
+>sc6(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q5,x.q5,sc5(s,x,c))
+>sc7(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q6,x.q6,sc6(s,x,c))
+>sc8(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q7,x.q7,sc7(s,x,c))
+>sc9(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q8,x.q8,sc8(s,x,c))
+>sc10(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q9,x.q9,sc9(s,x,c))
+>sc11(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q10,x.q10,sc10(s,x,c))
+>sc12(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q11,x.q11,sc11(s,x,c))
+>sc13(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q12,x.q12,sc12(s,x,c))
+>sc14(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q13,x.q13,sc13(s,x,c))
+>sc15(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q14,x.q14,sc14(s,x,c))
+>sc16(s:Part,x:Part,c:B):B
+  _ >> borrow(s.q15,x.q15,sc15(s,x,c))
+>sblock(s:Part,x:Part,c:B):Block
+  _ >> Block(Part(((s.q0!=x.q0)!=c),((s.q1!=x.q1)!=sc1(s,x,c)),((s.q2!=x.q2)!=sc2(s,x,c)),((s.q3!=x.q3)!=sc3(s,x,c)),((s.q4!=x.q4)!=sc4(s,x,c)),((s.q5!=x.q5)!=sc5(s,x,c)),((s.q6!=x.q6)!=sc6(s,x,c)),((s.q7!=x.q7)!=sc7(s,x,c)),((s.q8!=x.q8)!=sc8(s,x,c)),((s.q9!=x.q9)!=sc9(s,x,c)),((s.q10!=x.q10)!=sc10(s,x,c)),((s.q11!=x.q11)!=sc11(s,x,c)),((s.q12!=x.q12)!=sc12(s,x,c)),((s.q13!=x.q13)!=sc13(s,x,c)),((s.q14!=x.q14)!=sc14(s,x,c)),((s.q15!=x.q15)!=sc15(s,x,c))),sc16(s,x,c))
+>spart0(s:Word,x:Word):Block
+  _ >> sblock(s.p0,x.p0,false)
+>spart1(s:Word,x:Word):Block
+  _ >> sblock(s.p1,x.p1,spart0(s,x).carry)
+>sword(s:Word,x:Word):Word
+  _ >> Word(spart0(s,x).word,spart1(s,x).word)
+>step(s:State,x:Input):State
+  x.keep >> State(s.word,x.marker)
+  x.sel >> State(sword(s.word,x.arg),x.marker)
+  _ >> State(aword(s.word,x.arg),x.marker)

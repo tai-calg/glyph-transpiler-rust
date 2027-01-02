@@ -1,0 +1,133 @@
+{
+  "exact": true,
+  "periods": [
+    17,
+    19,
+    23,
+    29
+  ],
+  "joint_period": 215441,
+  "ticks_per_scenario": 100000000,
+  "cpp_compile_ms": 1559.0010610001173,
+  "glyph_prepare_ms": 150.4312290001053,
+  "raw_ms": {
+    "cpp_tick": [
+      2069.728841000142,
+      2388.629923000053,
+      2040.795438000032
+    ],
+    "cpp_hand": [
+      3.0924440000035247,
+      4.239676999986841,
+      4.723078000097303
+    ],
+    "glyph_prepared": [
+      10.044150000112495,
+      5.25971899992328,
+      6.976568000027328
+    ],
+    "glyph_session": [
+      4.965774999845962,
+      2.258112999925288,
+      2.872119999892675
+    ],
+    "glyph_cli": [
+      611.6378120000263,
+      485.3175759999431,
+      571.6497850000906
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 2069.728841000142,
+    "cpp_hand": 4.239676999986841,
+    "glyph_prepared": 6.976568000027328,
+    "glyph_session": 2.872119999892675,
+    "glyph_cli": 571.6497850000906
+  },
+  "speedup_vs_tick": {
+    "glyph_prepared": 296.6686257472205,
+    "glyph_session": 720.6275646830507,
+    "glyph_cli": 3.6206238422705157
+  },
+  "speedup_vs_hand": 1.4761489771128187,
+  "diagnostic": [
+    [
+      {
+        "segments": 1,
+        "root_orbits": 4,
+        "roots": 4,
+        "data_children": 1,
+        "max_projected_period": 1,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0,
+        "active_compressed_segments": 1,
+        "active_skipped_ticks": 99999535,
+        "max_active_period": 1
+      },
+      {
+        "segments": 2,
+        "root_orbits": 6,
+        "roots": 4,
+        "data_children": 1,
+        "max_projected_period": 1,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0,
+        "active_compressed_segments": 2,
+        "active_skipped_ticks": 99999536,
+        "max_active_period": 1
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "root_orbits": 0,
+        "roots": 4,
+        "data_children": 1,
+        "max_projected_period": 1,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0,
+        "active_compressed_segments": 1,
+        "active_skipped_ticks": 99999535,
+        "max_active_period": 1
+      },
+      {
+        "segments": 2,
+        "root_orbits": 0,
+        "roots": 4,
+        "data_children": 1,
+        "max_projected_period": 1,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0,
+        "active_compressed_segments": 2,
+        "active_skipped_ticks": 99999536,
+        "max_active_period": 1
+      }
+    ],
+    [
+      {
+        "segments": 1,
+        "root_orbits": 0,
+        "roots": 4,
+        "data_children": 1,
+        "max_projected_period": 1,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0,
+        "active_compressed_segments": 1,
+        "active_skipped_ticks": 99999535,
+        "max_active_period": 1
+      },
+      {
+        "segments": 2,
+        "root_orbits": 0,
+        "roots": 4,
+        "data_children": 1,
+        "max_projected_period": 1,
+        "truncated_waveforms": 0,
+        "verified_absence_rows": 0,
+        "active_compressed_segments": 2,
+        "active_skipped_ticks": 99999536,
+        "max_active_period": 1
+      }
+    ]
+  ]
+}

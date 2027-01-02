@@ -1,0 +1,153 @@
+{
+  "exact": true,
+  "workload": "128 state bits, 4 exact blocks, 1 across-block parity; 2x100M steps",
+  "cpp_compile_ms": 985.8232679998764,
+  "glyph_prepare_ms": 166.57038900029875,
+  "glyph_native_build_ms": 5290.346175000195,
+  "raw_ms": {
+    "cpp_tick": [
+      1438.7551509998957,
+      1284.8477770003228,
+      1543.6170989996754
+    ],
+    "cpp_hand": [
+      9.401569000146992,
+      9.180304999972577,
+      3.5003699995286297
+    ],
+    "glyph_reference": [
+      13.750482000432385,
+      12.126663000344706,
+      4.357996000180719
+    ],
+    "glyph_native_multi": [
+      9.2670559997714,
+      10.15746100074466,
+      8.174444999895059
+    ]
+  },
+  "median_ms": {
+    "cpp_tick": 1438.7551509998957,
+    "cpp_hand": 9.180304999972577,
+    "glyph_reference": 12.126663000344706,
+    "glyph_native_multi": 9.2670559997714
+  },
+  "speedup_vs_tick": {
+    "glyph_reference": 118.64394606818037,
+    "glyph_native_multi": 155.25482429753168
+  },
+  "speedup_vs_hand": {
+    "glyph_reference": 0.7570347258525798,
+    "glyph_native_multi": 0.9906387746226025
+  },
+  "cross_diagnostics": [
+    {
+      "executor": "glyph_reference",
+      "cross_observation_ms": 1.5539500000159023,
+      "diagnostics": [
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 33,
+          "verified_absence_rows": 1
+        },
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 66,
+          "verified_absence_rows": 1
+        }
+      ]
+    },
+    {
+      "executor": "glyph_native_multi",
+      "cross_observation_ms": 1.350890998764953,
+      "diagnostics": [
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 33,
+          "verified_absence_rows": 1
+        },
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 66,
+          "verified_absence_rows": 1
+        }
+      ]
+    },
+    {
+      "executor": "glyph_reference",
+      "cross_observation_ms": 1.1759469998651184,
+      "diagnostics": [
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 33,
+          "verified_absence_rows": 1
+        },
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 66,
+          "verified_absence_rows": 1
+        }
+      ]
+    },
+    {
+      "executor": "glyph_native_multi",
+      "cross_observation_ms": 2.2131659998194664,
+      "diagnostics": [
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 33,
+          "verified_absence_rows": 1
+        },
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 66,
+          "verified_absence_rows": 1
+        }
+      ]
+    },
+    {
+      "executor": "glyph_reference",
+      "cross_observation_ms": 1.2850920002165367,
+      "diagnostics": [
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 33,
+          "verified_absence_rows": 1
+        },
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 66,
+          "verified_absence_rows": 1
+        }
+      ]
+    },
+    {
+      "executor": "glyph_native_multi",
+      "cross_observation_ms": 1.7130639998867991,
+      "diagnostics": [
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 33,
+          "verified_absence_rows": 1
+        },
+        {
+          "dimensions": 136,
+          "segments": 1,
+          "state_rank_sum": 66,
+          "verified_absence_rows": 1
+        }
+      ]
+    }
+  ]
+}

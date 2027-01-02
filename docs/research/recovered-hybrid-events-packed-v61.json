@@ -1,0 +1,204 @@
+{
+  "exact": true,
+  "profile": "dense",
+  "cases": 8,
+  "events": 40000,
+  "ticks_range": [
+    10000,
+    10007
+  ],
+  "observed_bits": [
+    0,
+    7,
+    15,
+    23,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "scenario_format": "glyph.verified-bit-packed.scenarios.v1",
+  "scenario_json_bytes": 816734,
+  "packed_input_bytes": 735867,
+  "glyph_compile_ms": [
+    783.0655200014007,
+    635.1260390001698,
+    634.3120889996499
+  ],
+  "glyph_compile_median_ms": 635.1260390001698,
+  "cpp_compile_ms": 2046.9606059996295,
+  "runtime_ms": {
+    "glyph": [
+      23.337055999945733,
+      13.958022998849628,
+      17.893610000101035,
+      16.974873000435764,
+      16.715118999854894,
+      21.85760999964259,
+      17.179481001221575,
+      15.998997001588577,
+      14.206878999175387
+    ],
+    "hand": [
+      82.32609900005627,
+      40.36315600023954,
+      37.31728300044779,
+      53.391194000141695,
+      34.97012600018934,
+      28.02416000122321,
+      30.664669999168837,
+      27.298593000523397,
+      26.68004800034396
+    ],
+    "split": [
+      21.717770001487224,
+      17.00992599944584,
+      22.100557998783188,
+      24.160189999747672,
+      19.166133000908303,
+      19.44183999876259,
+      25.488047000180813,
+      17.497311999250087,
+      22.14586700029031
+    ],
+    "fused": [
+      19.94392899905506,
+      25.443670001550345,
+      15.640795998479007,
+      18.250891000207048,
+      20.295711001381278,
+      27.689913998983684,
+      24.143234999428387,
+      16.844465000758646,
+      15.901520000625169
+    ]
+  },
+  "runtime_median_ms": {
+    "glyph": 16.974873000435764,
+    "hand": 34.97012600018934,
+    "split": 21.717770001487224,
+    "fused": 19.94392899905506
+  },
+  "typed_cold_ms": {
+    "auto": [
+      {
+        "wall_ms": 1042.9930640002567,
+        "prepare_ms": 250.05405199954112,
+        "build_ms": 354.2117720007809,
+        "execution_ms": 26.087713000379154,
+        "execution_plan": "glyph_native_partitioned_events_v2",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      },
+      {
+        "wall_ms": 1065.899019000426,
+        "prepare_ms": 192.58111199997074,
+        "build_ms": 533.3948670013342,
+        "execution_ms": 35.37050100021588,
+        "execution_plan": "glyph_native_partitioned_events_v2",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      },
+      {
+        "wall_ms": 863.2867979995353,
+        "prepare_ms": 229.8651940000127,
+        "build_ms": 343.70410299925425,
+        "execution_ms": 24.2209219995857,
+        "execution_plan": "glyph_native_partitioned_events_v2",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      }
+    ],
+    "compiled": [
+      {
+        "wall_ms": 1012.306050000916,
+        "prepare_ms": 300.8852460006892,
+        "build_ms": 376.95302800057107,
+        "execution_ms": 22.85265300088213,
+        "execution_plan": "glyph_native_partitioned_events_v2",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      },
+      {
+        "wall_ms": 951.2400500007061,
+        "prepare_ms": 205.91421000062837,
+        "build_ms": 442.8765550001117,
+        "execution_ms": 23.13879699977406,
+        "execution_plan": "glyph_native_partitioned_events_v2",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      },
+      {
+        "wall_ms": 804.0534839983593,
+        "prepare_ms": 190.22990899975412,
+        "build_ms": 327.4741819986957,
+        "execution_ms": 24.050383999565383,
+        "execution_plan": "glyph_native_partitioned_events_v2",
+        "native_stats": {
+          "finite_transition_steps": 133735,
+          "finite_spans": 30052,
+          "modular_spans": 10077,
+          "finite_events_coalesced": 89972,
+          "modular_events_coalesced": 29931
+        }
+      }
+    ]
+  },
+  "typed_cold_median_ms": {
+    "auto": 1042.9930640002567,
+    "compiled": 951.2400500007061
+  },
+  "seq_baseline_ms": 19.94392899905506,
+  "typed_cold_vs_fastest_prebuilt_seq": {
+    "auto": 0.0191218232291621,
+    "compiled": 0.02096624190606804
+  },
+  "compiled_cold_vs_fastest_prebuilt_seq": 0.030584114562680658,
+  "prebuilt_vs_fastest_seq": 1.1749088784666064,
+  "prebuilt_vs_hand": 2.0601112007902276,
+  "measured_coalescing": {
+    "finite_transition_steps": 133735,
+    "finite_spans": 30052,
+    "modular_spans": 10077,
+    "finite_events_coalesced": 89972,
+    "modular_events_coalesced": 29931
+  },
+  "scope": "arbitrary held input events, mixed 47 state bits, 41 input bits; exact all 20 observations/final; independent fused/split -O3 and strong closed-form/orbit C++; dense short workload deliberately retained even if slower"
+}

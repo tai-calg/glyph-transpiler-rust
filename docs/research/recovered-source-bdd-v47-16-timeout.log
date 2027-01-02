@@ -1,0 +1,1 @@
+error: Command '['<research-workspace>/hdl-tools/extracted/usr/bin/yosys', '-Q', '-T', '-p', 'read_verilog -sv impl.sv ref.sv; hierarchy -check -top glyph_miter; proc; flatten; opt -keepdc; sat -verify -prove mismatch 0 -show-inputs -show-outputs']' timed out after 120 seconds

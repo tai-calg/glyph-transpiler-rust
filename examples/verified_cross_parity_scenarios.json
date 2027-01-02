@@ -1,0 +1,407 @@
+{
+  "format": "glyph.verified-semantic-affine.scenarios.v1",
+  "components": {
+    "block": {
+      "backend": "affine",
+      "queries": [
+        {
+          "name": "head0",
+          "fields": [
+            "b0_0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity0",
+          "fields": [
+            "b0_0",
+            "b0_31"
+          ],
+          "value": false
+        },
+        {
+          "name": "head1",
+          "fields": [
+            "b1_0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity1",
+          "fields": [
+            "b1_0",
+            "b1_31"
+          ],
+          "value": false
+        },
+        {
+          "name": "head2",
+          "fields": [
+            "b2_0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity2",
+          "fields": [
+            "b2_0",
+            "b2_31"
+          ],
+          "value": false
+        },
+        {
+          "name": "head3",
+          "fields": [
+            "b3_0"
+          ],
+          "value": true
+        },
+        {
+          "name": "parity3",
+          "fields": [
+            "b3_0",
+            "b3_31"
+          ],
+          "value": false
+        },
+        {
+          "name": "cross",
+          "fields": [
+            "b0_0",
+            "b1_0",
+            "b2_0",
+            "b3_0"
+          ],
+          "value": true
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "cross-0",
+      "ticks": 100000000,
+      "initial_state": {
+        "block": {
+          "b0_0": true,
+          "b0_1": false,
+          "b0_2": false,
+          "b0_3": false,
+          "b0_4": false,
+          "b0_5": false,
+          "b0_6": false,
+          "b0_7": false,
+          "b0_8": false,
+          "b0_9": false,
+          "b0_10": false,
+          "b0_11": false,
+          "b0_12": false,
+          "b0_13": false,
+          "b0_14": false,
+          "b0_15": false,
+          "b0_16": false,
+          "b0_17": false,
+          "b0_18": false,
+          "b0_19": false,
+          "b0_20": false,
+          "b0_21": false,
+          "b0_22": false,
+          "b0_23": false,
+          "b0_24": false,
+          "b0_25": false,
+          "b0_26": false,
+          "b0_27": false,
+          "b0_28": false,
+          "b0_29": false,
+          "b0_30": false,
+          "b0_31": false,
+          "b1_0": true,
+          "b1_1": false,
+          "b1_2": false,
+          "b1_3": false,
+          "b1_4": false,
+          "b1_5": false,
+          "b1_6": false,
+          "b1_7": false,
+          "b1_8": false,
+          "b1_9": false,
+          "b1_10": false,
+          "b1_11": false,
+          "b1_12": false,
+          "b1_13": false,
+          "b1_14": false,
+          "b1_15": false,
+          "b1_16": false,
+          "b1_17": false,
+          "b1_18": false,
+          "b1_19": false,
+          "b1_20": false,
+          "b1_21": false,
+          "b1_22": false,
+          "b1_23": false,
+          "b1_24": false,
+          "b1_25": false,
+          "b1_26": false,
+          "b1_27": false,
+          "b1_28": false,
+          "b1_29": false,
+          "b1_30": false,
+          "b1_31": false,
+          "b2_0": true,
+          "b2_1": false,
+          "b2_2": false,
+          "b2_3": false,
+          "b2_4": false,
+          "b2_5": false,
+          "b2_6": false,
+          "b2_7": false,
+          "b2_8": false,
+          "b2_9": false,
+          "b2_10": false,
+          "b2_11": false,
+          "b2_12": false,
+          "b2_13": false,
+          "b2_14": false,
+          "b2_15": false,
+          "b2_16": false,
+          "b2_17": false,
+          "b2_18": false,
+          "b2_19": false,
+          "b2_20": false,
+          "b2_21": false,
+          "b2_22": false,
+          "b2_23": false,
+          "b2_24": false,
+          "b2_25": false,
+          "b2_26": false,
+          "b2_27": false,
+          "b2_28": false,
+          "b2_29": false,
+          "b2_30": false,
+          "b2_31": false,
+          "b3_0": true,
+          "b3_1": false,
+          "b3_2": false,
+          "b3_3": false,
+          "b3_4": false,
+          "b3_5": false,
+          "b3_6": false,
+          "b3_7": false,
+          "b3_8": false,
+          "b3_9": false,
+          "b3_10": false,
+          "b3_11": false,
+          "b3_12": false,
+          "b3_13": false,
+          "b3_14": false,
+          "b3_15": false,
+          "b3_16": false,
+          "b3_17": false,
+          "b3_18": false,
+          "b3_19": false,
+          "b3_20": false,
+          "b3_21": false,
+          "b3_22": false,
+          "b3_23": false,
+          "b3_24": false,
+          "b3_25": false,
+          "b3_26": false,
+          "b3_27": false,
+          "b3_28": false,
+          "b3_29": false,
+          "b3_30": false,
+          "b3_31": false
+        }
+      },
+      "initial_input": {
+        "ex": {
+          "i0": false,
+          "i1": false,
+          "i2": false,
+          "i3": false
+        }
+      },
+      "events": [],
+      "assertions": {
+        "block": [
+          {
+            "name": "cross check",
+            "kind": "query_never",
+            "query": "cross"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cross-1",
+      "ticks": 100000000,
+      "initial_state": {
+        "block": {
+          "b0_0": true,
+          "b0_1": false,
+          "b0_2": false,
+          "b0_3": false,
+          "b0_4": false,
+          "b0_5": false,
+          "b0_6": false,
+          "b0_7": false,
+          "b0_8": false,
+          "b0_9": false,
+          "b0_10": false,
+          "b0_11": false,
+          "b0_12": false,
+          "b0_13": false,
+          "b0_14": false,
+          "b0_15": false,
+          "b0_16": false,
+          "b0_17": false,
+          "b0_18": false,
+          "b0_19": false,
+          "b0_20": false,
+          "b0_21": false,
+          "b0_22": false,
+          "b0_23": false,
+          "b0_24": false,
+          "b0_25": false,
+          "b0_26": false,
+          "b0_27": false,
+          "b0_28": false,
+          "b0_29": false,
+          "b0_30": false,
+          "b0_31": false,
+          "b1_0": true,
+          "b1_1": false,
+          "b1_2": false,
+          "b1_3": false,
+          "b1_4": false,
+          "b1_5": false,
+          "b1_6": false,
+          "b1_7": false,
+          "b1_8": false,
+          "b1_9": false,
+          "b1_10": false,
+          "b1_11": false,
+          "b1_12": false,
+          "b1_13": false,
+          "b1_14": false,
+          "b1_15": false,
+          "b1_16": false,
+          "b1_17": false,
+          "b1_18": false,
+          "b1_19": false,
+          "b1_20": false,
+          "b1_21": false,
+          "b1_22": false,
+          "b1_23": false,
+          "b1_24": false,
+          "b1_25": false,
+          "b1_26": false,
+          "b1_27": false,
+          "b1_28": false,
+          "b1_29": false,
+          "b1_30": false,
+          "b1_31": false,
+          "b2_0": true,
+          "b2_1": false,
+          "b2_2": false,
+          "b2_3": false,
+          "b2_4": false,
+          "b2_5": false,
+          "b2_6": false,
+          "b2_7": false,
+          "b2_8": false,
+          "b2_9": false,
+          "b2_10": false,
+          "b2_11": false,
+          "b2_12": false,
+          "b2_13": false,
+          "b2_14": false,
+          "b2_15": false,
+          "b2_16": false,
+          "b2_17": false,
+          "b2_18": false,
+          "b2_19": false,
+          "b2_20": false,
+          "b2_21": false,
+          "b2_22": false,
+          "b2_23": false,
+          "b2_24": false,
+          "b2_25": false,
+          "b2_26": false,
+          "b2_27": false,
+          "b2_28": false,
+          "b2_29": false,
+          "b2_30": false,
+          "b2_31": false,
+          "b3_0": true,
+          "b3_1": false,
+          "b3_2": false,
+          "b3_3": false,
+          "b3_4": false,
+          "b3_5": false,
+          "b3_6": false,
+          "b3_7": false,
+          "b3_8": false,
+          "b3_9": false,
+          "b3_10": false,
+          "b3_11": false,
+          "b3_12": false,
+          "b3_13": false,
+          "b3_14": false,
+          "b3_15": false,
+          "b3_16": false,
+          "b3_17": false,
+          "b3_18": false,
+          "b3_19": false,
+          "b3_20": false,
+          "b3_21": false,
+          "b3_22": false,
+          "b3_23": false,
+          "b3_24": false,
+          "b3_25": false,
+          "b3_26": false,
+          "b3_27": false,
+          "b3_28": false,
+          "b3_29": false,
+          "b3_30": false,
+          "b3_31": false
+        }
+      },
+      "initial_input": {
+        "ex": {
+          "i0": false,
+          "i1": false,
+          "i2": false,
+          "i3": false
+        }
+      },
+      "events": [
+        {
+          "tick": 1003,
+          "set": {
+            "ex": {
+              "i1": true
+            }
+          }
+        },
+        {
+          "tick": 50000003,
+          "set": {
+            "ex": {
+              "i3": true
+            }
+          }
+        }
+      ],
+      "assertions": {
+        "block": [
+          {
+            "name": "cross check",
+            "kind": "query_eventually",
+            "query": "cross"
+          }
+        ]
+      }
+    }
+  ]
+}

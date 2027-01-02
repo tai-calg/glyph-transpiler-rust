@@ -1,0 +1,194 @@
+{
+  "exact": true,
+  "cases": 16,
+  "ticks": 1600000000,
+  "events": 16,
+  "runtime_install_build_ms": 3101.617604,
+  "runtime_install_verify_ms": 3037.80327,
+  "plan_export_ms": 10.883827,
+  "reference_build_ms": 374.622363,
+  "reference_table_ms": 0.162826,
+  "median_ms": {
+    "tick_cpp": 3846.943286,
+    "strong_cpp": 0.57567,
+    "pinned_cli": 288.189925,
+    "fresh_cli": 3090.743173,
+    "pinned_both_cli": 101.351842,
+    "pinned_no_site_cli": 95.828604
+  },
+  "samples_ms": {
+    "tick_cpp": [
+      4113.689311,
+      3832.523198,
+      3846.943286
+    ],
+    "strong_cpp": [
+      0.603262,
+      0.408257,
+      0.57567
+    ],
+    "pinned_cli": [
+      297.130105,
+      288.189925,
+      269.617579
+    ],
+    "fresh_cli": [
+      3102.206869,
+      3090.743173,
+      2781.897578
+    ],
+    "pinned_both_cli": [
+      101.351842,
+      146.110471,
+      101.256383
+    ],
+    "pinned_no_site_cli": [
+      95.644202,
+      100.60214,
+      95.828604
+    ]
+  },
+  "cli_details": {
+    "pinned_cli": [
+      {
+        "source_preparation_wall_ms": 181.099363,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.969555,
+        "source_proof_ms": 90.145223,
+        "pinned_plan_load_ms": 0.0,
+        "native_init_ms": 0.391641,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.093853,
+        "execution_sum_ms": 0.706497
+      },
+      {
+        "source_preparation_wall_ms": 170.710555,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.881632,
+        "source_proof_ms": 73.797706,
+        "pinned_plan_load_ms": 0.0,
+        "native_init_ms": 0.552635,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 4.071152,
+        "execution_sum_ms": 0.703126
+      },
+      {
+        "source_preparation_wall_ms": 174.639227,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.842223,
+        "source_proof_ms": 70.827774,
+        "pinned_plan_load_ms": 0.0,
+        "native_init_ms": 0.392333,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.026161,
+        "execution_sum_ms": 0.64695
+      }
+    ],
+    "fresh_cli": [
+      {
+        "source_preparation_wall_ms": 2996.747312,
+        "runtime_build_ms": 2811.989286,
+        "runtime_load_ms": 0.255526,
+        "source_proof_ms": 83.266549,
+        "pinned_plan_load_ms": 0.0,
+        "native_init_ms": 0.460937,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 6.20784,
+        "execution_sum_ms": 0.717035
+      },
+      {
+        "source_preparation_wall_ms": 2946.914968,
+        "runtime_build_ms": 2737.404009,
+        "runtime_load_ms": 0.254935,
+        "source_proof_ms": 77.017155,
+        "pinned_plan_load_ms": 0.0,
+        "native_init_ms": 0.733188,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.246835,
+        "execution_sum_ms": 0.874805
+      },
+      {
+        "source_preparation_wall_ms": 2694.249193,
+        "runtime_build_ms": 2550.508865,
+        "runtime_load_ms": 0.303609,
+        "source_proof_ms": 69.053994,
+        "pinned_plan_load_ms": 0.0,
+        "native_init_ms": 0.35049,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.529371,
+        "execution_sum_ms": 0.49615
+      }
+    ],
+    "pinned_both_cli": [
+      {
+        "source_preparation_wall_ms": 12.677897,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.994202,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.892109,
+        "native_init_ms": 0.42974,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.293736,
+        "execution_sum_ms": 0.638475
+      },
+      {
+        "source_preparation_wall_ms": 12.401812,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.166843,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.449992,
+        "native_init_ms": 0.426594,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.065781,
+        "execution_sum_ms": 0.6750970000000001
+      },
+      {
+        "source_preparation_wall_ms": 11.84361,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.911938,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.190713,
+        "native_init_ms": 0.362578,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 2.042487,
+        "execution_sum_ms": 0.708472
+      }
+    ],
+    "pinned_no_site_cli": [
+      {
+        "source_preparation_wall_ms": 11.633119,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.831366,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.051849,
+        "native_init_ms": 0.411161,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.891649,
+        "execution_sum_ms": 0.615528
+      },
+      {
+        "source_preparation_wall_ms": 11.251693,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 0.810736,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 9.698295,
+        "native_init_ms": 0.391933,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.845249,
+        "execution_sum_ms": 0.621217
+      },
+      {
+        "source_preparation_wall_ms": 12.03491,
+        "runtime_build_ms": 0.0,
+        "runtime_load_ms": 1.005029,
+        "source_proof_ms": 0.0,
+        "pinned_plan_load_ms": 10.230122,
+        "native_init_ms": 0.35115,
+        "compiled_prepare_ms": 0.0,
+        "manifest_input_ms": 1.881534,
+        "execution_sum_ms": 0.667469
+      }
+    ]
+  },
+  "scope": "CLI wall includes launch/JSON/proof/runtime init/execution; C++ prepared packed buffers only; C++ compile/table and runtime proof install separately"
+}

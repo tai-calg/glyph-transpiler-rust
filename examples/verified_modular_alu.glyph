@@ -1,0 +1,55 @@
+*Vector(q0:B,q1:B,q2:B,q3:B,q4:B,q5:B)
+*State(word:Vector,flag:B)
+*Input(arg:Vector,sel:B,keep:B,marker:B)
+>carry(a:B,b:B,c:B):B
+  _ >> (a&b)|((a!=b)&c)
+>borrow(a:B,b:B,c:B):B
+  _ >> ((!a)&b)|((a==b)&c)
+>ar0(s:Vector,x:Vector):B
+  _ >> (s.q0!=x.q0)
+>ac1(s:Vector,x:Vector):B
+  _ >> carry(s.q0,x.q0,false)
+>ar1(s:Vector,x:Vector):B
+  _ >> ((s.q1!=x.q1)!=ac1(s,x))
+>ac2(s:Vector,x:Vector):B
+  _ >> carry(s.q1,x.q1,ac1(s,x))
+>ar2(s:Vector,x:Vector):B
+  _ >> ((s.q2!=x.q2)!=ac2(s,x))
+>ac3(s:Vector,x:Vector):B
+  _ >> carry(s.q2,x.q2,ac2(s,x))
+>ar3(s:Vector,x:Vector):B
+  _ >> ((s.q3!=x.q3)!=ac3(s,x))
+>ac4(s:Vector,x:Vector):B
+  _ >> carry(s.q3,x.q3,ac3(s,x))
+>ar4(s:Vector,x:Vector):B
+  _ >> ((s.q4!=x.q4)!=ac4(s,x))
+>ac5(s:Vector,x:Vector):B
+  _ >> carry(s.q4,x.q4,ac4(s,x))
+>ar5(s:Vector,x:Vector):B
+  _ >> ((s.q5!=x.q5)!=ac5(s,x))
+>sr0(s:Vector,x:Vector):B
+  _ >> (s.q0!=x.q0)
+>sc1(s:Vector,x:Vector):B
+  _ >> borrow(s.q0,x.q0,false)
+>sr1(s:Vector,x:Vector):B
+  _ >> ((s.q1!=x.q1)!=sc1(s,x))
+>sc2(s:Vector,x:Vector):B
+  _ >> borrow(s.q1,x.q1,sc1(s,x))
+>sr2(s:Vector,x:Vector):B
+  _ >> ((s.q2!=x.q2)!=sc2(s,x))
+>sc3(s:Vector,x:Vector):B
+  _ >> borrow(s.q2,x.q2,sc2(s,x))
+>sr3(s:Vector,x:Vector):B
+  _ >> ((s.q3!=x.q3)!=sc3(s,x))
+>sc4(s:Vector,x:Vector):B
+  _ >> borrow(s.q3,x.q3,sc3(s,x))
+>sr4(s:Vector,x:Vector):B
+  _ >> ((s.q4!=x.q4)!=sc4(s,x))
+>sc5(s:Vector,x:Vector):B
+  _ >> borrow(s.q4,x.q4,sc4(s,x))
+>sr5(s:Vector,x:Vector):B
+  _ >> ((s.q5!=x.q5)!=sc5(s,x))
+>step(s:State,x:Input):State
+  x.keep >> State(s.word,x.marker)
+  x.sel >> State(Vector(sr0(s.word,x.arg),sr1(s.word,x.arg),sr2(s.word,x.arg),sr3(s.word,x.arg),sr4(s.word,x.arg),sr5(s.word,x.arg)),x.marker)
+  _ >> State(Vector(ar0(s.word,x.arg),ar1(s.word,x.arg),ar2(s.word,x.arg),ar3(s.word,x.arg),ar4(s.word,x.arg),ar5(s.word,x.arg)),x.marker)

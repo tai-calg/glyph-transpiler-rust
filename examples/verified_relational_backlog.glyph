@@ -1,0 +1,16 @@
+# Pure cumulative arrival/service monitor. Mode records ordering at the
+# beginning of the clock; counters saturate at their declared u32 bound.
++Mode=Behind|Equal|Ahead
+*State(mode:Mode,produced:u32,consumed:u32)
+*Input(produce:B,consume:B,reset:B)
+>step(s:State,x:Input):State
+  x.reset >> State(Equal,0,0)
+  s.produced<s.consumed&x.produce&s.produced<4294967295 >> State(Behind,s.produced+1,s.consumed)
+  s.produced<s.consumed&x.consume&s.consumed<4294967295 >> State(Behind,s.produced,s.consumed+1)
+  s.produced<s.consumed >> State(Behind,s.produced,s.consumed)
+  s.produced==s.consumed&x.produce&s.produced<4294967295 >> State(Equal,s.produced+1,s.consumed)
+  s.produced==s.consumed&x.consume&s.consumed<4294967295 >> State(Equal,s.produced,s.consumed+1)
+  s.produced==s.consumed >> State(Equal,s.produced,s.consumed)
+  x.produce&s.produced<4294967295 >> State(Ahead,s.produced+1,s.consumed)
+  x.consume&s.consumed<4294967295 >> State(Ahead,s.produced,s.consumed+1)
+  _ >> State(Ahead,s.produced,s.consumed)

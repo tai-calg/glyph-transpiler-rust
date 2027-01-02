@@ -1,0 +1,9 @@
+*State(a0:B,a1:B,a2:B,a3:B,a4:B,a5:B,a6:B,a7:B,a8:B,a9:B,a10:B,a11:B,a12:B,a13:B,a14:B,a15:B,a16:B,a17:B,a18:B,a19:B,a20:B,a21:B,a22:B,a23:B,a24:B,a25:B,a26:B,a27:B,a28:B,a29:B,a30:B,a31:B)
+*Drive(v:B,w:B,inject:B)
+*Ext(inject:B)
+>lane(s:State,x:Drive):State
+  _ >> State(s.a1,s.a2,s.a3,s.a4,s.a5,s.a6,s.a7,s.a8,s.a9,s.a10,s.a11,s.a12,s.a13,s.a14,s.a15,s.a16,s.a17,s.a18,s.a19,s.a20,s.a21,s.a22,s.a23,s.a24,s.a25,s.a26,s.a27,s.a28,s.a29,s.a30,s.a31,((((s.a0!=s.a16)!=x.v)!=x.w)!=x.inject))
+*Top(d0:State,d1:State,d2:State,d3:State)
+*Input(e0:Ext,e1:Ext)
+>step(s:Top,x:Input):Top
+  _ >> Top(lane(s.d0,Drive(s.d1.a0,s.d1.a0,x.e0.inject)),lane(s.d1,Drive(s.d2.a0,s.d2.a0,x.e1.inject)),lane(s.d2,Drive(s.d3.a0,s.d3.a0,x.e0.inject)),lane(s.d3,Drive(s.d0.a0,s.d0.a0,x.e1.inject)))
